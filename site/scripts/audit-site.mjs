@@ -381,11 +381,14 @@ for (const [width, height] of [[1280, 800], [390, 844]]) {
           const [r, g, b] = c.match(/[\d.]+/g).map((v) => v / 255).map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
           return 0.2126 * r + 0.7152 * g + 0.0722 * b
         }
-        const a = light(getComputedStyle(box.querySelector(".callout-title-inner")).color)
+        const words = [...box.querySelectorAll(".callout-title-inner, .callout-title-inner *")].filter((e) => !e.children.length)
+        const a = light(getComputedStyle(words[0]).color)
         const b = light(getComputedStyle(box).backgroundColor)
         return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05)
       })
       if (!(ratio >= 4.5)) fails.push(`${where}: warning title contrast ${ratio.toFixed(2)}`)
+      const align = await page.locator("#quartz-body > footer > p").evaluate((e) => getComputedStyle(e).textAlign)
+      if (suffix && align !== "right") fails.push(`${where}: Persian footer line is aligned ${align}`)
     } catch (e) {
       fails.push(`${where}: ${e.message.split("\n")[0]}`)
     }
