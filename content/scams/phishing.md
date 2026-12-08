@@ -21,7 +21,7 @@ Phishing is a common way into accounts, used both in everyday fraud and in targe
 
 ### 2. Use tools that verify the real domain for you
 
-Human eyes easily miss lookalike domains (`paypa1.com`, `micros0ft-login.com`, or extra subdomains like `bank.example.attacker.com`). Let software check the domain instead:
+Human eyes easily miss lookalike addresses: Microsoft warns that phishers change an address so it is similar enough to a real one but has added numbers or changed letters, and that a link's displayed text may not match where it really goes. Web addresses are faked the same way: CISA warns that a malicious website may look identical to a legitimate one while its address uses a variation in spelling or a different domain (for example .com instead of .net). Let software check the domain instead:
 
 - **[Passkeys](passkeys.md) and FIDO2 hardware keys**: Cryptographically bound to the real domain—they simply refuse to sign into a phishing site, even if it looks identical.
 - **Password manager autofill**: A password manager will not offer your saved password on a fake domain. If autofill stays blank on a site you think you know, stop and check the URL bar carefully. Its limit: legitimate sites sometimes change their login pages, which can also stop autofill, so a blank field is a reason to check, not proof of phishing.
@@ -60,3 +60,5 @@ If you entered your password, 2FA code, or card details on a suspicious page:
 - [Microsoft Security Blog — From cookie theft to BEC: Attackers use AiTM phishing sites as entry point to further financial fraud](https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/) (checked 2026-12-08)
 - [Microsoft Learn — Protect against consent phishing](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/protect-against-consent-phishing) (checked 2026-12-08)
 - [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-08)
+- [Microsoft Learn — How to protect against phishing attacks](https://learn.microsoft.com/en-us/defender-endpoint/malware/phishing) (checked 2026-12-08)
+- [CISA — Avoiding Social Engineering and Phishing Attacks](https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks) (checked 2026-12-08)

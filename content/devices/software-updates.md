@@ -20,7 +20,8 @@ For people facing higher risks, some updates also close flaws used by sophistica
 
 - **Phones (iOS & Android)**: On iPhone, go to Settings → General → Software Update → Automatic Updates and turn on **Automatically Install** (including **System Files**). On Android, check under Settings → System → Software updates; your Android version screen also shows the Android security update and Google Play system update you have.
 - **Computers (Windows, macOS, Linux)**: Enable automatic security updates. When your computer asks to **restart** to finish an update, do not put it off for weeks.
-- **Browsers and messaging apps**: Keep Firefox, Chrome, Brave, Tor Browser, and Signal set to update automatically. Browsers interact with untrusted code on every website you visit, making timely browser updates especially urgent.
+- **Browsers and apps**: Let your apps update automatically. On iPhone, App Store apps update automatically by default (Settings → Apps → App Store → App Updates); on Android, turn on Play Store → your profile icon → Settings → Network preferences → Auto-update apps. Chrome normally updates in the background when you close and reopen it, so when it shows **Relaunch**, click it.
+- **Desktop apps installed outside an app store update on their own terms**, so watch for their prompts. Tor Browser, for example, shows a green arrow in its menu (≡) when a new version is ready; choose **Update available - restart now**. The Tor Project warns that an outdated Tor Browser puts you at risk of serious vulnerabilities and deanonymization.
 
 ### 2. Update routers and IoT devices too
 
@@ -62,3 +63,7 @@ If you fell far behind on updates or see a news alert about an actively exploite
 - [Apple Support — About Lockdown Mode](https://support.apple.com/en-us/105120) (checked 2026-12-08)
 - [Android Help — Check & update your Android version](https://support.google.com/android/answer/7680439) (checked 2026-12-08)
 - [Privacy Guides — Android Overview](https://www.privacyguides.org/en/os/android-overview/) (checked 2026-12-08)
+- [Apple Support — How to manually update apps from the App Store](https://support.apple.com/en-us/102629) (checked 2026-12-08)
+- [Google Play Help — How to update apps on Android](https://support.google.com/googleplay/answer/113412) (checked 2026-12-08)
+- [Google Chrome Help — Update Google Chrome](https://support.google.com/chrome/answer/95414) (checked 2026-12-08)
+- [Tor Project Support — How to keep Tor Browser up to date](https://support.torproject.org/updating/) (checked 2026-12-08)

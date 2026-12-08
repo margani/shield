@@ -20,7 +20,8 @@ lastChecked: 2026-12-08
 
 - **گوشی‌ها (iOS و اندروید)**: در آیفون به Settings ← General ← Software Update ← Automatic Updates بروید و **Automatically Install** را روشن کنید (از جمله برای **System Files**). در اندروید از Settings ← System ← Software updates بررسی کنید؛ صفحه‌ی نسخه‌ی اندروید هم نشان می‌دهد Android security update و Google Play system update شما مال چه تاریخی است.
 - **رایانه‌ها (ویندوز، مک، لینوکس)**: به‌روزرسانی خودکار امنیتی را فعال کنید. وقتی رایانه برای تمام کردن آپدیت درخواست **Restart** می‌کند، آن را هفته‌ها به تعویق نیندازید.
-- **مرورگرها و پیام‌رسان‌ها**: Firefox، Chrome، Brave، Tor Browser و Signal را روی به‌روزرسانی خودکار بگذارید. مرورگر با کدهای ناشناس همه‌ی وب‌سایت‌ها سروکار دارد، پس به‌روز ماندنش حیاتی است.
+- **مرورگرها و برنامه‌ها**: بگذارید برنامه‌ها خودکار به‌روز شوند. در آیفون، برنامه‌های App Store به‌طور پیش‌فرض خودکار به‌روز می‌شوند (`Settings → Apps → App Store → App Updates`)؛ در اندروید، در Play Store گزینه‌ی `profile icon → Settings → Network preferences → Auto-update apps` را روشن کنید. Chrome معمولاً هنگام بستن و باز کردن دوباره در پس‌زمینه به‌روز می‌شود؛ پس وقتی دکمه‌ی `Relaunch` را نشان داد، آن را بزنید.
+- **برنامه‌های رایانه‌ای که بیرون از فروشگاه برنامه نصب شده‌اند به روش خودشان به‌روز می‌شوند**، پس به پیام‌هایشان توجه کنید. برای نمونه Tor Browser وقتی نسخه‌ی تازه آماده است، در منوی خود (≡) یک فلش سبز نشان می‌دهد؛ گزینه‌ی `Update available - restart now` را بزنید. پروژه‌ی Tor هشدار می‌دهد که Tor Browser قدیمی شما را در معرض آسیب‌پذیری‌های جدی و شناسایی هویت قرار می‌دهد.
 
 ### ۲. مودم و دستگاه‌های خانگی را فراموش نکنید
 
@@ -62,3 +63,7 @@ lastChecked: 2026-12-08
 - [پشتیبانی Apple — About Lockdown Mode](https://support.apple.com/en-us/105120) (بررسی‌شده در 2026-12-08)
 - [راهنمای Android — Check & update your Android version](https://support.google.com/android/answer/7680439) (بررسی‌شده در 2026-12-08)
 - [Privacy Guides — Android Overview](https://www.privacyguides.org/en/os/android-overview/) (بررسی‌شده در 2026-12-08)
+- [پشتیبانی Apple — به‌روزرسانی برنامه‌ها از App Store (How to manually update apps from the App Store)](https://support.apple.com/en-us/102629) (بررسی‌شده در 2026-12-08)
+- [راهنمای Google Play — به‌روزرسانی برنامه‌ها در اندروید (How to update apps on Android)](https://support.google.com/googleplay/answer/113412) (بررسی‌شده در 2026-12-08)
+- [راهنمای Google Chrome — به‌روزرسانی Google Chrome (Update Google Chrome)](https://support.google.com/chrome/answer/95414) (بررسی‌شده در 2026-12-08)
+- [پشتیبانی پروژه‌ی Tor — به‌روز نگه داشتن Tor Browser (How to keep Tor Browser up to date)](https://support.torproject.org/updating/) (بررسی‌شده در 2026-12-08)

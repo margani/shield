@@ -24,7 +24,7 @@ Scams are not only about [phishing](phishing.md) links. Social engineers exploit
 
 - **Bank, police, or tax calls**: Hang up. Look up the official number on the back of your bank card or the government agency's verified `.gov` / official domain yourself, and call back from there.
 - **Friend or family asking for urgent money**: Even if the message comes from their real WhatsApp or Telegram—or a cloned voice call—contact them on a **different channel** (a phone call to their saved number, or a quick question only they know) before sending a penny.
-- **Workplace / boss requests**: Verify wire transfers or urgent gift-card requests via an internal chat or direct phone call before acting.
+- **Workplace / boss requests**: The FBI warns that scammers pose as a manager or other person in authority and ask staff to buy gift cards, sometimes followed by wire-transfer requests, by spoofed email, phone call or text. Treat such requests with suspicion even when they seem routine, and if you check by phone, use a number you already know, not one given in the request.
 
 ### 3. Never allow remote-access software for unsolicited "support"
 
@@ -60,3 +60,4 @@ If you sent money, shared remote access, or gave verification codes to an impers
 - [FBI Internet Crime Complaint Center (IC3) — Increase in Companies Falsely Claiming an Ability to Recover Funds Lost in Cryptocurrency Investment Scams](https://www.ic3.gov/PSA/2023/psa230811) (checked 2026-12-08)
 - [UK National Cyber Security Centre — How to spot a scam email, text message or call](https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams) (checked 2026-12-08)
 - [Electronic Frontier Foundation — How Do I Protect Myself Against Malware? (Surveillance Self-Defense)](https://ssd.eff.org/module/how-do-i-protect-myself-against-malware) (checked 2026-12-08)
+- [FBI Internet Crime Complaint Center (IC3) — Business Email Compromise: Gift Cards](https://www.ic3.gov/PSA/2018/PSA181024) (checked 2026-12-08)

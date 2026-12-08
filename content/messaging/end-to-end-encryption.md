@@ -10,7 +10,7 @@ End-to-end encryption (E2EE) means only your device and your recipient's device 
 
 ## Why it matters
 
-Many apps advertise "encrypted" chats when they only encrypt traffic between your phone and their company server (**encryption in transit**). In that model, the provider holds the keys, can read every message, can hand chat history to authorities under legal pressure, or can lose it all in a server breach. Regular Telegram cloud chats and SMS work without E2EE.
+Many apps advertise "encrypted" chats when they only encrypt traffic between your phone and their company server (**encryption in transit**). In that model, the EFF warns, the company can read your messages, and they may be vulnerable to law enforcement requests or leak if the company's servers are compromised. Regular Telegram cloud chats and SMS work without E2EE.
 
 True E2EE (such as the Signal Protocol used in Signal and WhatsApp) ensures the server only passes along scrambled ciphertext. Understanding both its strength and its boundaries keeps you from over-trusting a padlock icon.
 
@@ -23,24 +23,24 @@ True E2EE (such as the Signal Protocol used in Signal and WhatsApp) ensures the 
 
 ### 2. Verify safety numbers for sensitive conversations
 
-Even with E2EE, a compromised server or a swapped device could silently insert an extra key unless you check. For sensitive contacts, compare **safety numbers / security codes** in person or over a second trusted channel (such as a live video call). If a contact's safety number changes unexpectedly, treat it as a warning sign and verify it again before sharing anything sensitive.
+Even with E2EE, the EFF warns, you could be encrypting to a key that came from a different person, or an impostor could secretly sit between you and your contact. For sensitive contacts, compare **safety numbers / security codes** in person, or over another channel such as a video call, checking every letter and number. Keys can change when someone gets a new device, so if a contact's safety number changes, confirm with them that the change was expected and verify it again before sharing anything sensitive.
 
 ### 3. Lock down backups and linked devices
 
 Unencrypted cloud backups break E2EE quietly:
 
 - WhatsApp's end-to-end encrypted backup to Google Drive or iCloud is an **extra, optional** layer: unless you turn it on with a password or a 64-digit key, the backup is not covered by end-to-end encryption. Signal Secure Backups are end-to-end encrypted with a recovery key that Signal does not hold. If neither fits, keep backups off for sensitive chats.
-- Regularly review **Linked Devices** (desktop/web sessions) inside your messenger and remove any old laptop or browser you no longer use.
+- Regularly review **Linked Devices** (desktop/web sessions) inside your messenger. The EFF's Signal guide says to unlink any device there that you do not recognise.
 
 ### 4. Use disappearing messages where appropriate
 
-If a phone is later lost, searched at a border, or compromised, E2EE in transit cannot un-read messages saved locally on the device. Turn on **disappearing messages** on sensitive chats so old messages expire on both ends—keeping in mind the recipient can still screenshot or photograph the screen.
+E2EE protects messages in transit, but the EFF notes that anyone who gets physical access to your phone may be able to read the messages stored on it—for example if it is lost or searched. Turn on **disappearing messages** on sensitive chats so old messages expire on both ends—keeping in mind the recipient can still screenshot or photograph the screen.
 
 ## What this does not protect against
 
-- **Metadata**: Platforms still know at least some routing information—which accounts exist, when connections happen, IP addresses, or group membership (though protocols like Signal's Sealed Sender reduce what the server sees).
-- **Compromised endpoints (phones and computers)**: E2EE protects the pipe between devices, not the devices themselves. If either person has [spyware](spyware.md), a shoulder-surfer, or an unlocked phone seized by police, messages are readable on the screen.
-- **Screenshots and forwarding**: Once a message arrives on the recipient's phone, they can screenshot, copy, or forward it to anyone.
+- **Metadata**: The EFF notes that encryption does not hide metadata: others can still see that you are communicating, and when (though Signal's Sealed Sender reduces what Signal's server learns about who sent a message).
+- **Compromised endpoints (phones and computers)**: E2EE protects the pipe between devices, not the devices themselves. The EFF warns that encrypted communications can be compromised if a device is—for example by [spyware](spyware.md)—and that someone with physical access to an unlocked phone can read the messages on it.
+- **Screenshots and logs**: Once a message arrives, the EFF notes, the person you are talking to can take screenshots or keep records of it.
 
 ## If it already happened
 
@@ -60,3 +60,4 @@ If you discover that an E2EE account was linked to an unknown device, backed up 
 - [Signal — WhatsApp's Signal Protocol integration is now complete](https://signal.org/blog/whatsapp-complete/) (checked 2026-12-08)
 - [Telegram — Telegram FAQ](https://telegram.org/faq) (checked 2026-12-08)
 - [WhatsApp — End-to-End Encrypted Backups on WhatsApp](https://blog.whatsapp.com/end-to-end-encrypted-backups-on-whatsapp) (checked 2026-12-08)
+- [Electronic Frontier Foundation — What Should I Know About Encryption? (Surveillance Self-Defense)](https://ssd.eff.org/module/what-should-i-know-about-encryption) (checked 2026-12-08)

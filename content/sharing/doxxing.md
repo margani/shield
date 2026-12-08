@@ -30,15 +30,16 @@ Each piece of information about you—an address, an old username, a family memb
 
 - **Do not reuse the same username** across sensitive/pseudonymous accounts and real-name personal accounts.
 - **Use separate email aliases** (e.g. via your email provider or an alias service) so a breach on one forum does not link directly to your primary personal email.
-- Use strong, unique [passwords](passwords.md) and non-SMS [two-step sign-in](two-step-sign-in.md) on every account—doxxers frequently pair public lookups with account takeover attempts.
+- Use strong, unique [passwords](passwords.md) and non-SMS [two-step sign-in](two-step-sign-in.md) on every account.
 
 ### 4. Scrub domains and public registries where possible
 
-If you run a personal website or newsletter, check whether your domain registrar offers privacy protection for public registration data, and avoid putting your home address in public registration records or payment bios.
+If you run a personal website or newsletter, look up your own domain with ICANN's Registration Data Lookup Tool to see what is published about it. WIPO notes that in most cases the public listing now shows a privacy or proxy service, or "Redacted for Privacy", rather than the real owner, but the registrar can still be asked to disclose the registrant's identity; WIPO says such a request must state a good-faith belief that the requester has a legally legitimate need for the data and explain its legal basis. So give your registrar only details you could live with being disclosed.
 
 ## What this does not protect against
 
-- **Public records or state leaks**: Property deeds, voter rolls, business registries, or large national telecom/bank breaches can expose addresses and IDs outside your control.
+- **Large leaks of national databases**: Data held by banks and other large institutions can leak in bulk, and you cannot remove it yourself. In 2024, for example, CyberScoop reported that a group called IRLeaks claimed to hold complete details of several million customers of Iranian banks, including account numbers, full names, dates of birth and addresses.
+- **Public records**: EFF notes that data brokers keep scraping public records and repopulating their listings, so information you had removed can come back.
 - **People who already know you offline**: Acquaintances, coworkers, or ex-partners can leak information they legitimately learned in person.
 - **Platform delays**: Removing data from search indexes and data brokers takes time and sometimes repopulates later.
 
@@ -47,7 +48,7 @@ If you run a personal website or newsletter, check whether your domain registrar
 If someone has published your private details or threatened to dox you:
 
 1. **Preserve evidence before it is deleted**: Take full screenshots showing URLs, timestamps, usernames, and threats—keep them in a secure folder (not just on the public thread).
-2. **Lock down accounts immediately**: Tighten privacy on all social profiles, make accounts private temporarily, turn on non-SMS 2FA, and put a **port-out / carrier PIN** on your mobile line ([SIM swap and phone fraud](sim-swap-and-phone-fraud.md)).
+2. **Lock down accounts immediately**: Tighten privacy on all social profiles, make accounts private temporarily, turn on non-SMS 2FA, and, as the FTC advises against SIM swaps, set a **PIN or password on your mobile carrier account** ([SIM swap and phone fraud](sim-swap-and-phone-fraud.md)).
 3. **Report the posts to the platforms** using their non-consensual personal information / doxxing reporting forms, and request search engines de-index exposed home addresses or IDs.
 4. **Protect physical safety**: Warn family members, housemates, workplace security, or school administrators so they do not confirm details or fall for [impersonation](impersonation-and-urgency.md) calls, and contact local police if there are credible physical threats.
 5. **Do not engage with the doxxer publicly**—arguing often amplifies the post to a bigger crowd. Seek support from peers or specialised resources such as [Access Now's Digital Security Helpline](https://www.accessnow.org/help/) (for civil society and journalists).
@@ -60,3 +61,6 @@ If someone has published your private details or threatened to dox you:
 - [Signal Blog — Keep your phone number private with Signal usernames](https://signal.org/blog/phone-number-privacy-usernames/) (checked 2026-12-08)
 - [Telegram FAQ](https://telegram.org/faq) (checked 2026-12-08)
 - [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-08)
+- [WIPO — Q&A: domain name registrant data and the UDRP](https://www.wipo.int/amc/en/domains/gdpr/) (checked 2026-12-08)
+- [US Federal Trade Commission — SIM swap scams: how to protect yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-08)
+- [CyberScoop — Major Iranian IT vendor paying large ransom to resolve recent cyberattack](https://cyberscoop.com/iranian-it-vendor-ransom-cyberattack-banks/) (checked 2026-12-08)

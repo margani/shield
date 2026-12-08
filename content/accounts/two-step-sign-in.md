@@ -27,7 +27,7 @@ Think of 2FA methods as a hierarchy from strongest to weakest:
 
 ### Protect your recovery codes
 
-When you enable 2FA, most services give you **one-time backup codes**. If you lose your phone or security key without those codes, you can lock yourself out permanently. Store backup codes inside your encrypted [password manager](passwords.md) (or printed on paper in a safe place at home)—never in an unencrypted screenshot or cloud note.
+Many services let you create **one-time backup codes** for the second step; Google, for example, suggests making them in case you lose your phone or change your number, and each code stops working once it is used. Keep them somewhere secure, such as printed with your important documents or, as GitHub recommends, saved in a secure password manager, and never share them with anyone. Do not lose them: GitHub, for example, says that if you lose your two-factor credentials and cannot use any recovery method, you have permanently lost access to your account.
 
 ### Turn it on for your core accounts first
 
@@ -42,7 +42,7 @@ Enable 2FA today on:
 ## What this does not protect against
 
 - **Real-time phishing (AiTM)**: If you type an SMS code or six-digit authenticator app code into a convincing fake login page, the attacker's server can relay it to the real site within seconds. CISA notes that the only widely available phishing-resistant method is FIDO/WebAuthn, which is what security keys and passkeys use.
-- **Stolen session cookies or malware**: Once you are signed in, malware or [spyware](spyware.md) on your device can steal the active browser session token without triggering 2FA again.
+- **Stolen session cookies or malware**: Once you are signed in, malware or [spyware](spyware.md) on your device can copy the browser's sign-in cookies, which Google says bypasses two-step sign-in; Microsoft describes fake login pages that steal the session cookie in the same way, even when MFA is on.
 - **Account recovery bypasses**: Attackers can bypass 2FA if your [account recovery](account-recovery.md) methods (such as a forgotten recovery phone number or weak carrier PIN) are easier to hijack than your main login.
 
 ## If it already happened
@@ -52,7 +52,7 @@ If you receive unexpected 2FA codes or push prompts you did not trigger:
 1. **Deny the request immediately**—never approve an unexpected login prompt just to make notifications stop ("MFA fatigue").
 2. **Change that account's password right away**: an unexpected code usually means someone already has your password.
 3. **Check active sessions and connected apps** in the account's security settings and sign out everywhere.
-4. **If your phone loses signal unexpectedly** while 2FA alerts appear, contact your carrier immediately to check for a [SIM-swap attack](sim-swap-and-phone-fraud.md).
+4. **If your phone suddenly stops working**—no data, no texts, no calls—or your carrier unexpectedly tells you your SIM was activated on a new device, the FTC says these can be signs of a [SIM swap](sim-swap-and-phone-fraud.md): contact your carrier immediately to take back control of your number.
 
 ## Sources
 
@@ -61,3 +61,9 @@ If you receive unexpected 2FA codes or push prompts you did not trigger:
 - [NIST Special Publication 800-63B (revision 4)](https://pages.nist.gov/800-63-4/sp800-63b.html) (checked 2026-12-08)
 - [Electronic Frontier Foundation — How to: Avoid Phishing Attacks](https://ssd.eff.org/module/how-avoid-phishing-attacks) (checked 2026-12-08)
 - [CISA — Implementing Phishing-Resistant MFA (fact sheet, October 2022)](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) (checked 2026-12-08)
+- [Google — Fighting cookie theft using device bound sessions (Chromium blog, April 2024)](https://blog.google/chromium/fighting-cookie-theft-using-device/) (checked 2026-12-08)
+- [Microsoft Security — From cookie theft to BEC: Attackers use AiTM phishing sites as entry point to further financial fraud](https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/) (checked 2026-12-08)
+- [Google Account Help — Sign in with backup codes](https://support.google.com/accounts/answer/1187538) (checked 2026-12-08)
+- [US Federal Trade Commission — SIM swap scams: how to protect yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-08)
+- [GitHub Docs — Configuring two-factor authentication recovery methods](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-recovery-methods) (checked 2026-12-08)
+- [GitHub Docs — Recovering your account if you lose your 2FA credentials](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials) (checked 2026-12-08)

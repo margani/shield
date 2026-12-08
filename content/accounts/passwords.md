@@ -48,7 +48,7 @@ Turn on [two-step sign-in](two-step-sign-in.md) or [passkeys](passkeys.md) where
 ## What this does not protect against
 
 - A strong, unique password does **not** stop real-time [phishing](phishing.md) if you type or paste it into a lookalike site yourself (though a password manager's autofill often refuses to fill on the wrong domain).
-- It does **not** protect an account if your device is infected with infostealer malware or [spyware](spyware.md) that reads what you type or steals active browser session cookies.
+- It does **not** protect an account if your device is infected with infostealer malware or [spyware](spyware.md) that reads what you type or copies your browser's sign-in cookies: Google says such malware sends all of a browser's authentication cookies to the attacker, which gets around two-step sign-in.
 - A password manager cannot stop attackers from guessing weak security questions if a site still uses them; put random generated strings from your manager into security question answers too.
 
 ## If it already happened
@@ -57,7 +57,7 @@ If you discover a password was exposed in a data breach or used by someone else:
 
 1. **Change the password immediately** on the affected account using a fresh, randomly generated password from your manager.
 2. **Change the password on every other site** where you reused that password or a close variation—starting with your primary email and bank.
-3. **Sign out of all active sessions** in the account's security settings so stolen session cookies stop working.
+3. **Sign out of all sessions and devices**, not only the ones you do not recognize, in the account's security settings, so that whoever had the password loses access. Microsoft, for example, offers **Sign out everywhere** under its additional security options for when someone might have unauthorized access; it can take up to 24 hours, and Xbox consoles must be signed out separately.
 4. **Enable [two-step sign-in](two-step-sign-in.md)** (avoiding SMS where better options exist) and check [account recovery](account-recovery.md) settings to make sure the attacker did not add their own email, phone number, or forwarding rule.
 
 ## Sources
@@ -67,3 +67,6 @@ If you discover a password was exposed in a data breach or used by someone else:
 - [UK National Cyber Security Centre — Top tips for staying secure online: Protect your accounts](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts) (checked 2026-12-08)
 - [NIST Special Publication 800-63B (revision 4)](https://pages.nist.gov/800-63-4/sp800-63b.html) (checked 2026-12-08)
 - [Bitwarden — Encryption Protocols](https://bitwarden.com/help/what-encryption-is-used/) (checked 2026-12-08)
+- [Google — Fighting cookie theft using device bound sessions (Chromium blog, April 2024)](https://blog.google/chromium/fighting-cookie-theft-using-device/) (checked 2026-12-08)
+- [Google Account Help — See devices with account access](https://support.google.com/accounts/answer/3067630) (checked 2026-12-08)
+- [Microsoft Support — How to sign out of your Microsoft account everywhere](https://support.microsoft.com/en-gb/topic/8bee7444-6420-4ec1-b26c-40433fbaf9b0) (checked 2026-12-08)
