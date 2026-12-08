@@ -37,6 +37,7 @@ Because official app stores and circumvention websites are often blocked too, pr
 
 ## What this does not protect against
 
+- **Legal risk of using the tool itself**: EFF warns that whoever controls your connection may notice that you are using a particular circumvention tool and take action against you or others. In some countries the tools themselves are restricted: Freedom House reports that in Iran the sale and distribution of VPNs was criminalized in 2023 and that in February 2024 the Supreme Council of Cyberspace prohibited the use of unlicensed VPNs. Check the current rules where you are.
 - **Circumvention is NOT anonymity**: EFF says a VPN hides your outgoing traffic from your ISP and the local network, **not** from the VPN provider, which can keep logs of the websites you access; a VPN is not a tool for anonymity, and sites can still track you through cookies or fingerprinting. For anonymity, EFF says **Tor** is a better choice than a VPN.
 - **Complete internet shutdowns (blackouts)**: If authorities physically cut networks or allow only a short list of approved services ("whitelist" mode), no ordinary VPN or Tor bridge can reach the outside internet. (Briar can still pass messages between nearby devices over Bluetooth or Wi-Fi, or via memory cards, but it cannot reach the outside internet either.)
 - **Endpoint surveillance**: No VPN or Tor tunnel protects your messages if [spyware](spyware.md) is already running on your device or if your phone is seized unlocked.
@@ -64,3 +65,4 @@ If your usual circumvention tool stops working, or you realised you installed an
 - [Briar — How it works](https://briarproject.org/how-it-works/) (checked 2026-12-08)
 - [EFF Surveillance Self-Defense — Choosing the VPN That's Right for You](https://ssd.eff.org/module/choosing-vpn-thats-right-you) (checked 2026-12-08)
 - [Google Account Help — Unusual sign-in location detected](https://support.google.com/accounts/answer/2506340?hl=en) (checked 2026-12-08)
+- [Freedom House — Iran: Freedom on the Net 2024](https://freedomhouse.org/country/iran/freedom-net/2024) (checked 2026-12-08)

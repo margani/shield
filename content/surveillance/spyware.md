@@ -31,6 +31,8 @@ If your [threat model](threat-modelling.md) includes targeted state or commercia
 - **Install [updates](software-updates.md) immediately**: Never wait weeks to apply iOS, Android, or browser security patches.
 - **Reboot your phone regularly** (the US NSA's guidance says once a week): some advanced exploits live only in memory and do not survive a restart, so the attacker has to infect the phone again. This only works sometimes—an attacker with a zero-click exploit can simply send it again.
 - **Don't open links or attachments from unknown senders**, as Apple advises; Lockdown Mode (above) also blocks link previews in Messages.
+- **Keep link previews off**: EFF warns that a link preview can reveal to the website that you are sharing it on Signal. Signal's previews are off by default; if you turned them on, turn off **Generate Link Previews** under Chats.
+- **Treat strange calls from unknown numbers as a warning sign, not a safe ignore**: Amnesty International reports that in 2019 a WhatsApp flaw let attackers try to install spyware with a call the target did not even need to answer, sometimes several times during the night, and the call could then vanish from the call log. Keep WhatsApp and your phone updated; if you are at high risk and notice calls like this, take a screenshot of the call log and ask an expert for help.
 - **Use disappearing messages** for sensitive chats: in Signal they are removed from your device and your contacts' devices, so a later compromise finds less history (though the people you talk to can still take screenshots).
 
 ### 3. Beware fake "anti-spyware scanner" apps
@@ -64,3 +66,4 @@ Apple's real threat notifications appear on your device and at the top of accoun
 - [SecurityWeek — Turn Off, Turn On: Simple Step Can Thwart Top Phone Hackers](https://www.securityweek.com/turn-turn-simple-step-can-thwart-top-phone-hackers/) (checked 2026-12-08)
 - [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-08)
 - [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)
+- [Amnesty International Security Lab — NSO Group tools abused WhatsApp to target human rights defenders with invasive spyware](https://securitylab.amnesty.org/latest/2019/10/nso-group-tools-abused-whatsapp-to-target-human-rights-defenders-with-invasive-spyware/) (checked 2026-12-08)

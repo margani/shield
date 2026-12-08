@@ -41,7 +41,7 @@ Many people pick a messenger based on convenience or channel size. In practice, 
 
 - **An unsafe contact or infected phone**: Even the best messenger cannot protect messages if the other person takes screenshots or keeps logs of them, and the EFF warns that encrypted communications can be compromised if a device is (for example by [spyware](spyware.md)).
 - **Blocked networks**: If a government blocks Signal or SimpleX directly, you may also need [censorship circumvention](censorship-and-circumvention.md) tools such as a trusted VPN, Tor, or a Signal proxy.
-- **Unencrypted backups**: WhatsApp's chat backup to iCloud or Google Drive is not covered by end-to-end encryption unless you turn on its encrypted backup.
+- **Unencrypted backups**: WhatsApp's chat backup to iCloud or Google Drive is not covered by end-to-end encryption unless you turn on its encrypted backup, and EFF notes that anyone you chat with can also back up their own copy of your chats. The same applies beyond WhatsApp: Apple says that with standard iCloud data protection, iCloud Backup includes a copy of the Messages in iCloud encryption key, and Messages in iCloud is end-to-end encrypted only when iCloud Backup is off or Advanced Data Protection is on.
 
 ## If it already happened
 
@@ -67,3 +67,5 @@ If you realised you shared sensitive information in an unencrypted messenger (li
 - [Electronic Frontier Foundation — What Should I Know About Encryption? (Surveillance Self-Defense)](https://ssd.eff.org/module/what-should-i-know-about-encryption) (checked 2026-12-08)
 - [CISA — Implementing Phishing-Resistant MFA (fact sheet, October 2022)](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) (checked 2026-12-08)
 - [Electronic Frontier Foundation — How to: Understand and Circumvent Network Censorship (Surveillance Self-Defense)](https://ssd.eff.org/module/understanding-and-circumventing-network-censorship) (checked 2026-12-08)
+- [Electronic Frontier Foundation — How to: Use WhatsApp (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-whatsapp) (checked 2026-12-08)
+- [Apple Support — iCloud data security overview](https://support.apple.com/en-us/102651) (checked 2026-12-08)

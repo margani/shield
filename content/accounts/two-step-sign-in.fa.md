@@ -27,7 +27,7 @@ lastChecked: 2026-12-08
 
 ### کدهای بازیابی را ایمن نگه دارید
 
-بسیاری از سرویس‌ها اجازه می‌دهند برای مرحله‌ی دوم **کدهای پشتیبان یک‌بارمصرف** بسازید؛ برای نمونه Google پیشنهاد می‌کند آن‌ها را برای روزی بسازید که گوشی‌تان گم می‌شود یا شماره‌تان عوض می‌شود، و هر کد پس از یک بار استفاده از کار می‌افتد. آن‌ها را جای امنی نگه دارید، مثلاً چاپ‌شده کنار مدارک مهم‌تان، و هرگز به کسی ندهید.
+بسیاری از سرویس‌ها اجازه می‌دهند برای مرحله‌ی دوم **کدهای پشتیبان یک‌بارمصرف** بسازید؛ برای نمونه Google پیشنهاد می‌کند آن‌ها را برای روزی بسازید که گوشی‌تان گم شود یا شماره‌تان عوض شود، و هر کد پس از یک بار استفاده از کار می‌افتد. آن‌ها را جای امنی نگه دارید، مثلاً چاپ‌شده کنار مدارک مهم‌تان یا، همان‌طور که GitHub توصیه می‌کند، در یک مدیر رمز عبور امن، و هرگز به کسی ندهید. گمشان نکنید: برای نمونه GitHub می‌گوید اگر ابزار ورود دومرحله‌ای‌تان را گم کنید و هیچ راه بازیابی‌ای نداشته باشید، دسترسی به حسابتان برای همیشه از دست رفته است.
 
 ### ابتدا برای حساب‌های حیاتی روشن کنید
 
@@ -65,3 +65,5 @@ lastChecked: 2026-12-08
 - [امنیت Microsoft — از سرقت کوکی تا کلاهبرداری ایمیلی تجاری (From cookie theft to BEC)](https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/) (بررسی‌شده در 2026-12-08)
 - [راهنمای حساب Google — ورود با کدهای پشتیبان (Sign in with backup codes)](https://support.google.com/accounts/answer/1187538) (بررسی‌شده در 2026-12-08)
 - [کمیسیون تجارت فدرال آمریکا (FTC) — کلاهبرداری تعویض سیم‌کارت: چطور از خود محافظت کنید (SIM swap scams)](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (بررسی‌شده در 2026-12-08)
+- [مستندات GitHub — تنظیم روش‌های بازیابی ورود دومرحله‌ای (Configuring two-factor authentication recovery methods)](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-recovery-methods) (بررسی‌شده در 2026-12-08)
+- [مستندات GitHub — بازیابی حساب در صورت گم کردن ابزار ورود دومرحله‌ای (Recovering your account if you lose your 2FA credentials)](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials) (بررسی‌شده در 2026-12-08)

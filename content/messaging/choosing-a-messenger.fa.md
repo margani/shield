@@ -41,7 +41,7 @@ lastChecked: 2026-12-08
 
 - **مخاطب نامطمئن یا گوشی آلوده**: بهترین پیام‌رسان هم نمی‌تواند از پیامی محافظت کند که طرف مقابل از آن اسکرین‌شات می‌گیرد یا سابقه‌اش را نگه می‌دارد، و EFF هشدار می‌دهد که اگر دستگاه آلوده شود (مثلاً به [جاسوس‌افزار](spyware.fa.md))، ارتباط رمزگذاری‌شده هم ممکن است لو برود.
 - **فیلترینگ و مسدودسازی شبکه**: اگر دولتی دسترسی مستقیم به سیگنال یا SimpleX را ببندد، در کنارش به ابزارهای [دور زدن سانسور](censorship-and-circumvention.fa.md) مثل VPN معتبر، Tor یا پراکسی سیگنال نیاز دارید.
-- **پشتیبان بدون رمز**: پشتیبان چت واتساپ روی iCloud یا Google Drive تا وقتی پشتیبان رمزگذاری‌شده را روشن نکنید، زیر پوشش رمزنگاری سرتاسری نیست.
+- **پشتیبان بدون رمز**: پشتیبان چت واتساپ روی iCloud یا Google Drive تا وقتی پشتیبان رمزگذاری‌شده را روشن نکنید، زیر پوشش رمزنگاری سرتاسری نیست، و به گفته‌ی EFF هر کسی که با او چت می‌کنید هم می‌تواند از نسخه‌ی خودش از گفتگوها پشتیبان بگیرد. این موضوع فقط مربوط به واتساپ نیست: به گفته‌ی Apple، با محافظت استاندارد داده‌ها در iCloud، پشتیبان iCloud یک نسخه از کلید رمزگذاری Messages in iCloud را در خود دارد، و Messages in iCloud فقط وقتی رمزنگاری سرتاسری دارد که پشتیبان iCloud خاموش یا Advanced Data Protection روشن باشد.
 
 ## اگر پیش آمده است
 
@@ -67,3 +67,5 @@ lastChecked: 2026-12-08
 - [بنیاد مرزهای الکترونیکی (EFF) — درباره‌ی رمزنگاری چه باید بدانم؟ (What Should I Know About Encryption)](https://ssd.eff.org/module/what-should-i-know-about-encryption) (بررسی‌شده در 2026-12-08)
 - [CISA — پیاده‌سازی احراز هویت چندمرحله‌ای مقاوم در برابر فیشینگ (Implementing Phishing-Resistant MFA، اکتبر ۲۰۲۲)](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) (بررسی‌شده در 2026-12-08)
 - [بنیاد مرزهای الکترونیکی (EFF) — شناخت و دور زدن سانسور شبکه (How to: Understand and Circumvent Network Censorship)](https://ssd.eff.org/module/understanding-and-circumventing-network-censorship) (بررسی‌شده در 2026-12-08)
+- [بنیاد مرزهای الکترونیکی (EFF) — راهنمای استفاده از WhatsApp (How to: Use WhatsApp)](https://ssd.eff.org/module/how-to-use-whatsapp) (بررسی‌شده در 2026-12-08)
+- [پشتیبانی Apple — نمای کلی امنیت داده‌ها در iCloud (iCloud data security overview)](https://support.apple.com/en-us/102651) (بررسی‌شده در 2026-12-08)

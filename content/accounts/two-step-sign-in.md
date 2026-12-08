@@ -27,7 +27,7 @@ Think of 2FA methods as a hierarchy from strongest to weakest:
 
 ### Protect your recovery codes
 
-Many services let you create **one-time backup codes** for the second step; Google, for example, suggests making them in case you lose your phone or change your number, and each code stops working once it is used. Keep them somewhere secure, such as printed with your important documents, and never share them with anyone.
+Many services let you create **one-time backup codes** for the second step; Google, for example, suggests making them in case you lose your phone or change your number, and each code stops working once it is used. Keep them somewhere secure, such as printed with your important documents or, as GitHub recommends, saved in a secure password manager, and never share them with anyone. Do not lose them: GitHub, for example, says that if you lose your two-factor credentials and cannot use any recovery method, you have permanently lost access to your account.
 
 ### Turn it on for your core accounts first
 
@@ -65,3 +65,5 @@ If you receive unexpected 2FA codes or push prompts you did not trigger:
 - [Microsoft Security — From cookie theft to BEC: Attackers use AiTM phishing sites as entry point to further financial fraud](https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/) (checked 2026-12-08)
 - [Google Account Help — Sign in with backup codes](https://support.google.com/accounts/answer/1187538) (checked 2026-12-08)
 - [US Federal Trade Commission — SIM swap scams: how to protect yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-08)
+- [GitHub Docs — Configuring two-factor authentication recovery methods](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-recovery-methods) (checked 2026-12-08)
+- [GitHub Docs — Recovering your account if you lose your 2FA credentials](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials) (checked 2026-12-08)

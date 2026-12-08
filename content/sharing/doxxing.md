@@ -34,10 +34,11 @@ Each piece of information about you—an address, an old username, a family memb
 
 ### 4. Scrub domains and public registries where possible
 
-If you run a personal website or newsletter, look up your own domain with ICANN's Registration Data Lookup Tool to see what is published about it. WIPO notes that in most cases the public listing now shows a privacy or proxy service, or "Redacted for Privacy", rather than the real owner, but anyone can still ask the registrar to disclose the registrant's identity and contact details. So give your registrar only details you could live with being disclosed.
+If you run a personal website or newsletter, look up your own domain with ICANN's Registration Data Lookup Tool to see what is published about it. WIPO notes that in most cases the public listing now shows a privacy or proxy service, or "Redacted for Privacy", rather than the real owner, but the registrar can still be asked to disclose the registrant's identity; WIPO says such a request must state a good-faith belief that the requester has a legally legitimate need for the data and explain its legal basis. So give your registrar only details you could live with being disclosed.
 
 ## What this does not protect against
 
+- **Large leaks of national databases**: Data held by banks and other large institutions can leak in bulk, and you cannot remove it yourself. In 2024, for example, CyberScoop reported that a group called IRLeaks claimed to hold complete details of several million customers of Iranian banks, including account numbers, full names, dates of birth and addresses.
 - **Public records**: EFF notes that data brokers keep scraping public records and repopulating their listings, so information you had removed can come back.
 - **People who already know you offline**: Acquaintances, coworkers, or ex-partners can leak information they legitimately learned in person.
 - **Platform delays**: Removing data from search indexes and data brokers takes time and sometimes repopulates later.
@@ -60,5 +61,6 @@ If someone has published your private details or threatened to dox you:
 - [Signal Blog — Keep your phone number private with Signal usernames](https://signal.org/blog/phone-number-privacy-usernames/) (checked 2026-12-08)
 - [Telegram FAQ](https://telegram.org/faq) (checked 2026-12-08)
 - [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-08)
-- [WIPO — Q&A: domain name registrant data and the UDRP](https://www.wipo.int/ar/web/amc/domain-name-disputes/gdrp) (checked 2026-12-08)
+- [WIPO — Q&A: domain name registrant data and the UDRP](https://www.wipo.int/amc/en/domains/gdpr/) (checked 2026-12-08)
 - [US Federal Trade Commission — SIM swap scams: how to protect yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-08)
+- [CyberScoop — Major Iranian IT vendor paying large ransom to resolve recent cyberattack](https://cyberscoop.com/iranian-it-vendor-ransom-cyberattack-banks/) (checked 2026-12-08)

@@ -48,8 +48,12 @@ Laws vary sharply by country:
 If a border officer or checkpoint agent searched, unlocked, imaged, or temporarily took your phone or laptop:
 
 1. **Assume everything stored on that device—and any account still logged in—was copied.**
-2. **Change your [passwords](passwords.md)**: the Center for Democracy & Technology advises changing passwords after a search, because US border officers may record and keep any passwords they obtain. In Signal, EFF advises unlinking any linked device you do not recognise.
-3. **If the device was taken out of your sight** and you suspect tampering, write down what happened and have the device reviewed by someone qualified, as CPJ advises (for example your organisation's tech team, or **[Access Now's Digital Security Helpline](https://www.accessnow.org/help/)** if you work in civil society).
+2. **Work from a different device you trust**: EFF advises logging into a computer you believe is safe to change your passwords, not the device that may be compromised.
+3. **Change the [passwords](passwords.md) of every account that device could reach**, as the Digital First Aid Kit advises, and turn on [two-step sign-in](two-step-sign-in.md). This matters wherever the search happened; at the US border in particular, the Center for Democracy & Technology warns that officers may record and keep any passwords they obtain, and CPJ says that if you handed login details to a border guard you should change them.
+4. **Remove the device from your accounts**: the Digital First Aid Kit advises removing that device's authorization from all accounts. In Signal, EFF advises unlinking any linked device you do not recognise; in Telegram, open Settings > Devices (or Privacy & Security > Active Sessions) and terminate the sessions you do not want, as Telegram's FAQ explains.
+5. **Replace your backup codes**: Google, for example, says that creating a new set of backup codes makes the old set inactive, and that you can create a new set if you think your codes were stolen.
+6. **Tell the people you work with**: the Digital First Aid Kit advises privately informing the key and high-risk contacts you work with.
+7. **Stop trusting the device until it is checked**: the Digital First Aid Kit says you may want to treat the device as untrusted or compromised; for a computer it suggests reinstalling the operating system, and for a phone moving to a new device if it was compromised. If the device was taken out of your sight and you suspect tampering, write down what happened and have the device reviewed by someone qualified before you wipe it, as CPJ advises (for example your organisation's tech team, or **[Access Now's Digital Security Helpline](https://www.accessnow.org/help/)** if you work in civil society). EFF also suggests taking a computer you think is infected to a security expert.
 
 ## Sources
 
@@ -65,3 +69,7 @@ If a border officer or checkpoint agent searched, unlocked, imaged, or temporari
 - [Center for Democracy & Technology — Protecting Electronic Devices When Crossing U.S. Borders](https://cdt.org/insights/protecting-electronic-devices-when-crossing-u-s-borders/) (checked 2026-12-08)
 - [Committee to Protect Journalists — Nothing to Declare: CPJ's advice for journalists crossing a U.S. border](https://cpj.org/reports/2018/10/nothing-to-declare-us-border-safety-journalist/) (checked 2026-12-08)
 - [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)
+- [CIRCL — Devices Lost? Stolen? Seized? (Digital First Aid Kit)](https://circl.lu/pub/dfak/DevicesSeized/) (checked 2026-12-08)
+- [Electronic Frontier Foundation — How Do I Protect Myself Against Malware? (Surveillance Self-Defense)](https://ssd.eff.org/module/how-do-i-protect-myself-against-malware) (checked 2026-12-08)
+- [Telegram — Telegram FAQ](https://telegram.org/faq) (checked 2026-12-08)
+- [Google Account Help — Sign in with backup codes](https://support.google.com/accounts/answer/1187538) (checked 2026-12-08)
