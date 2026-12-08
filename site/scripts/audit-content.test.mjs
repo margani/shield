@@ -32,6 +32,7 @@ const EN = "accounts/passwords.md"
 
 test("a correct pair passes", () => assert.equal(run().status, 0, run().stderr))
 const bad = {
+  "invalid front matter": [edit(EN, "title: T", "title: T: colon"), /front matter is not valid YAML/],
   "missing twin": [(f) => ({ [EN]: f[EN] }), /no Persian twin/],
   "missing heading": [edit(EN, "## Why it matters", "## Why"), /differ from the template/],
   "no lastChecked": [edit(EN, "lastChecked: 2026-12-01\n", ""), /lastChecked/],

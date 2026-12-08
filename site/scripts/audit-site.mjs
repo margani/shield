@@ -68,6 +68,11 @@ for (const [name, viewport] of [
     }))
     const fa = at.endsWith(".fa")
     if (s.lang !== (fa ? "fa" : "en") || s.dir !== (fa ? "rtl" : "ltr")) fails.push(`${name} ${at}: lang=${s.lang} dir=${s.dir}`)
+    // In right-to-left text an unisolated command shows reordered: "/obfs4" read as "obfs4/".
+    const rtlCode = await page.$$eval("article code", (all) =>
+      all.filter((c) => getComputedStyle(c).direction !== "ltr").map((c) => c.textContent),
+    )
+    if (rtlCode.length) fails.push(`${name} ${at}: code not left-to-right: ${rtlCode[0]}`)
     if (!s.title) fails.push(`${name} ${at}: no h1`)
     if (s.wide > 0) fails.push(`${name} ${at}: scrolls sideways by ${s.wide}px`)
     if (s.local.length || s.session.length) fails.push(`${name} ${at}: stored ${[...s.local, ...s.session]}`)

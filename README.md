@@ -7,7 +7,7 @@ security and privacy to ordinary people: accounts, devices, messages, identity,
 scams, surveillance and censorship, and safe choices online.
 
 Separ (سپر) means "shield". Status: early draft, not
-yet reviewed, and the topic pages are not written yet. The plan is in the issues.
+yet reviewed by people other than its authors. The plan is in the issues.
 
 ## Principles
 
