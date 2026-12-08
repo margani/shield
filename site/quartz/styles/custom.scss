@@ -529,3 +529,17 @@ html[lang="fa"] {
   #quartz-body > footer { direction: rtl; }
   .breadcrumb-element p { margin: 0 0.4rem; }
 }
+
+// A previewed card covered the other choices.
+body[data-slug="index"] .popover,
+body[data-slug="index.fa"] .popover { display: none !important; }
+
+@media all and (max-width: 800px) {
+  .sep-tools .flex-component > div:first-child { flex: 1; }
+  .sep-tools .search { width: 100%; }
+}
+
+html[lang="fa"] article ol { list-style-type: persian; }
+
+article blockquote.callout[data-callout="warning"] .callout-title { color: #8a4b00; }
+:root[saved-theme="dark"] article blockquote.callout[data-callout="warning"] .callout-title { color: #f0c27b; }

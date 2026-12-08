@@ -19,6 +19,8 @@ export const SeparFrame: PageFrame = {
     left,
     footer,
   }: PageFrameProps) {
+    // The home page gives no advice itself: its draft note goes under the choices, not above them.
+    const home = /^index(\.fa)?$/.test(componentData.fileData?.slug ?? "")
     return (
       <>
         <header class="sep-top">
@@ -44,10 +46,11 @@ export const SeparFrame: PageFrame = {
               ))}
             </div>
           </div>
-          <Draft {...componentData} />
+          {!home && <Draft {...componentData} />}
           <Checked {...componentData} />
           <Happened {...componentData} />
           <Content {...componentData} />
+          {home && <Draft {...componentData} />}
           <hr />
           <div class="page-footer">
             {afterBody.map((BodyComponent) => (

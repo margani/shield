@@ -322,6 +322,22 @@ for (const [width, height] of [[1280, 800], [390, 844]]) {
       const cards = page.locator(".center > article > .markdown-rendered > ul").first().locator("a")
       const hrefs = await cards.evaluateAll((all) => all.map((a) => a.href))
       if (hrefs.length !== 6) fails.push(`${where}: ${hrefs.length} cards, expected 6`)
+      // The preview of a hovered card covered the other choices.
+      await page.mouse.move(0, 0)
+      await cards.nth(1).hover()
+      await page.waitForTimeout(1500)
+      if (await page.locator(".popover:visible").count()) fails.push(`${where}: a preview covers the cards`)
+      await page.mouse.move(0, 0)
+      const after = await page.evaluate(() => {
+        const note = document.querySelector(".center .draft")
+        const last = document.querySelector(".center > article")
+        return !note || !!(last.compareDocumentPosition(note) & Node.DOCUMENT_POSITION_FOLLOWING)
+      })
+      if (!after) fails.push(`${where}: the draft note stands between the question and the cards`)
+      if (width < 800) {
+        const search = await page.locator(".sep-tools .search-button").boundingBox()
+        if (search.width < width / 2) fails.push(`${where}: search is ${Math.round(search.width)}px wide`)
+      }
       const paths = await page.locator(".center > article > .markdown-rendered > h2 ~ ul a").evaluateAll((all) => all.map((a) => a.pathname))
       if (paths.length !== 3) fails.push(`${where}: ${paths.length} path cards, expected 3`)
       for (let i = 0; i < hrefs.length; i++) {
@@ -354,6 +370,22 @@ for (const [width, height] of [[1280, 800], [390, 844]]) {
       const top = await page.evaluate(() => document.getElementById(decodeURIComponent(location.hash.slice(1)))?.getBoundingClientRect().top)
       if (!(top >= -1 && top < height / 2)) fails.push(`${where}: the jump button lands at ${top}`)
       await page.locator(".page-footer .learning-paths .lp-card").first().waitFor({ timeout: 5000 })
+      // Persian pages counted in Latin digits.
+      const pos = await page.locator(".lp-pos").first().textContent()
+      const marker = await page.locator("article ol").first().evaluate((e) => getComputedStyle(e).listStyleType)
+      if (suffix && (/[0-9]/.test(pos) || marker !== "persian")) fails.push(`${where}: Latin digits (${pos}, ${marker})`)
+      // The warning title was orange on cream, too faint to read (about 2.5:1).
+      await page.goto(home, { waitUntil: "load" })
+      const ratio = await page.locator(".callout[data-callout=warning]").evaluate((box) => {
+        const light = (c) => {
+          const [r, g, b] = c.match(/[\d.]+/g).map((v) => v / 255).map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+          return 0.2126 * r + 0.7152 * g + 0.0722 * b
+        }
+        const a = light(getComputedStyle(box.querySelector(".callout-title-inner")).color)
+        const b = light(getComputedStyle(box).backgroundColor)
+        return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05)
+      })
+      if (!(ratio >= 4.5)) fails.push(`${where}: warning title contrast ${ratio.toFixed(2)}`)
     } catch (e) {
       fails.push(`${where}: ${e.message.split("\n")[0]}`)
     }

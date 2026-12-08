@@ -23,7 +23,8 @@ function render(){
       var i=steps.indexOf(slug);if(i<0)return;
       var card=el("section","lp-card");
       var head=el("div","lp-head");head.appendChild(link(tw(pk),d[tw(pk)].title,"lp-title"));
-      head.appendChild(el("span","lp-pos",(i+1)+" / "+steps.length));card.appendChild(head);
+      var n=function(v){return fa?v.toLocaleString("fa-IR"):String(v)};
+      head.appendChild(el("span","lp-pos",fa?n(i+1)+" از "+n(steps.length):n(i+1)+" / "+n(steps.length)));card.appendChild(head);
       var nav=el("div","lp-nav");
       if(i>0)nav.appendChild(link(tw(steps[i-1]),(fa?"\\u2192 ":"\\u2190 ")+d[tw(steps[i-1])].title,"lp-prev"));
       if(i<steps.length-1)nav.appendChild(link(tw(steps[i+1]),d[tw(steps[i+1])].title+(fa?" \\u2190":" \\u2192"),"lp-next"));
