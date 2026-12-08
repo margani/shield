@@ -526,7 +526,7 @@ html { scroll-behavior: auto; }
 .sep-tools .search-button p { margin: 0; }
 
 html[lang="fa"] {
-  #quartz-body > footer { direction: rtl; }
+  #quartz-body > footer { direction: rtl; p { text-align: right; } }
   .breadcrumb-element p { margin: 0 0.4rem; }
 }
 
@@ -541,5 +541,5 @@ body[data-slug="index.fa"] .popover { display: none !important; }
 
 html[lang="fa"] article ol { list-style-type: persian; }
 
-article blockquote.callout[data-callout="warning"] .callout-title { color: #8a4b00; }
-:root[saved-theme="dark"] article blockquote.callout[data-callout="warning"] .callout-title { color: #f0c27b; }
+article blockquote.callout[data-callout="warning"] .callout-title-inner > p { color: #8a4b00; }
+:root[saved-theme="dark"] article blockquote.callout[data-callout="warning"] .callout-title-inner > p { color: #f0c27b; }
