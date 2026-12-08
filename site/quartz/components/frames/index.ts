@@ -2,6 +2,7 @@ import { PageFrame } from "./types"
 import { DefaultFrame } from "./DefaultFrame"
 import { FullWidthFrame } from "./FullWidthFrame"
 import { MinimalFrame } from "./MinimalFrame"
+import { SeparFrame } from "./SeparFrame"
 import { frameRegistry } from "./registry"
 
 export type { PageFrame, PageFrameProps } from "./types"
@@ -20,6 +21,7 @@ export type { RegisteredFrame } from "./registry"
  */
 const builtinFrames: Record<string, PageFrame> = {
   default: DefaultFrame,
+  separ: SeparFrame,
   "full-width": FullWidthFrame,
   minimal: MinimalFrame,
 }

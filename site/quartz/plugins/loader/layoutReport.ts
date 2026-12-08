@@ -168,6 +168,7 @@ function formatSlots(placements: LayoutPlacement[], indent: string, onlySlots?: 
 const BUILTIN_FRAME_IGNORED_SLOTS: Record<string, LayoutPosition[]> = {
   default: [],
   "full-width": ["left", "right"],
+  separ: ["right"],
   minimal: ["header", "beforeBody", "afterBody", "left", "right"],
 }
 

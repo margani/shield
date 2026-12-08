@@ -12,7 +12,7 @@ function render(){
   // A Persian page (name.fa) sits in the same paths as name; the box is then Persian wherever a
   // Persian twin exists, and English for the rest (a path with no Persian page yet).
   var fa=/\\.fa$/.test(slug||"");if(fa)slug=slug.replace(/\\.fa$/,"");
-  var side=document.querySelector(".sidebar.right");
+  var side=document.querySelector(".page-footer");
   if(!slug||!side||slug.indexOf("paths/")===0||typeof fetchData==="undefined")return;
   Promise.resolve(fetchData).then(function(d){
     d=(d&&d.content)||d;if(!d)return;
@@ -23,7 +23,8 @@ function render(){
       var i=steps.indexOf(slug);if(i<0)return;
       var card=el("section","lp-card");
       var head=el("div","lp-head");head.appendChild(link(tw(pk),d[tw(pk)].title,"lp-title"));
-      head.appendChild(el("span","lp-pos",(i+1)+" / "+steps.length));card.appendChild(head);
+      var n=function(v){return fa?v.toLocaleString("fa-IR"):String(v)};
+      head.appendChild(el("span","lp-pos",fa?n(i+1)+" از "+n(steps.length):n(i+1)+" / "+n(steps.length)));card.appendChild(head);
       var nav=el("div","lp-nav");
       if(i>0)nav.appendChild(link(tw(steps[i-1]),(fa?"\\u2192 ":"\\u2190 ")+d[tw(steps[i-1])].title,"lp-prev"));
       if(i<steps.length-1)nav.appendChild(link(tw(steps[i+1]),d[tw(steps[i+1])].title+(fa?" \\u2190":" \\u2192"),"lp-next"));
@@ -33,6 +34,6 @@ function render(){
         if(s===slug)li.textContent=d[tw(s)].title;else li.appendChild(link(tw(s),d[tw(s)].title));ol.appendChild(li)});
       det.appendChild(ol);card.appendChild(det);box.appendChild(card)});
     var dup=document.getElementById("learning-paths");if(dup)dup.remove();
-    if(box.children.length){box.insertBefore(el("h3","lp-heading",fa?"مسیرهای یادگیری":"Learning paths"),box.firstChild);side.insertBefore(box,side.firstChild)}
+    if(box.children.length){box.insertBefore(el("h3","lp-heading",fa?"مسیرهای یادگیری":"Learning paths"),box.firstChild);side.appendChild(box)}
   })}
 render();document.addEventListener("nav",render)})()`

@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
-# The layout of margani/shahrvand. Anything that would load from another site or remember what a
-# reader opened is off; scripts/postbuild.mjs makes the graph self-contained.
+# One column under a top bar (design A). Anything that would load from another site or remember what a
+# reader opened is off.
 configuration:
   pageTitle: Separ
-  pageTitleSuffix: ""
+  pageTitleSuffix: " · Separ"
   enableSPA: true
   enablePopovers: true
   analytics: null
@@ -24,24 +24,24 @@ configuration:
       code: ui-monospace
     colors:
       lightMode:
-        light: "#fbfbf9"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#1f6f5c"
-        tertiary: "#3d8b76"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#f4f6f5"
+        lightgray: "#dde4e1"
+        gray: "#7d8a85"
+        darkgray: "#2c3a35"
+        dark: "#14201d"
+        secondary: "#0f5c4c"
+        tertiary: "#177a65"
+        highlight: rgba(15, 92, 76, 0.08)
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#6fc3a9"
-        tertiary: "#3d8b76"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#101513"
+        lightgray: "#2d3a36"
+        gray: "#8a9a94"
+        darkgray: "#d2ddd9"
+        dark: "#eef3f1"
+        secondary: "#8fd9c0"
+        tertiary: "#5fb89d"
+        highlight: rgba(143, 217, 192, 0.1)
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
@@ -84,7 +84,7 @@ plugins:
     enabled: true
     order: 30
   - source: "@quartz-community/table-of-contents"
-    enabled: true
+    enabled: false
     order: 50
     layout:
       position: right
@@ -149,7 +149,7 @@ plugins:
   - source: "@quartz-community/tag-page"
     enabled: false
   - source: "@quartz-community/explorer"
-    enabled: true
+    enabled: false
     options:
       # Remembering open folders would record what the reader looked at.
       useSavedState: false
@@ -168,7 +168,7 @@ plugins:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 10
@@ -181,7 +181,7 @@ plugins:
       groupOptions:
         grow: true
   - source: "@quartz-community/backlinks"
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 50
@@ -201,7 +201,7 @@ plugins:
       position: beforeBody
       priority: 30
   - source: "@quartz-community/page-title"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 10
@@ -245,7 +245,7 @@ plugins:
   - source: "@quartz-community/recent-notes"
     enabled: false
   - source: "@quartz-community/spacer"
-    enabled: true
+    enabled: false
     options: {}
     order: 25
     layout:
@@ -290,7 +290,7 @@ layout:
         beforeBody: []
         left: []
         right: []
-    content: {}
+    content:
+      template: separ
     folder:
-      positions:
-        right: []
+      template: separ

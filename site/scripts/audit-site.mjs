@@ -4,7 +4,7 @@
 // uses the page as a reader would, and checks that the offline copy is stored only on request and is removed again.
 //   node scripts/audit-site.mjs http://127.0.0.1:8798
 // Exit 0 passed, 1 failed, 2 could not run.
-import { readdirSync, statSync } from "node:fs"
+import { readdirSync, readFileSync, statSync } from "node:fs"
 import { join, relative, dirname, sep } from "node:path"
 import { fileURLToPath } from "node:url"
 import { chromium } from "playwright"
@@ -89,9 +89,9 @@ for (const l of links) {
   if (!r.ok) fails.push(`dead link ${l} (${r.status})`)
 }
 
-// A reader using the layout: moving around, folders, graph, search, theme, reader mode and the
+// A reader using the layout: moving around, search, theme, reader mode and the
 // language button. Only what the privacy page names may be stored.
-const ALLOWED = ["theme", "separ.lang", "separ.reader.v1", "explorerScrollTop", "search-term"]
+const ALLOWED = ["theme", "separ.lang", "separ.reader.v1", "search-term"]
 {
   const context = await browser.newContext({ viewport: { width: 1280, height: 800 } })
   const page = await context.newPage()
@@ -107,15 +107,9 @@ const ALLOWED = ["theme", "separ.lang", "separ.reader.v1", "explorerScrollTop", 
   }
   try {
     await page.goto(base + "/", { waitUntil: "load" })
-    await page.locator(".explorer .folder-icon").first().click()
-    await stored("folder opened")
-    await page.locator("article a.internal").first().click()
+    await page.locator(".sep-nav a").last().click()
     await page.waitForURL(base + "/privacy")
-    await stored("in-site link", "explorerScrollTop")
-    await page.locator(".global-graph-icon").click()
-    await page.locator(".global-graph-outer canvas").waitFor()
-    await stored("graph")
-    await page.keyboard.press("Escape")
+    await stored("in-site link")
     await page.locator(".search-button").click()
     await page.keyboard.type("privacy")
     await page.locator(".result-card").first().waitFor()
@@ -189,7 +183,7 @@ const ALLOWED = ["theme", "separ.lang", "separ.reader.v1", "explorerScrollTop", 
   await context.close()
 }
 
-// A link to a section must stop below the sticky title row, which painted over the heading.
+// A link to a section must land on its heading, with nothing painted over it.
 for (const viewport of [{ width: 900, height: 500 }, { width: 390, height: 844 }]) {
   const context = await browser.newContext({ viewport })
   const page = await context.newPage()
@@ -202,68 +196,11 @@ for (const viewport of [{ width: 900, height: 500 }, { width: 390, height: 844 }
       await page.goto("about:blank")
       await page.goto(`${base}${from}#${encodeURIComponent(id)}`, { waitUntil: "load" })
       await page.waitForTimeout(2000)
-      const { top, cover } = await page.evaluate((id) => ({
-        top: document.getElementById(id).getBoundingClientRect().top,
-        // The stuck row is the title on wide screens and the top toolbar on a phone.
-        cover: document.querySelector(innerWidth > 800 ? ".page-header" : ".sidebar.left").getBoundingClientRect().bottom,
-      }), id)
-      if (top > cover + 48) fails.push(`anchor on ${from}: heading at ${top}px leaves a gap under the stuck row (${cover}px)`)
-      if (top < cover - 1) fails.push(`anchor on ${from}: heading at ${top}px is under the stuck row (${cover}px, ${viewport.width}px wide)`)
+      const top = await page.evaluate((id) => document.getElementById(id).getBoundingClientRect().top, id)
+      if (top < -1 || top > 48) fails.push(`anchor on ${from}: heading at ${top}px (${viewport.width}px wide)`)
     }
   } catch (e) {
     fails.push(`anchor: ${e.message.split("\n")[0]}`)
-  }
-  checked++
-  await context.close()
-}
-
-// A restored list position must not leave the current page out of view, in either language.
-for (const from of ["/privacy", "/privacy.fa"]) {
-  const context = await browser.newContext({ viewport: { width: 1280, height: 420 } })
-  const page = await context.newPage()
-  watch(context, () => "explorer")
-  try {
-    await page.goto(base + from, { waitUntil: "load" })
-    await page.waitForTimeout(700)
-    await page.evaluate(() => sessionStorage.setItem("explorerScrollTop", "0"))
-    await page.reload({ waitUntil: "load" })
-    await page.waitForTimeout(700)
-    const r = await page.evaluate(() => {
-      const list = document.querySelector(".explorer-ul")
-      const a = list.querySelector(".active")?.getBoundingClientRect()
-      if (!a) return { seen: false, y: scrollY, marked: false }
-      const l = list.getBoundingClientRect()
-      return { seen: a.top >= l.top - 1 && a.bottom <= l.bottom + 1, y: scrollY }
-    })
-    if (!r.seen || r.y) fails.push(`explorer on ${from}: current page not shown ${JSON.stringify(r)}`)
-  } catch (e) {
-    fails.push(`explorer: ${e.message.split("\n")[0]}`)
-  }
-  checked++
-  await context.close()
-}
-
-// The phone drawer in a short window shows the current page when it is opened.
-{
-  const context = await browser.newContext({ viewport: { width: 390, height: 300 } })
-  const page = await context.newPage()
-  watch(context, () => "drawer")
-  try {
-    await page.goto(base + "/privacy", { waitUntil: "load" })
-    await page.evaluate(() => sessionStorage.setItem("explorerScrollTop", "0"))
-    await page.reload({ waitUntil: "load" })
-    await page.waitForTimeout(700)
-    await page.locator(".explorer-toggle:visible").first().click()
-    await page.waitForTimeout(900)
-    const seen = await page.evaluate(() => {
-      const list = document.querySelector(".explorer-ul")
-      const a = list.querySelector(".active").getBoundingClientRect()
-      const l = list.getBoundingClientRect()
-      return a.top >= l.top - 1 && a.bottom <= Math.min(l.bottom, innerHeight) + 1
-    })
-    if (!seen) fails.push("drawer: current page not shown")
-  } catch (e) {
-    fails.push(`drawer: ${e.message.split("\n")[0]}`)
   }
   checked++
   await context.close()
@@ -299,8 +236,7 @@ for (const from of ["/privacy", "/privacy.fa"]) {
     await page.keyboard.press("Escape")
     await page.waitForTimeout(500)
     const after = await jump()
-    const cover = await page.evaluate(() => document.querySelector(".page-header").getBoundingClientRect().bottom)
-    if (after < cover - 1) fails.push(`reader anchor: after leaving, heading at ${after}px under the row (${cover}px)`)
+    if (after < -1 || after > 48) fails.push(`reader anchor: after leaving, heading at ${after}px`)
   } catch (e) {
     fails.push(`reader anchor: ${e.message.split("\n")[0]}`)
   }
@@ -366,22 +302,96 @@ for (const from of ["/privacy", "/privacy.fa"]) {
   await context.close()
 }
 
-// In a short window every table-of-contents entry can still be reached and clicked.
-{
-  const context = await browser.newContext({ viewport: { width: 1280, height: 450 } })
-  const page = await context.newPage()
-  watch(context, () => "short window")
-  try {
-    await page.goto(base + "/privacy", { waitUntil: "load" })
-    await page.waitForTimeout(500)
-    const links = page.locator(".toc a")
-    if (!(await links.count())) fails.push("short window: no table of contents")
-    for (const link of await links.all()) await link.click({ trial: true, timeout: 3000 })
-  } catch (e) {
-    fails.push(`short window: ${e.message.split("\n")[0]}`)
+// The way in (issue #21): from the home page a reader in trouble is one tap from the sourced steps,
+// and every topic is reachable from the top bar. No sidebar, file tree or graph.
+const topics = JSON.parse(readFileSync(join(publicDir, "..", "scripts", "topics.json"), "utf8"))
+const topicNames = topics.sections.flatMap((s) => s.topics.map((t) => `${s.id}/${t}`))
+for (const [width, height] of [[1280, 800], [390, 844]]) {
+  for (const suffix of ["", ".fa"]) {
+    const context = await browser.newContext({ viewport: { width, height } })
+    const page = await context.newPage()
+    const where = `way in ${suffix || ".en"} ${width}px`
+    watch(context, () => where)
+    const home = base + (suffix ? "/index.fa" : "/")
+    try {
+      await page.goto(home, { waitUntil: "load" })
+      if (await page.locator(".sidebar, .explorer, .graph").count()) fails.push(`${where}: a sidebar, file tree or graph is back`)
+      const nav = page.locator(".sep-nav a")
+      if ((await nav.count()) !== 3) fails.push(`${where}: ${await nav.count()} links in the top bar`)
+      for (const link of await nav.all()) await link.click({ trial: true, timeout: 3000 })
+      const cards = page.locator(".center > article > .markdown-rendered > ul").first().locator("a")
+      const hrefs = await cards.evaluateAll((all) => all.map((a) => a.href))
+      if (hrefs.length !== 6) fails.push(`${where}: ${hrefs.length} cards, expected 6`)
+      // The preview of a hovered card covered the other choices.
+      await page.mouse.move(0, 0)
+      await cards.nth(1).hover()
+      await page.waitForTimeout(1500)
+      if (await page.locator(".popover:visible").count()) fails.push(`${where}: a preview covers the cards`)
+      await page.mouse.move(0, 0)
+      const after = await page.evaluate(() => {
+        const note = document.querySelector(".center .draft")
+        const last = document.querySelector(".center > article")
+        return !note || !!(last.compareDocumentPosition(note) & Node.DOCUMENT_POSITION_FOLLOWING)
+      })
+      if (!after) fails.push(`${where}: the draft note stands between the question and the cards`)
+      if (width < 800) {
+        const search = await page.locator(".sep-tools .search-button").boundingBox()
+        if (search.width < width / 2) fails.push(`${where}: search is ${Math.round(search.width)}px wide`)
+      }
+      const paths = await page.locator(".center > article > .markdown-rendered > h2 ~ ul a").evaluateAll((all) => all.map((a) => a.pathname))
+      if (paths.length !== 3) fails.push(`${where}: ${paths.length} path cards, expected 3`)
+      for (let i = 0; i < hrefs.length; i++) {
+        await page.goto(home, { waitUntil: "load" })
+        await page.waitForTimeout(300)
+        // A tap on the card's corner, not on its words.
+        const card = page.locator(".center > article > .markdown-rendered > ul").first().locator("li").nth(i)
+        await card.scrollIntoViewIfNeeded()
+        const box = await card.boundingBox()
+        await page.mouse.click(box.x + box.width - 8, box.y + box.height - 8)
+        await page.waitForURL((u) => u.hash !== "", { timeout: 5000 })
+        await page.waitForTimeout(1500)
+        const at = await page.evaluate(() => {
+          const t = document.getElementById(decodeURIComponent(location.hash.slice(1)))
+          return { tag: t?.tagName, top: t?.getBoundingClientRect().top, fa: location.pathname.endsWith(".fa") }
+        })
+        if (at.tag !== "H2" || at.top < -1 || at.top > height / 2 || at.fa !== !!suffix)
+          fails.push(`${where}: card ${i + 1} does not land on its section ${JSON.stringify(at)}`)
+      }
+      await page.goto(home, { waitUntil: "load" })
+      await page.locator(".sep-nav a").nth(1).click()
+      await page.waitForURL(base + "/topics" + suffix)
+      await page.locator("article h2").first().waitFor()
+      const listed = await page.locator("article li a").evaluateAll((all) => all.map((a) => a.pathname))
+      const missing = topicNames.filter((t) => !listed.includes(`/${t}${suffix}`))
+      if (!topicNames.length || missing.length) fails.push(`${where}: all topics misses ${missing}`)
+      await page.goto(`${base}/scams/phishing${suffix}`, { waitUntil: "load" })
+      await page.locator(".sep-happened a").click()
+      await page.waitForTimeout(1500)
+      const top = await page.evaluate(() => document.getElementById(decodeURIComponent(location.hash.slice(1)))?.getBoundingClientRect().top)
+      if (!(top >= -1 && top < height / 2)) fails.push(`${where}: the jump button lands at ${top}`)
+      await page.locator(".page-footer .learning-paths .lp-card").first().waitFor({ timeout: 5000 })
+      // Persian pages counted in Latin digits.
+      const pos = await page.locator(".lp-pos").first().textContent()
+      const marker = await page.locator("article ol").first().evaluate((e) => getComputedStyle(e).listStyleType)
+      if (suffix && (/[0-9]/.test(pos) || marker !== "persian")) fails.push(`${where}: Latin digits (${pos}, ${marker})`)
+      // The warning title was orange on cream, too faint to read (about 2.5:1).
+      await page.goto(home, { waitUntil: "load" })
+      const ratio = await page.locator(".callout[data-callout=warning]").evaluate((box) => {
+        const light = (c) => {
+          const [r, g, b] = c.match(/[\d.]+/g).map((v) => v / 255).map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+          return 0.2126 * r + 0.7152 * g + 0.0722 * b
+        }
+        const a = light(getComputedStyle(box.querySelector(".callout-title-inner")).color)
+        const b = light(getComputedStyle(box).backgroundColor)
+        return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05)
+      })
+      if (!(ratio >= 4.5)) fails.push(`${where}: warning title contrast ${ratio.toFixed(2)}`)
+    } catch (e) {
+      fails.push(`${where}: ${e.message.split("\n")[0]}`)
+    }
+    checked++
+    await context.close()
   }
-  checked++
-  await context.close()
 }
 
 // Offline copy: stored on request, readable offline, gone after removal.

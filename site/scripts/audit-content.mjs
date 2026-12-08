@@ -59,7 +59,7 @@ const topicSlugs = topics.sections.flatMap((s) => s.topics.map((t) => `${s.id}/$
 const pathSlugs = topics.paths.map((p) => `paths/${p.id}`)
 // Every section has an index page, which is what gives its Explorer folder a title.
 const indexSlugs = [...topics.sections.map((s) => s.id), "paths"].map((id) => `${id}/index`)
-const known = new Set([...topicSlugs, ...pathSlugs, ...indexSlugs, "index", "privacy", "about/index", "about/updates"])
+const known = new Set([...topicSlugs, ...pathSlugs, ...indexSlugs, "index", "topics", "privacy", "about/index", "about/updates"])
 const names = new Set()
 for (const f of files) {
   const name = f.split("/").pop()
@@ -144,6 +144,16 @@ for (const [file, page] of parsed) {
       JSON.stringify(page.links) === JSON.stringify(twin.links.map((l) => l.replace(".fa.md", ".md"))),
       `${file}: path steps differ from the Persian twin`,
     )
+}
+
+// "All topics" is the only list of every topic since the sidebar went: it must name each one.
+for (const [list, suffix] of [["topics.md", ".md"], ["topics.fa.md", ".fa.md"]]) {
+  const page = parsed.get(list)
+  if (!page) continue
+  for (const slug of topicSlugs) {
+    const name = slug.split("/")[1] + suffix
+    if (files.includes(`${slug}${suffix}`)) check(page.links.includes(name), `${list}: does not list ${name}`)
+  }
 }
 
 const missing = [...known].filter((s) => !files.includes(`${s}.md`))
