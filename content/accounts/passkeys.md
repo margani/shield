@@ -36,7 +36,7 @@ A passkey is only as safe as the device and account that unlock it:
 
 On many websites, adding a passkey still leaves an old weak password or SMS recovery enabled as a "back door". After adding a passkey, check your account security settings:
 
-- Ensure the fallback password is unique and random (stored in your password manager), or disable password sign-in if the service allows passkey-only login.
+- Ensure the fallback password is unique and random (stored in your password manager). Some services go further: a Microsoft account can be made passwordless, while Google keeps your password as a way to sign in even after you add a passkey.
 - Remove SMS phone-number fallback where possible so an attacker cannot bypass your passkey via [SIM swapping](sim-swap-and-phone-fraud.md).
 
 ## What this does not protect against
@@ -52,8 +52,8 @@ On many websites, adding a passkey still leaves an old weak password or SMS reco
 If you lost the only device holding a passkey, or suspect someone gained access to your synced passkey vault:
 
 1. **Use your backup passkey, hardware key, or recovery codes** to sign in from another trusted device.
-2. **Revoke the lost device's passkey** inside the security settings of each important website (starting with primary email, banking, and Apple/Google).
-3. **If your synced vault or primary OS account was compromised**, change the master passphrase immediately, revoke active sessions, delete unknown passkeys, and inspect [account recovery](account-recovery.md) options.
+2. **Remove the lost device's passkey** from each important account's security settings, signed in from a device you still have. Google, for example, lets you remove a lost or stolen device's passkey this way.
+3. **If your synced vault or primary account was compromised**, follow the provider's steps for a hacked account; Google's are to change the password immediately, remove unfamiliar devices signed in to the account, correct any recovery phone or email you did not set, and remove third-party apps you do not recognise. Then review your [account recovery](account-recovery.md) options.
 4. If your phone was stolen while unlocked, follow the steps in [Lost or stolen device](lost-or-stolen-device.md) first.
 
 ## Sources
@@ -64,3 +64,6 @@ If you lost the only device holding a passkey, or suspect someone gained access 
 - [Privacy Guides — The Best Password Managers to Protect Your Privacy and Security](https://www.privacyguides.org/en/passwords/) (checked 2026-12-08)
 - [UK National Cyber Security Centre — Passkeys: what you need to know](https://www.ncsc.gov.uk/information/passkeys-what-you-need-to-know) (checked 2026-12-08)
 - [CISA — Implementing Phishing-Resistant MFA (fact sheet, October 2022)](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) (checked 2026-12-08)
+- [Microsoft Support — How to go passwordless with your Microsoft account](https://support.microsoft.com/en-us/account-billing/674ce301-3574-4387-a93d-916751764c43) (checked 2026-12-08)
+- [Google Account Help — Sign in with a passkey instead of a password](https://support.google.com/accounts/answer/13548313) (checked 2026-12-08)
+- [Google Account Help — Secure a hacked or compromised Google Account](https://support.google.com/accounts/answer/6294825) (checked 2026-12-08)

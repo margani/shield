@@ -21,19 +21,19 @@ On the flip side, people who lock down security without testing recovery sometim
 Open the security and recovery settings of your primary email, Apple Account, Google account, password manager, and bank:
 
 - **Remove old phone numbers and old email addresses** you no longer control or check.
-- **Never use the same email as both login and recovery**—and make sure your recovery email itself has a unique password and strong 2FA.
+- **Use a different address for recovery than the one you sign in with**: Google asks for an address you use regularly but not the one you sign in to your Google Account with. Protect that recovery email with its own unique password and [two-step sign-in](two-step-sign-in.md), since whoever controls it can help reset your account.
 - **Avoid SMS recovery where stronger recovery exists**. Where you can choose between a recovery key/code, a trusted recovery contact, or an authenticator app versus SMS, prefer the non-SMS options.
 
 ### 2. Save offline recovery keys and backup codes
 
 - **Apple Account**: Consider setting up a **28-character recovery key** or a **recovery contact** (someone you trust in real life) on iPhone under Settings > [your name] > Sign-In & Security, depending on whether you are confident you can store a physical key safely. Apple warns that a recovery key turns off its standard account recovery: if you lose the key and your trusted devices, you can be locked out permanently. A recovery contact gets no access to your account; they can only give you a code to enter on your own device.
-- **Google account & major services**: Download and store one-time 2FA backup codes, and register a **second FIDO2 security key or passkey** kept safely at home.
+- **Google account & major services**: Download and store one-time 2FA backup codes. If you use a security key, Google suggests getting an **extra key** that you keep in a safe place; without another second step, recovering an account after losing the key can take Google 3-5 business days.
 - **Encrypted messaging & vaults**: Save your Signal Secure Backups recovery key (a 64-character key that Signal cannot recover for you) or password manager emergency recovery details safely offline (for instance, printed in a locked drawer—not in plain cloud notes).
 - **Security questions**: Never give real answers like your high school or pet's name, which can often be found on social media. Generate random strings in your password manager and save them there.
 
 ### 3. Protect your phone number at the carrier
 
-Because many banks and local services still send password-reset codes by SMS, lock your mobile account with a **carrier port-out/account PIN** and enable any SIM-lock/number-lock protection your carrier offers (see [SIM swap and phone fraud](sim-swap-and-phone-fraud.md)).
+Because many banks and local services still send password-reset codes by SMS, the FTC advises setting up a **PIN or password on your mobile carrier account** to help protect it from unauthorised changes; your carrier's website explains how (see [SIM swap and phone fraud](sim-swap-and-phone-fraud.md)).
 
 ### 4. Review mail forwarding and connected apps
 
@@ -68,3 +68,6 @@ If you are locked out or believe someone hijacked your account:
 - [Signal — Introducing Signal Secure Backups](https://signal.org/blog/introducing-secure-backups/) (checked 2026-12-08)
 - [Bitwarden — Encryption Protocols](https://bitwarden.com/help/what-encryption-is-used/) (checked 2026-12-08)
 - [BBB — Scam Alert: Think twice before you message! Fake customer service accounts are targeting social media users](https://www.bbb.org/article/news-releases/31443-bbb-scam-alert-think-twice-before-you-message-fake-customer-service-accounts-are-targeting-social-media-users) (checked 2026-12-08)
+- [Google Account Help — Set up recovery options](https://support.google.com/accounts/answer/183723) (checked 2026-12-08)
+- [Google Account Help — Use a security key for 2-Step Verification](https://support.google.com/accounts/answer/6103523) (checked 2026-12-08)
+- [US Federal Trade Commission — SIM swap scams: how to protect yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-08)

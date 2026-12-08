@@ -44,8 +44,8 @@ If you are attending a sensitive meeting or protest where cell-tower records mat
 ## What this does not protect against
 
 - **SIM-based cell-tower tracking**: As long as your phone connects to a mobile network, the carrier—and anyone with legal access or a fake cell tower—knows your approximate location.
-- **Physical cameras and payment cards**: Automatic licence-plate readers, street CCTV, transit cards, and bank card swipes track physical presence regardless of phone settings.
-- **Turning off location does not hide your IP address**: Websites and apps still see your approximate city/ISP from your IP unless you use a VPN or Tor (see [network surveillance](network-surveillance.md)).
+- **Cameras, plate readers and cards**: Phone settings do not reach tracking outside the phone. EFF notes that automatic licence-plate readers record the plates of cars driving through an area, that police cameras and face recognition can identify people at protests, and that transit cards linked to you can reveal your travel; it suggests paying with cash where you can.
+- **Turning off location does not hide your IP address**: EFF notes that your IP address gives an indication of your general location; a VPN masks it, so to a website you appear to be wherever the VPN server is (see [network surveillance](network-surveillance.md)).
 
 ## If it already happened
 
@@ -66,3 +66,4 @@ If you find an unknown Bluetooth tracker, discover an abusive partner tracking y
 - [Apple iPhone User Guide — Control the location information you share on iPhone](https://support.apple.com/guide/iphone/control-the-location-information-you-share-iph3dd5f9be/ios) (checked 2026-12-08)
 - [Android Help — Find unknown trackers](https://support.google.com/android/answer/13658562?hl=en) (checked 2026-12-08)
 - [Privacy Guides — Privacy Respecting Web Browsers for PC and Mac](https://www.privacyguides.org/en/desktop-browsers/) (checked 2026-12-08)
+- [EFF Surveillance Self-Defense — Choosing the VPN That's Right for You](https://ssd.eff.org/module/choosing-vpn-thats-right-you) (checked 2026-12-08)

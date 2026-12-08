@@ -40,8 +40,8 @@ Screenshots often reveal far more than intended:
 ## What this does not protect against
 
 - **A recipient reposting or leaking privately shared content**: Once you send a photo or file to someone, you lose technical control over where it goes next—share sensitive material only with people you trust and in small [group chats](group-chats.md) with clear rules.
-- **Voice, writing style, and biometric identification**: Masking faces does not disguise distinctive voices in videos, unique slang, or gait.
-- **Platform retention**: Deleting a post on social media removes it from public view, not necessarily from archives, screenshots, or platform logs.
+- **Voice, clothing and other clues**: WITNESS warns that blurring faces is not enough on its own: disguise a voice that would reveal someone's identity, and check that clothing, tattoos, testimony or other sounds and details in the footage do not reveal names, licence plates or addresses.
+- **Platform retention**: Deleting something removes it from view, not necessarily from the company's systems. Google, for example, says deleted data is removed from view right away, but can stay in its encrypted backups for up to 6 months, and some information is kept longer for business or legal reasons.
 
 ## If it already happened
 
@@ -58,3 +58,5 @@ If you posted or sent something that exposed yourself or someone else:
 - [EFF Surveillance Self-Defense — Attending a Protest](https://ssd.eff.org/module/attending-protest) (checked 2026-12-08)
 - [Privacy Guides — Remove PII with Metadata Scrubbers and Data Redaction Tools](https://www.privacyguides.org/en/data-redaction/) (checked 2026-12-08)
 - [Electronic Frontier Foundation — List of Printers Which Do or Do Not Display Tracking Dots](https://www.eff.org/pages/list-printers-which-do-or-do-not-display-tracking-dots) (checked 2026-12-08)
+- [WITNESS — Minimizing Harm While Exposing Abuse (Ethical Guidelines for Using Eyewitness Video)](https://vae.witness.org/portfolio_page/minimizing-harm-while-exposing-abuse/) (checked 2026-12-08)
+- [Google Privacy & Terms — How Google retains data we collect](https://policies.google.com/technologies/retention?hl=en) (checked 2026-12-08)

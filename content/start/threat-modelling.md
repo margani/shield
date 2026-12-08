@@ -29,12 +29,12 @@ List the accounts, devices, files, and relationships that would hurt you most if
 
 ### 2. Who do I want to protect it from?
 
-Be specific. "Hackers" is too vague to plan against. Typical adversaries include:
+Be specific. "Hackers" is too vague to plan against. The EFF's examples of adversaries include:
 
-- **Opportunistic criminals and scammers**: automated credential-stuffing bots, [phishing](phishing.md) kits, and ransomware looking for any easy target.
-- **Someone with physical access**: an abusive partner, a roommate, a thief who snatches an unlocked phone, or border officials inspecting devices.
-- **Data brokers and commercial trackers**: apps, advertisers, and sites building profiles of your location and habits.
-- **Targeted state or corporate actors**: intelligence services, telecom providers, or employers with legal or technical power over local networks and hardware.
+- **People close to you**: a former partner, a roommate or guests, and even people you trust who might put your assets at risk by accident.
+- **Your boss or your business competition.**
+- **Law enforcement or your government**: some adversaries have strong capabilities, and your mobile phone provider already has access to your phone records.
+- **A hacker on a public network, or a scammer**: some adversaries are highly technical, while others rely on scams such as [phishing](phishing.md).
 
 ### 3. How likely is it that I will need to protect it?
 

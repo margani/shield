@@ -22,7 +22,7 @@ Once malicious software runs on your phone or computer, it can read your files, 
 
 ### 2. Beware common file traps
 
-- **Double extensions & hidden executables**: Watch out for files named `invoice.pdf.exe`, `.scr`, `.bat`, `.vbs`, `.lnk`, or `.iso` pretending to be documents or photos. In Windows File Explorer, turn on **View > Show > File name extensions** so you see the real ending.
+- **Double extensions & hidden executables**: MITRE ATT&CK describes files such as `invoice.pdf.exe` that Windows shows as `invoice.pdf` because it hides known file extensions by default; the real ending is often `.exe`, `.lnk`, `.hta` or `.scr`, behind a first extension that looks like a document or picture. In Windows File Explorer, turn on **View > Show > File name extensions** so you see the real ending.
 - **Macro-enabled Office files**: Never click **"Enable Content / Enable Macros"** on a Word or Excel file received from an unknown sender—or even a friend's email if you were not expecting it. Office on Windows now blocks macros in files from the internet by default; do not work around that block.
 - **Fake CAPTCHAs telling you to paste commands**: Never open the Windows Run dialog (`Win + R`), Terminal or PowerShell to paste a command a webpage tells you to run "to prove you are human". Microsoft reports this trick ("ClickFix") hitting thousands of devices every day.
 
@@ -42,7 +42,7 @@ Once malicious software runs on your phone or computer, it can read your files, 
 If you installed a sketchy app, clicked "Enable Macros", or ran an untrusted installer:
 
 1. **Disconnect from Wi-Fi and mobile data / Ethernet immediately** to stop data theft or remote commands.
-2. **On a phone**: Uninstall the suspicious app, then check **Accessibility, Device Admin, VPN, and Configuration Profiles** (iOS) for anything leftover. If in doubt, back up only personal photos/docs (not apps) and factory-reset the phone.
+2. **On a phone**: Uninstall the suspicious app. On Android, keep Google Play Protect on, since it can turn off or remove harmful apps. On iPhone, open Settings > General > VPN & Device Management: Apple says a configuration profile you did not install can manage settings and may give access to data or location, so delete any you do not recognise (unless the phone belongs to your work or school) and restart. If in doubt, save your personal photos and contacts and factory-reset the phone: the Coalition Against Stalkerware calls a reset almost as effective as getting a new phone. **If someone close to you may have installed it**, the Coalition warns that removing it may alert them and deletes evidence, so remove it only if you believe it is safe, ideally with help from a support organisation.
 3. **On a computer**: Run a full scan with Windows Security or your OS security tools—and if you think malware ran, consider **wiping and reinstalling the OS cleanly** from trusted installation media.
 4. **From a separate clean device**, change every important [password](passwords.md) (especially any saved in the browser or unlocked during the infection) and revoke all active sessions.
 
@@ -59,3 +59,6 @@ If you installed a sketchy app, clicked "Enable Macros", or ran an untrusted ins
 - [Microsoft Security Blog — Think before you Click(Fix): Analyzing the ClickFix social engineering technique](https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique/) (checked 2026-12-08)
 - [Apple Support — About Lockdown Mode](https://support.apple.com/en-us/105120) (checked 2026-12-08)
 - [UK National Cyber Security Centre — Mitigating malware and ransomware attacks](https://www.ncsc.gov.uk/guidance/mitigating-malware-and-ransomware-attacks) (checked 2026-12-08)
+- [MITRE ATT&CK — Masquerading: Double File Extension (T1036.007)](https://attack.mitre.org/techniques/T1036/007/) (checked 2026-12-08)
+- [Apple Support — Review and delete configuration profiles (Personal Safety User Guide)](https://support.apple.com/guide/personal-safety/review-and-delete-configuration-profiles-ips327569a75/web) (checked 2026-12-08)
+- [Coalition Against Stalkerware — Stalkerware detection, removal and prevention](https://stopstalkerware.org/stalkerware-detection-removal-and-prevention/) (checked 2026-12-08)

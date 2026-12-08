@@ -10,7 +10,7 @@ A drive can die tomorrow, a phone can be snatched, or ransomware can encrypt eve
 
 ## Why it matters
 
-Many people think syncing photos or documents to a cloud drive is a backup. Sync is not a backup: if you delete a file by mistake—or if ransomware encrypts your laptop—the cloud folder can sync that change everywhere too. The UK NCSC warns that syncing alone can spread an accidental deletion, and CISA warns that ransomware tries to delete or encrypt backups it can reach.
+Many people think syncing photos or documents to a cloud drive is a backup. The UK NCSC advises not to rely on cloud syncing alone: syncing keeps files the same across devices, so a file you delete or change by mistake may be deleted or changed everywhere, while a backup is a separate copy you can restore. CISA also warns that ransomware tries to delete or encrypt backups it can reach.
 
 At the same time, unencrypted backups are a major privacy leak. A stolen USB drive or compromised cloud account holding years of unencrypted phone backups, tax PDFs, and chat exports can undo all the security on your primary device.
 

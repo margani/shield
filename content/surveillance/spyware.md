@@ -21,7 +21,7 @@ Stalkerware usually needs someone to have your phone in their hands and be able 
 - Use a strong **passcode** (never share it), and set the phone to lock quickly when you are not using it, so nobody can physically install monitoring apps or pair unknown devices ([screen lock and encryption](screen-lock-and-encryption.md)).
 - Install apps only from official stores. Stalkerware is typically installed from outside the official store, often as a hidden app: on Android, look for apps you did not install yourself (see [phone basics](phone-basics.md)). On iPhone, some stalkerware reads your iCloud backups, so check under Settings > [your name] > your device whether **iCloud Backup** is on when you never turned it on.
 - A reputable antivirus app can detect most stalkerware. A fast-draining battery or unexplained data use *may* be a sign, but some stalkerware shows no signs at all.
-- Watch for unexpected **Linked Devices** on WhatsApp, Signal, or Telegram, and unknown family-sharing / location-sharing members on Apple or Google.
+- Watch for unexpected **Linked Devices** in your messengers (in Signal, the EFF advises unlinking any device there you do not recognise), and unknown family-sharing / location-sharing members on Apple or Google.
 
 ### 2. Reduce exposure to targeted mercenary spyware (higher-risk users)
 
@@ -30,8 +30,8 @@ If your [threat model](threat-modelling.md) includes targeted state or commercia
 - **Turn on iPhone Lockdown Mode** (Settings > Privacy & Security > Lockdown Mode, iOS 16 or later) or **Android Advanced Protection** on phones that support it (Settings > Security & privacy, then under Advanced Protection turn on **Device protection**; it needs a screen lock and may need a restart). Lockdown Mode blocks most message attachment types and link previews, blocks some complex web technologies, turns off 2G and 3G, and refuses wired accessories while the phone is locked.
 - **Install [updates](software-updates.md) immediately**: Never wait weeks to apply iOS, Android, or browser security patches.
 - **Reboot your phone regularly** (the US NSA's guidance says once a week): some advanced exploits live only in memory and do not survive a restart, so the attacker has to infect the phone again. This only works sometimes—an attacker with a zero-click exploit can simply send it again.
-- **Disable unneeded links/previews** and avoid opening unexpected files, links, or calls from strangers, especially via SMS or WhatsApp/iMessage.
-- **Keep sensitive notes off the phone** or use disappearing messages so a future compromise exposes less history.
+- **Don't open links or attachments from unknown senders**, as Apple advises; Lockdown Mode (above) also blocks link previews in Messages.
+- **Use disappearing messages** for sensitive chats: in Signal they are removed from your device and your contacts' devices, so a later compromise finds less history (though the people you talk to can still take screenshots).
 
 ### 3. Beware fake "anti-spyware scanner" apps
 
@@ -63,3 +63,4 @@ Apple's real threat notifications appear on your device and at the top of accoun
 - [Coalition Against Stalkerware — Information for survivors](https://stopstalkerware.org/stalkerware-detection-removal-and-prevention/) (checked 2026-12-08)
 - [SecurityWeek — Turn Off, Turn On: Simple Step Can Thwart Top Phone Hackers](https://www.securityweek.com/turn-turn-simple-step-can-thwart-top-phone-hackers/) (checked 2026-12-08)
 - [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-08)
+- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)

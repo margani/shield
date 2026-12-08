@@ -23,21 +23,21 @@ Because official app stores and circumvention websites are often blocked too, pr
 - **Tor bridges**: When direct Tor connections are blocked, let **Connection Assist** pick a bridge for your country, or choose one yourself under Settings > Connection > **Select a Built-In Bridge**. The built-in options include **Snowflake** (which routes your connection through volunteer proxies and makes it look like a video call) and **obfs4**—but the built-in obfs4 bridges are widely known and often blocked. **WebTunnel** (which makes traffic look like ordinary HTTPS browsing) is not in the built-in menu: you have to request WebTunnel bridges and paste them in. To get fresh obfs4 or WebTunnel bridges, message **@GetBridgesBot** on Telegram (`/obfs4` or `/webtunnel`), use bridges.torproject.org (blocked in Iran), or email the Tor Project (from Iran, frontdesk@torproject.org with "private bridge ir" in the subject).
 - **Psiphon**: an open-source circumvention VPN. Get it only from Google Play, the App Store, psiphon.ca, or by sending a blank email to get@psiphon3.com (Android and Windows). Psiphon itself says it is not a full anonymity tool.
 - **Outline**: open-source software for running your own VPN server and sharing access keys; it has been independently audited. Use only a key from your own server or from someone you genuinely trust—whoever runs the server can see where your traffic goes.
-- **Messaging-app proxies**: If Signal or WhatsApp is blocked, a proxy can reconnect it. Your messages stay end-to-end encrypted, so the proxy operator cannot read them, but your connection goes to a server that someone else runs: use one from someone you trust. Share proxy links privately, so they are not found and blocked.
+- **Messaging-app proxies**: If Signal or WhatsApp is blocked, a proxy can reconnect it. EFF says your messages stay end-to-end encrypted, so nobody, including whoever runs the proxy, can read them, but the proxy provider can see your IP address: use one from someone you trust. Signal suggests sharing proxy links only by direct or other non-public messages, so censors do not find them.
 
 ### 2. Avoid the biggest circumvention traps
 
 - **Say no to sketchy "free unlimited VPN" apps**: a VPN provider sees all the traffic it carries and can log it, and some free VPNs pay for themselves by selling your data. An app forwarded in a channel may not be the real app at all.
-- **Check what a shared VPN config can see**: If you use someone else's custom proxy/VPN configuration link, that server operator can see which domains you visit, even though HTTPS still hides the page contents (routing Tor on top hides the domains too). Only use servers run by organisations or people you genuinely trust.
+- **Check what a shared VPN config can see**: If you use someone else's custom proxy/VPN configuration link, EFF warns that the provider sees the traffic you send through it and can keep logs of the websites you access; HTTPS still encrypts everything except the name of the site. Only use servers run by organisations or people you genuinely trust.
 
 ### 3. Pair circumvention with basic hygiene
 
 - Keep your browser's HTTPS-only setting on (see [network surveillance](network-surveillance.md)) so an untrusted proxy, VPN, or Tor exit relay cannot read or alter the contents of the pages you visit.
-- Avoid switching rapidly between multiple countries/IPs while logged into sensitive bank or email accounts, which can trigger automated lockouts—keep [account recovery](account-recovery.md) details current beforehand.
+- A VPN makes you appear to be wherever its server is, and signing in from a location different from usual can make a service ask for an extra check: Google, for example, may ask you to confirm your phone number, enter a code sent by text or voice call, or verify your recovery email. Keep [account recovery](account-recovery.md) details current beforehand.
 
 ## What this does not protect against
 
-- **Circumvention is NOT anonymity**: Bypassing a block with a VPN or proxy hides destination websites from your local ISP, **not** from the VPN/proxy operator or from the accounts you log into. For anonymity from both your ISP and the destination, use **Tor Browser**.
+- **Circumvention is NOT anonymity**: EFF says a VPN hides your outgoing traffic from your ISP and the local network, **not** from the VPN provider, which can keep logs of the websites you access; a VPN is not a tool for anonymity, and sites can still track you through cookies or fingerprinting. For anonymity, EFF says **Tor** is a better choice than a VPN.
 - **Complete internet shutdowns (blackouts)**: If authorities physically cut networks or allow only a short list of approved services ("whitelist" mode), no ordinary VPN or Tor bridge can reach the outside internet. (Briar can still pass messages between nearby devices over Bluetooth or Wi-Fi, or via memory cards, but it cannot reach the outside internet either.)
 - **Endpoint surveillance**: No VPN or Tor tunnel protects your messages if [spyware](spyware.md) is already running on your device or if your phone is seized unlocked.
 - **Public censorship testing tools**: **OONI Probe** helps document blocking, but anyone watching your connection (ISP, government, employer) can see that you run it, its tests visit sites that may be provocative, and its results are published by default (you can opt out in the app's settings). In some countries running it could lead to prosecution; OONI suggests consulting a local lawyer. Check your [threat model](threat-modelling.md) first.
@@ -63,3 +63,4 @@ If your usual circumvention tool stops working, or you realised you installed an
 - [OONI — Data](https://ooni.org/data/) (checked 2026-12-08)
 - [Briar — How it works](https://briarproject.org/how-it-works/) (checked 2026-12-08)
 - [EFF Surveillance Self-Defense — Choosing the VPN That's Right for You](https://ssd.eff.org/module/choosing-vpn-thats-right-you) (checked 2026-12-08)
+- [Google Account Help — Unusual sign-in location detected](https://support.google.com/accounts/answer/2506340?hl=en) (checked 2026-12-08)
