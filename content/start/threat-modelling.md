@@ -16,7 +16,7 @@ A retiree worried about bank fraud faces a completely different threat from a jo
 
 ## What to do
 
-Work through the five questions developed by the Electronic Frontier Foundation (EFF) for building a personal security plan, and write your answers down in a private notebook (not a public cloud doc).
+Work through these five questions, taken from the Electronic Frontier Foundation's (EFF) guide to making a personal security plan (the EFF also asks a sixth: who are my allies?), and write your answers down in a private notebook (not a public cloud doc).
 
 ### 1. What do I want to protect?
 
@@ -38,7 +38,7 @@ Be specific. "Hackers" is too vague to plan against. Typical adversaries include
 
 ### 3. How likely is it that I will need to protect it?
 
-Separating **capability** from **likelihood** stops you from over-preparing for rare Hollywood scenarios while ignoring common ones. For most people, losing a phone or clicking a convincing scam link is far more likely than being targeted by mercenary [spyware](spyware.md). For activists, lawyers, or journalists covering sensitive topics, targeted surveillance becomes realistic.
+Separating **capability** from **likelihood** stops you from over-preparing for rare Hollywood scenarios while ignoring common ones. For most people, losing a phone or clicking a convincing scam link is far more likely than being targeted by mercenary [spyware](spyware.md): Apple says such attacks are aimed at a very small number of people, often journalists, activists, politicians and diplomats, because of who they are or what they do. If your work or identity puts you in that group, targeted surveillance becomes realistic.
 
 ### 4. How bad are the consequences if I fail?
 
@@ -67,10 +67,11 @@ If a concrete incident—a compromised account, harassment, a stolen device, or 
 1. Deal with immediate harm first: lock accounts, use [account recovery](account-recovery.md), or handle a [lost or stolen device](lost-or-stolen-device.md).
 2. Write down what actually happened (how they got in, what they reached, what failed) while it is fresh.
 3. Update your five answers based on that real adversary instead of guessing.
-4. If you are a journalist, activist, or human rights defender facing ongoing threats, contact the [Access Now Digital Security Helpline](https://www.accessnow.org/help/) for free, confidential guidance tailored to your situation.
+4. If you are a journalist, activist, or human rights defender facing ongoing threats, contact the [Access Now Digital Security Helpline](https://www.accessnow.org/help/), a free, round-the-clock service for civil society, journalists and human rights defenders.
 
 ## Sources
 
 - [Electronic Frontier Foundation — Your Security Plan (Surveillance Self-Defense)](https://ssd.eff.org/module/your-security-plan) (checked 2026-12-08)
-- [Electronic Frontier Foundation — Surveillance Self-Defense](https://ssd.eff.org/) (checked 2026-12-08)
+- [Electronic Frontier Foundation — Seven Steps To Digital Security (Surveillance Self-Defense)](https://ssd.eff.org/module/seven-steps-digital-security) (checked 2026-12-08)
 - [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-08)
+- [Apple Support — About Apple threat notifications and protecting against mercenary spyware](https://support.apple.com/en-us/102174) (checked 2026-12-08)

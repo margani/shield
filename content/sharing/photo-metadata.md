@@ -6,35 +6,35 @@ lastChecked: 2026-12-08
 
 ## In short
 
-Every photo or video shot on a phone or camera can silently carry **metadata (EXIF)** inside the file: the exact **GPS coordinates** where you stood, the **date and time**, your **phone model**, and camera settings. Before sharing sensitive files directly, email attachments, or blog uploads, **turn off camera location saving** or **strip metadata**—and remember that big social platforms strip EXIF publicly while still reading it when you upload.
+Every photo or video shot on a phone or camera can silently carry **metadata (EXIF)** inside the file: the exact **GPS coordinates** where you stood, the **date and time**, your **phone model**, and camera settings. Before sharing sensitive files directly, email attachments, or blog uploads, **turn off camera location saving** or **strip metadata**. Some social networks strip metadata automatically, but they may change their policies, so clean the file yourself.
 
 ## Why it matters
 
-Posting a single uncleaned photo from home, a safe house, or a protest can give harassers, [doxxers](doxxing.md), or surveillance agencies your exact street address or daily routine. Even if a site like Instagram strips EXIF from the public version other users download, the platform's own servers receive the raw file first—and sending an image as an "uncompressed file / document" on Telegram, email, or cloud links passes the full GPS coordinates straight to the recipient.
+Posting a single uncleaned photo from home, a safe house, or a protest can give harassers, [doxxers](doxxing.md), or surveillance agencies your exact street address or daily routine. When a photo that includes location metadata is shared, the people you share it with may be able to read that location and learn where it was taken. Even if a site removes metadata from the public copy, the platform itself receives whatever file you upload—and sending the original file by email, as a document attachment, or through a cloud link can pass its metadata straight to the recipient.
 
 ## What to do
 
 ### 1. Stop embedding GPS into new photos
 
 - **iPhone**: Go to **Settings → Privacy & Security → Location Services → Camera** and set it to **Never** (or strip location explicitly in the Share sheet under **Options → Location off** before sending).
-- **Android**: Open the **Camera app settings** and turn off **Save location / Location tags**.
-- Remember that turning off camera location only affects *future* photos—existing photos in your gallery still contain their old EXIF data.
+- **Android**: Open your **camera app's settings** and turn off the location option. Its name depends on the manufacturer—for example **Save location** on Google Pixel, **Location tags** on Samsung.
+- Remember that turning off camera location only affects *future* photos—existing photos in your gallery still contain their old location data. On iPhone you can remove it from a single photo: open it, tap the info button, then **Adjust Info → Adjust Location → No Location**.
 
 ### 2. Strip metadata before uploading or sending files
 
-- **Built-in Share options**: On iOS, tap **Options** in the Share sheet and disable **Location** and **All Photos Data**. On Windows, right-click an image → **Properties → Details → Remove Properties and Personal Information**.
-- **Dedicated local tools**: Use open-source metadata strippers such as **Scrambled Exif** (Android), **ImageOptim** (macOS), or **MAT2 / ExifTool** (Linux/desktop) before sending documents, PDFs, audio, or raw images.
-- **Messaging apps**: Apps like **Signal** automatically re-encode and strip EXIF metadata from normal photo messages (note: if you send a photo *as a File / Document*, metadata may remain unless stripped beforehand!).
+- **Built-in Share options**: On iPhone, tap the Share button, then **Options**, and turn off **Location** ("Location Not Included" then appears). This removes location only, not other metadata. Windows has a built-in metadata remover, but Privacy Guides warns that it misses many kinds of data, including image thumbnails.
+- **Dedicated tools**: Privacy Guides recommends **ExifEraser** (Android), a **Shortcuts** shortcut (iPhone and Mac), **MAT2** or **Metadata Cleaner** (desktop; MAT2 also handles documents, audio and video), and **ExifTool** (command line).
+- **Quick workarounds**: EFF suggests posting a screenshot of the photo instead of the original (the quality may be lower), or sending the photo to yourself in **Signal**, which strips metadata when sending images, then saving the sent copy. Do not assume other apps, or files sent as documents, do the same.
 
 ### 3. Check documents and screenshots too
 
-Word documents, PDFs, and audio files also store metadata such as **author name, organisation, edit timestamps, and software version**. Check document properties or run them through a local metadata cleaner before publishing anonymous reports.
+Documents, PDFs, and audio files also carry metadata—for documents, things like **author names, comments, tracked changes, and revision history**. Run them through a metadata cleaner such as MAT2 before publishing anonymous reports.
 
 ## What this does not protect against
 
 - **Visual clues inside the image itself**: Stripping EXIF removes hidden tags, not street signs, landmarks, shadows, car plates, window reflections, or prescription labels visible in the photo (see [sharing safely](sharing-safely.md)).
-- **Platform retention upon upload**: If you upload an uncleaned photo directly to Google Photos, Facebook, or X, the platform already reads the EXIF data before stripping it for public viewers—clean the file *before* uploading.
-- **Blurring or cropping poorly**: Cheap mosaic/swirl blurs can sometimes be reversed, and thumbnails embedded inside old EXIF headers occasionally keep the *uncropped* original image unless metadata is stripped properly. Always use solid black boxes and strip EXIF after editing.
+- **What the platform itself receives**: If you upload an uncleaned photo, the service gets the whole file even if it hides the metadata from other users—clean the file *before* uploading.
+- **Blurring or cropping poorly**: Blurring can sometimes be reversed—never use blur to hide text; draw a solid box over it instead. Image thumbnails stored in the metadata can expose details from areas you cropped or erased, so strip metadata after editing.
 
 ## If it already happened
 
@@ -46,7 +46,7 @@ If you accidentally shared an unstripped photo or document that exposes your loc
 
 ## Sources
 
-- [PEN America — Online Harassment Field Manual (Photo Metadata & Privacy)](https://onlineharassmentfieldmanual.pen.org/) (checked 2026-12-08)
-- [Electronic Frontier Foundation — Attending Protests (Photo and Video Safety)](https://ssd.eff.org/module/attending-protest) (checked 2026-12-08)
-- [Apple Support — Control location information you share on iPhone](https://support.apple.com/) (checked 2026-12-08)
-- [Google Support — Manage location settings for Camera and Photos](https://support.google.com/) (checked 2026-12-08)
+- [Apple Personal Safety User Guide — Manage location metadata in Photos](https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web) (checked 2026-12-08)
+- [Google Photos Help — Change your camera location settings](https://support.google.com/photos/answer/9921876?hl=en) (checked 2026-12-08)
+- [Privacy Guides — Remove PII with Metadata Scrubbers and Data Redaction Tools](https://www.privacyguides.org/en/data-redaction/) (checked 2026-12-08)
+- [EFF Surveillance Self-Defense — Attending a Protest](https://ssd.eff.org/module/attending-protest) (checked 2026-12-08)

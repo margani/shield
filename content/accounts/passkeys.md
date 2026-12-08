@@ -10,7 +10,7 @@ A passkey replaces a typed password with a pair of cryptographic keys created by
 
 ## Why it matters
 
-Passwords and even six-digit [two-step sign-in](two-step-sign-in.md) codes rely on secrets that humans can read, copy, and accidentally type into lookalike pages. Attackers increasingly use automated reverse-proxy kits to capture both your password and your six-digit code in real time.
+Passwords and even six-digit [two-step sign-in](two-step-sign-in.md) codes rely on secrets that humans can read, copy, and accidentally type into lookalike pages. A fake login page can capture both your password and your six-digit code and use them on the real site straight away.
 
 Passkeys (built on the open **FIDO2 / WebAuthn** standard) remove that human weak point. Your private key never leaves your hardware or encrypted vault, and the website only holds a public key. Even if a site's database is stolen, attackers get nothing they can replay elsewhere, and even if you click a [phishing](phishing.md) link, the browser and authenticator verify the domain automatically and refuse to sign in.
 
@@ -20,8 +20,8 @@ Passkeys (built on the open **FIDO2 / WebAuthn** standard) remove that human wea
 
 You can keep passkeys in two main ways, depending on how you work across devices:
 
-- **In a cross-platform password manager (recommended for flexibility)**: Managers like **Bitwarden** or **Proton Pass** store passkeys in your encrypted vault alongside your [passwords](passwords.md). This lets you sign in across Android, iOS, Windows, macOS, and Linux without getting trapped inside a single device maker's ecosystem.
-- **In your device/OS account**: Apple Passwords (iCloud Keychain), Google Password Manager, and Windows Hello sync passkeys across devices signed into that vendor's account, or bind them to a single device.
+- **In a cross-platform password manager (recommended for flexibility)**: Managers like **Bitwarden** or **Proton Pass** store passkeys in your encrypted vault alongside your [passwords](passwords.md). This lets you use the same passkeys across devices from different makers without getting trapped inside a single device maker's ecosystem.
+- **In your device/OS account**: Credential managers such as Apple Passwords (iCloud Keychain), Google Password Manager, or Samsung Pass can sync passkeys to the other devices signed into that account.
 - **On a hardware security key**: Physical FIDO2 keys hold device-bound passkeys that never sync to any cloud—useful for high-risk accounts.
 
 ### 2. Protect the underlying lock and recovery path
@@ -41,10 +41,11 @@ On many websites, adding a passkey still leaves an old weak password or SMS reco
 
 ## What this does not protect against
 
+- **Phishing is reduced, not ended**: the UK NCSC says passkeys significantly reduce the likelihood of phishing but do not eliminate it, and work best with up-to-date devices and apps. A fake page can still try to push you to a weaker fallback such as a password or SMS code.
 - **Device compromise or coercion**: Anyone who unlocks your phone or computer with your PIN/passcode—or forces you to unlock it at a border—can use the passkeys stored on that device.
-- **Malware on the signed-in machine**: If your browser or computer is infected, malware can hijack your open session after sign-in, or intercept passkeys before they are locked if the vault itself is open.
+- **Malware on the signed-in machine**: If your browser or computer is infected, malware can hijack your open session after sign-in.
 - **Weak account recovery**: If a website lets you reset access via an insecure recovery email or unverified support form, an attacker can still go around the passkey (see [account recovery](account-recovery.md)).
-- **Partial rollout**: Not every site supports passkeys yet, and some restrict cross-device syncing or export.
+- **Partial rollout**: Not every site supports passkeys yet; where they are not available, keep using strong unique passwords and two-step sign-in.
 
 ## If it already happened
 
@@ -57,7 +58,9 @@ If you lost the only device holding a passkey, or suspect someone gained access 
 
 ## Sources
 
-- [FIDO Alliance — Passkeys Overview](https://fidoalliance.org/passkeys/) (checked 2026-12-08)
-- [NIST SP 800-63B-4 — Digital Identity Guidelines: Authentication and Lifecycle Management](https://pages.nist.gov/800-63-4/sp800-63b.html) (checked 2026-12-08)
-- [Privacy Guides — Passwords and Password Managers](https://www.privacyguides.org/en/passwords) (checked 2026-12-08)
-- [UK National Cyber Security Centre — Passkeys and authentication guidance](https://www.ncsc.gov.uk/) (checked 2026-12-08)
+- [FIDO Alliance — FIDO Passkeys: Passwordless Authentication](https://fidoalliance.org/passkeys/) (checked 2026-12-08)
+- [FIDO Alliance (Passkey Central) — How Passkeys Work](https://www.passkeycentral.org/introduction-to-passkeys/how-passkeys-work) (checked 2026-12-08)
+- [NIST Special Publication 800-63B (revision 4)](https://pages.nist.gov/800-63-4/sp800-63b.html) (checked 2026-12-08)
+- [Privacy Guides — The Best Password Managers to Protect Your Privacy and Security](https://www.privacyguides.org/en/passwords/) (checked 2026-12-08)
+- [UK National Cyber Security Centre — Passkeys: what you need to know](https://www.ncsc.gov.uk/information/passkeys-what-you-need-to-know) (checked 2026-12-08)
+- [CISA — Implementing Phishing-Resistant MFA (fact sheet, October 2022)](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) (checked 2026-12-08)

@@ -23,13 +23,13 @@ True E2EE (such as the Signal Protocol used in Signal and WhatsApp) ensures the 
 
 ### 2. Verify safety numbers for sensitive conversations
 
-Even with E2EE, a compromised server or a swapped device could silently insert an extra key unless you check. For sensitive contacts, compare **safety numbers / security codes** in person or over a second trusted channel (such as a live video call), and turn on notifications for when a contact's security code changes.
+Even with E2EE, a compromised server or a swapped device could silently insert an extra key unless you check. For sensitive contacts, compare **safety numbers / security codes** in person or over a second trusted channel (such as a live video call). If a contact's safety number changes unexpectedly, treat it as a warning sign and verify it again before sharing anything sensitive.
 
 ### 3. Lock down backups and linked devices
 
 Unencrypted cloud backups break E2EE quietly:
 
-- If you back up chats to iCloud or Google Drive without an end-to-end encrypted backup key, Apple, Google, or anyone accessing that cloud account can read your history. Use **zero-knowledge encrypted backups** protected by a strong recovery key (such as Signal Secure Backups or WhatsApp's encrypted backup password) or keep backups disabled for sensitive threads.
+- WhatsApp's end-to-end encrypted backup to Google Drive or iCloud is an **extra, optional** layer: unless you turn it on with a password or a 64-digit key, the backup is not covered by end-to-end encryption. Signal Secure Backups are end-to-end encrypted with a recovery key that Signal does not hold. If neither fits, keep backups off for sensitive chats.
 - Regularly review **Linked Devices** (desktop/web sessions) inside your messenger and remove any old laptop or browser you no longer use.
 
 ### 4. Use disappearing messages where appropriate
@@ -41,7 +41,6 @@ If a phone is later lost, searched at a border, or compromised, E2EE in transit 
 - **Metadata**: Platforms still know at least some routing information—which accounts exist, when connections happen, IP addresses, or group membership (though protocols like Signal's Sealed Sender reduce what the server sees).
 - **Compromised endpoints (phones and computers)**: E2EE protects the pipe between devices, not the devices themselves. If either person has [spyware](spyware.md), a shoulder-surfer, or an unlocked phone seized by police, messages are readable on the screen.
 - **Screenshots and forwarding**: Once a message arrives on the recipient's phone, they can screenshot, copy, or forward it to anyone.
-- **Third-party keyboards and link previews**: Cloud-connected keyboards, AI assistants reading notifications, or server-generated link previews can leak what you type before or after encryption.
 
 ## If it already happened
 
@@ -54,6 +53,10 @@ If you discover that an E2EE account was linked to an unknown device, backed up 
 
 ## Sources
 
-- [Electronic Frontier Foundation — Communicating with Others (Surveillance Self-Defense)](https://ssd.eff.org/) (checked 2026-12-08)
-- [Privacy Guides — Real-Time Communication](https://www.privacyguides.org/en/real-time-communication) (checked 2026-12-08)
-- [Signal Support — Encryption and Security](https://support.signal.org/) (checked 2026-12-08)
+- [Electronic Frontier Foundation — Communicating With Others (Surveillance Self-Defense)](https://ssd.eff.org/module/communicating-others) (checked 2026-12-08)
+- [Electronic Frontier Foundation — Key Verification (Surveillance Self-Defense)](https://ssd.eff.org/module/key-verification) (checked 2026-12-08)
+- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)
+- [Signal — Technology preview: Sealed sender for Signal](https://signal.org/blog/sealed-sender/) (checked 2026-12-08)
+- [Signal — WhatsApp's Signal Protocol integration is now complete](https://signal.org/blog/whatsapp-complete/) (checked 2026-12-08)
+- [Telegram — Telegram FAQ](https://telegram.org/faq) (checked 2026-12-08)
+- [WhatsApp — End-to-End Encrypted Backups on WhatsApp](https://blog.whatsapp.com/end-to-end-encrypted-backups-on-whatsapp) (checked 2026-12-08)

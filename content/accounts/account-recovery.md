@@ -26,9 +26,9 @@ Open the security and recovery settings of your primary email, Apple Account, Go
 
 ### 2. Save offline recovery keys and backup codes
 
-- **Apple Account**: Consider generating a **28-character Recovery Key** or naming a **Trusted Recovery Contact** (someone you trust in real life) in Settings, depending on whether you are confident you can store a physical key safely.
+- **Apple Account**: Consider setting up a **28-character recovery key** or a **recovery contact** (someone you trust in real life) on iPhone under Settings > [your name] > Sign-In & Security, depending on whether you are confident you can store a physical key safely. Apple warns that a recovery key turns off its standard account recovery: if you lose the key and your trusted devices, you can be locked out permanently. A recovery contact gets no access to your account; they can only give you a code to enter on your own device.
 - **Google account & major services**: Download and store one-time 2FA backup codes, and register a **second FIDO2 security key or passkey** kept safely at home.
-- **Encrypted messaging & vaults**: Save your Signal backup recovery key or password manager emergency recovery details safely offline (for instance, printed in a locked drawer—not in plain cloud notes).
+- **Encrypted messaging & vaults**: Save your Signal Secure Backups recovery key (a 64-character key that Signal cannot recover for you) or password manager emergency recovery details safely offline (for instance, printed in a locked drawer—not in plain cloud notes).
 - **Security questions**: Never give real answers like your high school or pet's name, which can often be found on social media. Generate random strings in your password manager and save them there.
 
 ### 3. Protect your phone number at the carrier
@@ -41,8 +41,8 @@ Even after you change a password, an attacker who briefly got in may leave a hid
 
 ## What this does not protect against
 
-- **If you lose both your primary factor and your recovery key**: Encrypted zero-knowledge providers (such as Bitwarden, Proton, or Signal backups, and Apple with a 28-character Recovery Key enabled) **cannot** reset your vault for you. Good security means nobody else can unlock it either.
-- **If a recovery contact is compromised or coerced**: A trusted friend whose own account is breached—or who is pressured by authorities—creates a risk if they hold recovery authority for you.
+- **If you lose both your primary factor and your recovery key**: Services that encrypt your data with keys only you hold (such as Bitwarden, Signal Secure Backups, and an Apple Account with a recovery key turned on) **cannot** unlock it for you. Good security means nobody else can unlock it either.
+- **If a recovery contact is compromised or coerced**: A recovery contact cannot get into your account alone, but the code they can give out is one step towards resetting it; a friend whose own phone is breached, or who is pressured by authorities, adds risk. Choose people whose devices are secure.
 - **If an attacker already controls your primary email**: Almost every downstream service resets via email; recovering social or bank accounts fails until the primary email itself is clean and secured.
 
 ## If it already happened
@@ -56,11 +56,15 @@ If you are locked out or believe someone hijacked your account:
    - Registered 2FA devices, passkeys, and active sessions (revoke all)
    - Email filters and auto-forwarding rules (delete unknown rules)
    - Connected OAuth / third-party apps (revoke anything unfamiliar)
-4. **Watch out for fake "account recovery experts"**: Anyone online offering paid services to "hack back" or recover locked accounts is running a secondary scam. Only the platform itself can restore an account.
+4. **Watch out for fake "account recovery experts"**: The US Better Business Bureau warns of fake account recovery services that answer people's public posts, and says you should never have to pay to recover your accounts. Use only the platform's own recovery process.
 
 ## Sources
 
-- [Electronic Frontier Foundation — Creating Strong Passwords (and recovery basics)](https://ssd.eff.org/module/creating-strong-passwords) (checked 2026-12-08)
-- [Apple Support — Set up a recovery key for your Apple Account](https://support.apple.com/) (checked 2026-12-08)
-- [Google Account Help — Secure a hacked or compromised Google Account](https://support.google.com/accounts/) (checked 2026-12-08)
-- [Federal Trade Commission — Recovering a hacked email or social media account](https://consumer.ftc.gov/) (checked 2026-12-08)
+- [Electronic Frontier Foundation — Creating Strong Passwords](https://ssd.eff.org/module/creating-strong-passwords) (checked 2026-12-08)
+- [Apple Support — Set up a recovery key for your Apple Account](https://support.apple.com/en-us/109345) (checked 2026-12-08)
+- [Apple Support — Set up a recovery contact for your Apple Account](https://support.apple.com/en-us/102641) (checked 2026-12-08)
+- [Google Account Help — Secure a hacked or compromised Google Account](https://support.google.com/accounts/answer/6294825) (checked 2026-12-08)
+- [Federal Trade Commission — How To Recover Your Hacked Email or Social Media Account](https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account) (checked 2026-12-08)
+- [Signal — Introducing Signal Secure Backups](https://signal.org/blog/introducing-secure-backups/) (checked 2026-12-08)
+- [Bitwarden — Encryption Protocols](https://bitwarden.com/help/what-encryption-is-used/) (checked 2026-12-08)
+- [BBB — Scam Alert: Think twice before you message! Fake customer service accounts are targeting social media users](https://www.bbb.org/article/news-releases/31443-bbb-scam-alert-think-twice-before-you-message-fake-customer-service-accounts-are-targeting-social-media-users) (checked 2026-12-08)

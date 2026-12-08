@@ -10,20 +10,20 @@ International borders, airports, and police checkpoints often grant authorities 
 
 ## Why it matters
 
-Even if you have broken no law, border officers in many countries can inspect devices without a judicial warrant, copy entire phone contents with forensic extraction kiosks, or question travellers about political views, journalistic sources, or contacts in messaging apps. Leaving years of chats, client files, photos, and logged-in cloud drives on your everyday phone turns a routine bag check into an irreversible privacy breach—both for you and for everyone in your contact list.
+Even if you have broken no law, border officers in some countries—the United States among them—can search travellers' devices without a warrant, and once a device is in other hands its data can be copied quickly. Locking a phone with a PIN or biometrics may not protect it if the device itself is seized. Leaving years of chats, client files, photos, and logged-in cloud drives on your everyday phone turns a routine bag check into an irreversible privacy breach—both for you and for everyone in your contact list.
 
 ## What to do
 
 ### 1. Decide what data actually needs to cross the border
 
-- **Back up and remove sensitive files before leaving**: Keep full encrypted [backups](backups.md) at home (never carry your backup drive alongside your laptop through inspection!).
-- **Travel light—without looking suspiciously empty**: Carrying a pristine, completely blank phone can sometimes attract *extra* scrutiny from border agents. For higher-risk travel, security trainers often recommend a realistic secondary travel device containing ordinary everyday apps and contacts, rather than either your full life archive or a completely empty phone.
-- **Sign out of sensitive accounts and messaging apps** before travelling, remove logged-in browser profiles, and turn on shorter disappearing-message timers beforehand. Remember to clear "Recently Deleted" / Trash folders too, because deleted photos stay recoverable for 30 days.
+- **Back up and remove sensitive files before leaving**: Keep full encrypted [backups](backups.md) at home or online—do not carry your backup drive alongside your laptop. Dragging files to the trash does not delete them completely; delete them securely.
+- **Travel light**: Consider a "clean" laptop, or leaving your everyday phone at home and travelling with a temporary phone. Be aware that unusual precautions may themselves make border agents suspicious, so weigh this against your own risk (your immigration status, travel history, and how sensitive your data is).
+- **Sign out of sensitive accounts and messaging apps** before travelling: agents can reach live or cached cloud content through the apps and browsers on your device. Log out, remove saved logins, or uninstall sensitive apps, and turn on shorter disappearing-message timers beforehand. Empty the Photos **Recently Deleted** album (iPhone) or the Google Photos **Trash** too: deleted photos stay there for 30 days before they are permanently deleted.
 
 ### 2. Power off devices and disable biometrics before inspection
 
-- **Power your phone and laptop completely off** (do not just lock the screen or close the laptop lid) before entering customs or checkpoints. A powered-off encrypted device is in **Before First Unlock (BFU)** state, which blocks most forensic tools until the passcode is entered (see [screen lock and encryption](screen-lock-and-encryption.md)).
-- Use a strong **passcode** rather than face or fingerprint unlock when travelling, because authorities can physically press a finger or hold a phone to your face more easily than compelling a memorised passphrase—and in some legal systems biometrics receive weaker legal protection than passwords.
+- **Power your phone and laptop completely off** (do not just lock the screen or close the laptop lid) before entering customs or checkpoints. EFF recommends this to block high-tech attacks: after a restart, the encrypted data stays locked until the passcode is entered (see [screen lock and encryption](screen-lock-and-encryption.md)). On iPhone, Lockdown Mode also stops the phone connecting to accessories or computers while it is locked.
+- Turn off face or fingerprint unlock and use a strong **passcode** when travelling, because EFF says biometric locks are weaker than passwords—and in the US there is currently less legal protection against compelled face or fingerprint unlocking than against compelled password disclosure. On iPhone: Settings > Face (or Touch) ID & Passcode, then turn **iPhone Unlock** off.
 
 ### 3. Avoid crossing borders with cloud data synced live
 
@@ -33,8 +33,9 @@ If you travel with a clean travel device, wait until you reach a safe destinatio
 
 Laws vary sharply by country:
 
-- In many countries, non-citizens / visitors who refuse to unlock a device can be denied entry, while citizens may face device seizure for weeks or months even if admitted.
-- In some jurisdictions (such as the UK under Schedule 7, or parts of Australia and elsewhere), refusing to hand over a password at a port of entry can itself be a criminal offence. Check local legal rights guides (such as EFF's border guidance for US travel) before you travel.
+- At the US border, according to EFF, you do not have to give an agent your passphrase, but refusing can have consequences: non-citizens may be refused entry, and citizens may have the device seized or be detained for several hours. (EFF notes that its US border guide dates from 2018 and parts may be out of date.)
+- In the UK, Schedule 7 of the Terrorism Act 2000 requires anyone questioned under it at a port or border to give the examining officer any information in their possession that the officer requests, and wilfully failing to comply is a criminal offence (up to three months in prison, a fine, or both).
+- Check current legal guidance for the specific country before you travel.
 
 ## What this does not protect against
 
@@ -53,6 +54,11 @@ If a border officer or checkpoint agent searched, unlocked, imaged, or temporari
 
 ## Sources
 
-- [Electronic Frontier Foundation — Keeping Your Data Safe (and Border Searches)](https://ssd.eff.org/module/keeping-your-data-safe) (checked 2026-12-08)
-- [Electronic Frontier Foundation — Attending Protests (Device Seizure Readiness)](https://ssd.eff.org/module/attending-protest) (checked 2026-12-08)
+- [EFF Surveillance Self-Defense — Things to Consider When Crossing the U.S. Border](https://ssd.eff.org/module/things-consider-when-crossing-us-border) (checked 2026-12-08)
+- [EFF Surveillance Self-Defense — Keeping Your Data Safe](https://ssd.eff.org/module/keeping-your-data-safe) (checked 2026-12-08)
+- [EFF Surveillance Self-Defense — Attending a Protest](https://ssd.eff.org/module/attending-protest) (checked 2026-12-08)
+- [legislation.gov.uk — Terrorism Act 2000, Schedule 7, paragraph 5](https://www.legislation.gov.uk/ukpga/2000/11/schedule/7/paragraph/5) (checked 2026-12-08)
+- [legislation.gov.uk — Terrorism Act 2000, Schedule 7, paragraph 18](https://www.legislation.gov.uk/ukpga/2000/11/schedule/7/paragraph/18) (checked 2026-12-08)
+- [Apple Support — How to recover deleted photos on your iPhone, iPad, Mac, or Apple Vision Pro](https://support.apple.com/en-us/124460) (checked 2026-12-08)
+- [Google Photos Help — Delete photos & videos](https://support.google.com/photos/answer/6128858?hl=en) (checked 2026-12-08)
 - [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-08)

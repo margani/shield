@@ -12,7 +12,7 @@ A group chat is only as private as its least careful member. Even in an end-to-e
 
 People often assume that moving a 60-person community or workplace chat onto an encrypted app makes it confidential. In reality, adding dozens of acquaintances, forwarding invite links onto social media, or leaving old inactive members inside means nobody knows who is actually reading along—or whose lost or searched phone could expose the entire group archive.
 
-Group chats are also prime targets for social-engineering scams: scammers join public invite links, clone an admin's profile photo and name, and DM members with urgent links or crypto/money requests (see [impersonation and urgency](impersonation-and-urgency.md)).
+Open invite links are also a way in for strangers and scammers: unless new members need an admin's approval, anyone who gets hold of the link can join, read along, and contact other members (see [impersonation and urgency](impersonation-and-urgency.md)).
 
 ## What to do
 
@@ -23,9 +23,9 @@ Group chats are also prime targets for social-engineering scams: scammers join p
 
 ### 2. Lock down membership and invite links
 
-- Turn on **Admin Approval** before anyone joining via a link enters the group.
+- Turn on admin approval (in Signal, **Approve new members**) so nobody who joins via a link gets in without an admin's say.
 - **Reset or disable group invite links** right after onboarding a batch of people so leaked links on screenshots or forwarded posts stop working.
-- Review the member list regularly and remove people who no longer need to be there (and make sure there are at least two trusted admins in case one loses a phone).
+- Review the member list regularly and remove people who no longer need to be there.
 
 ### 3. Reduce metadata and retention inside the group
 
@@ -36,13 +36,13 @@ Group chats are also prime targets for social-engineering scams: scammers join p
 ### 4. Agree on group ground rules
 
 - Set clear rules against posting **photos of faces, IDs, or locations** without explicit consent, and scrub [photo metadata](photo-metadata.md) when needed.
-- Never allow unknown bots or unverified external links inside sensitive groups.
+- Treat unexpected links posted in sensitive groups with the same suspicion as any [phishing](phishing.md) link.
 
 ## What this does not protect against
 
 - **An informant or careless member inside the group**: Encryption cannot stop someone who is legitimately in the group from photographing the screen, exporting chat text, or leaking who belongs to the group.
 - **Compromised member phones**: If one member's device is infected with [spyware](spyware.md) or searched unlocked at a checkpoint or border, the attacker sees every message visible on that member's screen.
-- **Platform metadata**: Even in encrypted groups, platforms may still see who created the group or who exchanges packets unless metadata-minimising designs are used.
+- **Platform metadata**: Even in encrypted groups, platforms may still see some metadata about the group (WhatsApp, for example, says it collects group names, pictures and descriptions).
 
 ## If it already happened
 
@@ -55,6 +55,7 @@ If an unwanted person joined a group, a member's phone was seized/stolen, or a s
 
 ## Sources
 
-- [Electronic Frontier Foundation — Attending Protests & Group Communication Safety](https://ssd.eff.org/module/attending-protest) (checked 2026-12-08)
-- [PEN America — Online Harassment Field Manual](https://onlineharassmentfieldmanual.pen.org/) (checked 2026-12-08)
-- [Signal Support — Group Chats and Admin Controls](https://support.signal.org/) (checked 2026-12-08)
+- [Electronic Frontier Foundation — Attending a Protest (Surveillance Self-Defense)](https://ssd.eff.org/module/attending-protest) (checked 2026-12-08)
+- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)
+- [Electronic Frontier Foundation — Key Verification (Surveillance Self-Defense)](https://ssd.eff.org/module/key-verification) (checked 2026-12-08)
+- [WhatsApp — WhatsApp Privacy Policy](https://www.whatsapp.com/legal/privacy-policy) (checked 2026-12-08)

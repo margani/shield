@@ -12,4 +12,4 @@ Scams rarely rely on breaking encryption—they target trust, distraction, and p
 5. [Two-step sign-in](two-step-sign-in.md) — upgrading your accounts beyond SMS codes so one leaked password cannot break in.
 6. [Account recovery](account-recovery.md) — checking recovery numbers, forwarding rules, and linked sessions after a scare.
 7. [Lost or stolen device](lost-or-stolen-device.md) — handling device theft and the fake "your phone was found" phishing texts that follow.
-8. [Group chats](group-chats.md) — stopping cloned admins and invite-link scammers inside community or family groups.
+8. [Group chats](group-chats.md) — controlling invite links and new members inside community or family groups.

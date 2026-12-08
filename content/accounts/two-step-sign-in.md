@@ -10,9 +10,9 @@ Two-step sign-in (also called two-factor authentication or 2FA) requires a secon
 
 ## Why it matters
 
-Passwords alone fail regularly through data breaches, reuse, and credential-stuffing bots. Turning on 2FA blocks the vast majority of automated account takeovers because knowing your password is no longer enough to sign in from a new device.
+Passwords alone fail regularly through data breaches, reuse, and credential-stuffing bots. Turning on 2FA means that knowing your password is no longer enough: someone who has it still cannot sign in without the second factor.
 
-However, **not all 2FA methods offer the same protection**. Both NIST (SP 800-63B) and CISA distinguish between standard methods—like SMS codes, emails, and six-digit app codes—and phishing-resistant methods like FIDO2 security keys or [passkeys](passkeys.md). Understanding the ladder of strength helps you pick the safest option each service offers.
+However, **not all 2FA methods offer the same protection**. Both NIST (SP 800-63B) and the US Cybersecurity and Infrastructure Security Agency (CISA) distinguish between standard methods—like SMS codes, emails, and six-digit app codes—and phishing-resistant methods like FIDO2 security keys or [passkeys](passkeys.md). Understanding the ladder of strength helps you pick the safest option each service offers.
 
 ## What to do
 
@@ -20,10 +20,10 @@ However, **not all 2FA methods offer the same protection**. Both NIST (SP 800-63
 
 Think of 2FA methods as a hierarchy from strongest to weakest:
 
-1. **Hardware security keys (FIDO2 / WebAuthn)** or **[passkeys](passkeys.md)**: A physical USB/NFC key (such as a YubiKey or Nitrokey) or device passkey proves cryptographically that you are on the real website. It refuses to respond on a fake [phishing](phishing.md) domain. Recommended for primary email, password managers, and anyone facing higher risk.
-2. **Authenticator apps (TOTP)**: Open-source apps like **Ente Auth**, **Aegis Authenticator** (Android), or **2FAS** generate six-digit codes offline every 30 seconds. They are far safer than SMS because a [SIM swap](sim-swap-and-phone-fraud.md) or telecom interception cannot steal them. Keep encrypted backups of your TOTP seeds.
-3. **App push prompts**: Better than SMS if they show the login location and require entering a matching number ("number matching"), which slows down prompt-bombing attacks.
-4. **SMS text messages or voice calls**: Better than having no 2FA at all, especially for banks that offer nothing else—but vulnerable to SIM swapping, phone number hijacking, and network interception. Never make SMS your only protection on email or social accounts if an app or security key is available.
+1. **Hardware security keys (FIDO2 / WebAuthn)** or **[passkeys](passkeys.md)**: A physical USB/NFC key (such as a YubiKey or Nitrokey) or device passkey proves cryptographically that you are on the real website. It refuses to respond on a fake [phishing](phishing.md) domain. CISA calls this kind of phishing-resistant sign-in the gold standard. Recommended for primary email, password managers, and anyone facing higher risk.
+2. **Authenticator apps (TOTP)**: Free, open-source apps like **Ente Auth** or **Aegis Authenticator** (Android only) generate short-lived six-digit codes on your phone. They are safer than SMS because a [SIM swap](sim-swap-and-phone-fraud.md) or interception of the phone network cannot steal them, but you can still be tricked into typing a code into a fake site. Keep an encrypted backup of your codes (Aegis can export them; Ente Auth can sync them end-to-end encrypted).
+3. **App push prompts**: Better than SMS, because a SIM swap does not reach them. Prompts that make you type a number shown on the login screen ("number matching") resist prompt-bombing; plain "Approve?" prompts do not.
+4. **SMS text messages or voice calls**: Better than having no 2FA at all, especially for banks that offer nothing else—but CISA lists them as vulnerable to phishing, SIM swapping, and interception through weaknesses in the phone network (SS7), and calls them a last resort. Never make SMS your only protection on email or social accounts if an app or security key is available.
 
 ### Protect your recovery codes
 
@@ -41,7 +41,7 @@ Enable 2FA today on:
 
 ## What this does not protect against
 
-- **Real-time phishing (AiTM)**: If you type an SMS code or six-digit authenticator app code into a convincing fake login page, the attacker's server can relay it to the real site within seconds. Only FIDO2 security keys and passkeys cryptographically resist this.
+- **Real-time phishing (AiTM)**: If you type an SMS code or six-digit authenticator app code into a convincing fake login page, the attacker's server can relay it to the real site within seconds. CISA notes that the only widely available phishing-resistant method is FIDO/WebAuthn, which is what security keys and passkeys use.
 - **Stolen session cookies or malware**: Once you are signed in, malware or [spyware](spyware.md) on your device can steal the active browser session token without triggering 2FA again.
 - **Account recovery bypasses**: Attackers can bypass 2FA if your [account recovery](account-recovery.md) methods (such as a forgotten recovery phone number or weak carrier PIN) are easier to hijack than your main login.
 
@@ -56,7 +56,8 @@ If you receive unexpected 2FA codes or push prompts you did not trigger:
 
 ## Sources
 
-- [Privacy Guides — Multi-Factor Authentication](https://www.privacyguides.org/en/multi-factor-authentication) (checked 2026-12-08)
-- [NIST SP 800-63B-4 — Digital Identity Guidelines: Authentication and Lifecycle Management](https://pages.nist.gov/800-63-4/sp800-63b.html) (checked 2026-12-08)
+- [Privacy Guides — Multifactor Authentication](https://www.privacyguides.org/en/multi-factor-authentication/) (checked 2026-12-08)
+- [Privacy Guides — Security Keys](https://www.privacyguides.org/en/security-keys/) (checked 2026-12-08)
+- [NIST Special Publication 800-63B (revision 4)](https://pages.nist.gov/800-63-4/sp800-63b.html) (checked 2026-12-08)
 - [Electronic Frontier Foundation — How to: Avoid Phishing Attacks](https://ssd.eff.org/module/how-avoid-phishing-attacks) (checked 2026-12-08)
-- [FIDO Alliance — FIDO Authentication](https://fidoalliance.org/) (checked 2026-12-08)
+- [CISA — Implementing Phishing-Resistant MFA (fact sheet, October 2022)](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) (checked 2026-12-08)
