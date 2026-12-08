@@ -4,6 +4,7 @@
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs"
 import { join, dirname, resolve, relative, sep } from "node:path"
 import { fileURLToPath } from "node:url"
+import yaml from "js-yaml"
 
 const here = dirname(fileURLToPath(import.meta.url))
 const args = process.argv.slice(2)
@@ -79,6 +80,14 @@ for (const file of files) {
   const fm = /^---\n([\s\S]*?)\n---\n/.exec(text)
   check(!!fm, `${file}: no front matter`)
   const front = fm?.[1] ?? ""
+  // An unquoted ": " in a description passed this audit and then stopped the site build.
+  let validYaml = true
+  try {
+    yaml.load(front)
+  } catch {
+    validYaml = false
+  }
+  check(validYaml, `${file}: front matter is not valid YAML`)
   const body = fm ? text.slice(fm[0].length) : text
   check(/^title: \S.*/m.test(front), `${file}: no title`)
   check(/^description: .{20,}/m.test(front), `${file}: description missing or too short`)
