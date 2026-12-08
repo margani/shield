@@ -19,7 +19,7 @@ Many people pick a messenger based on convenience, channel size, or rumours abou
 - **Signal (recommended default for private chats and calls)**:
   - Open-source, E2EE by default for all 1-on-1 chats, calls, and [group chats](group-chats.md); its protocol was independently audited in 2016.
   - Uses Sealed Sender, which hides who sent a message from Signal's servers (by default only for messages from your contacts), supports usernames so you can hide your phone number from people who do not already have it, and offers a Registration Lock PIN.
-  - *Trade-off*: Still requires a phone number to create an account initially, and relies on Signal's central servers (though proxies are supported; the proxy operator can see your IP address).
+  - *Trade-off*: Still requires a phone number to create an account initially, and relies on Signal's central servers (though proxies are supported; your connection then goes to a server run by someone else, so choose one you trust).
 - **Phone-number-free options (SimpleX Chat, Session, Briar)**:
   - **SimpleX Chat** creates no persistent user IDs at all; **Briar** works over Tor or local Wi-Fi/Bluetooth without central servers; **Session** avoids phone numbers.
   - *Trade-off*: Fewer everyday contacts use them, and with SimpleX Chat and Briar you must exchange a link or QR code (or add each other) before you can talk.

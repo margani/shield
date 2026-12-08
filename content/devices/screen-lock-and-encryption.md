@@ -35,7 +35,7 @@ Understanding **After First Unlock (AFU)** versus **Before First Unlock (BFU)** 
 Fingerprint and face unlock (Face ID / Touch ID / Windows Hello) are convenient in public because nobody can shoulder-surf your passcode over your shoulder. However:
 
 - EFF warns that an officer could physically force you to unlock your device with your fingerprint or face, and that there is currently less legal protection against compelled face and fingerprint unlocking than against being forced to reveal a memorised passcode (see [device searches and borders](device-searches-and-borders.md)).
-- Learn the quick button shortcut on your phone to **temporarily disable biometrics and require the passcode** (on iPhone: hold the side button and either volume button until the power-off slider appears, or press the side button five times; on Pixel: press Power and Volume up together and tap **Lockdown**, which lasts until you next unlock).
+- Learn the quick button shortcut on your phone to **temporarily disable biometrics and require the passcode** (on iPhone: hold the side button and either volume button until the power-off slider appears, then let go at once and tap Cancel—holding longer can start an Emergency SOS call; on Pixel: press Power and Volume up together and tap **Lockdown**, which lasts until you next unlock).
 - **Restarting or turning off** the device means the passcode is needed again. Privacy Guides advises restarting frequently if your threat model includes forensic tools, and notes that iPhones restart by themselves if not unlocked for a while.
 
 ## What this does not protect against
