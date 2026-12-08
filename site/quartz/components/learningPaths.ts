@@ -12,7 +12,7 @@ function render(){
   // A Persian page (name.fa) sits in the same paths as name; the box is then Persian wherever a
   // Persian twin exists, and English for the rest (a path with no Persian page yet).
   var fa=/\\.fa$/.test(slug||"");if(fa)slug=slug.replace(/\\.fa$/,"");
-  var side=document.querySelector(".sidebar.right");
+  var side=document.querySelector(".page-footer");
   if(!slug||!side||slug.indexOf("paths/")===0||typeof fetchData==="undefined")return;
   Promise.resolve(fetchData).then(function(d){
     d=(d&&d.content)||d;if(!d)return;
@@ -33,6 +33,6 @@ function render(){
         if(s===slug)li.textContent=d[tw(s)].title;else li.appendChild(link(tw(s),d[tw(s)].title));ol.appendChild(li)});
       det.appendChild(ol);card.appendChild(det);box.appendChild(card)});
     var dup=document.getElementById("learning-paths");if(dup)dup.remove();
-    if(box.children.length){box.insertBefore(el("h3","lp-heading",fa?"مسیرهای یادگیری":"Learning paths"),box.firstChild);side.insertBefore(box,side.firstChild)}
+    if(box.children.length){box.insertBefore(el("h3","lp-heading",fa?"مسیرهای یادگیری":"Learning paths"),box.firstChild);side.appendChild(box)}
   })}
 render();document.addEventListener("nav",render)})()`

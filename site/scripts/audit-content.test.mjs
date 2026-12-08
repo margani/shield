@@ -51,3 +51,13 @@ for (const [name, [change, message]] of Object.entries(bad))
   })
 test("--complete fails while topics are missing", () => assert.equal(run((f) => f, ["--complete"]).status, 1))
 test("exits 2 with nothing to audit", () => assert.equal(run(() => ({})).status, 2))
+
+test("All topics must list every written topic", () => {
+  const list = (suffix, links) =>
+    `---\ntitle: All topics\ndescription: A description long enough to pass.\n---\n${links ? `- [P](passwords${suffix}.md)\n` : ""}`
+  const pages = (links) => (f) => ({ ...f, "topics.md": list("", links), "topics.fa.md": list(".fa", links) })
+  assert.equal(run(pages(true)).status, 0, run(pages(true)).stderr)
+  const missing = run(pages(false))
+  assert.equal(missing.status, 1)
+  assert.match(missing.stderr, /does not list passwords\.md/)
+})

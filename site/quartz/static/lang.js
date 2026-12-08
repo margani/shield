@@ -1,11 +1,11 @@
 // Site-wide language. The site is bilingual as a whole: one switch (next to the dark-mode button)
-// sets the language of every page, link, Explorer entry, path box and interface string.
+// sets the language of every page, link, path box and interface string.
 // A Persian topic is the file name.fa.md next to name.md (slug "x/name.fa"); every topic is expected
 // to have both. The choice is saved in localStorage "separ.lang" only when the reader clicks the
 // switch. Before that, the language of the page being read is the site language, so a shared Persian
 // link is never bounced to English by a browser default.
 //  - saved "fa" on an English page (or "en" on a Persian one) moves to the twin;
-//  - links, popovers, the Explorer and the learning-path box point at the twin of the chosen language;
+//  - links, popovers and the learning-path box point at the twin of the chosen language;
 //  - a link whose twin does not exist falls back to the page that does, never to a 404.
 ;(function () {
   var FA = /\.fa$/
@@ -13,10 +13,6 @@
   var FOLDERS = { paths: "مسیرها", start: "از اینجا شروع کنید", accounts: "حساب‌ها", devices: "دستگاه‌ها", messaging: "پیام‌رسانی", scams: "کلاهبرداری", surveillance: "نظارت و سانسور", sharing: "هم‌رسانی امن", about: "درباره" }
   // Interface strings Quartz renders in English. An unknown string is left as it is.
   var UI = {
-    Explorer: "فهرست",
-    "Graph View": "نمای گراف",
-    "Table of Contents": "فهرست مطالب",
-    Backlinks: "پیوندهای ورودی",
     "What's new": "تازه‌ها",
     "Learning paths": "مسیرهای یادگیری",
     Privacy: "حریم خصوصی",
@@ -115,43 +111,8 @@
       var path = i >= 0 ? h.slice(0, i) : h
       setAttr(a, "href", toFa ? path + ".fa" + hash : path.replace(/\.fa$/, "") + hash)
     })
-    // Explorer entries.
-    document.querySelectorAll(".explorer a.nav-file-title").forEach(function (a) {
-      var t = slugOf(a)
-      var want = twinOf(d, t, toFa)
-      if (!want) return
-      setText(a, d[want].title)
-      setAttr(a, "href", "/" + want)
-      setAttr(a, "lang", toFa ? "fa" : "en")
-      // The Explorer marks the current page by the English slug it built, so a Persian page had no
-      // entry marked or brought into view.
-      if (want === document.body.dataset.slug && !a.classList.contains("active")) {
-        a.classList.add("active")
-        reveal()
-      }
-    })
   }
-  // Scrolls only the Explorer list, and only when the current page is outside what it shows.
-  function reveal() {
-    document.querySelectorAll(".explorer-ul").forEach(function (list) {
-      var item = list.querySelector(".active")
-      if (!item) return
-      var a = item.getBoundingClientRect()
-      var b = list.getBoundingClientRect()
-      var bottom = Math.min(b.bottom, window.innerHeight)
-      if (a.top < b.top || a.bottom > bottom) list.scrollTop += a.top - b.top
-    })
-  }
-  // The phone drawer has its final size only once it is open.
-  document.addEventListener("click", function (e) {
-    if (e.target.closest && e.target.closest(".explorer-toggle")) setTimeout(reveal, 400)
-  })
   function translateUi(d) {
-    document.querySelectorAll(".explorer .folder-title").forEach(function (sp) {
-      var a = sp.closest("a")
-      var seg = ((a && a.getAttribute("href")) || "").replace(/^\/|\/$/g, "")
-      if (FOLDERS[seg]) setText(sp, FOLDERS[seg])
-    })
     document.querySelectorAll("h2, h3").forEach(function (h) {
       var t = h.textContent.trim()
       if (UI[t]) setText(h, UI[t])
@@ -224,62 +185,6 @@
       watching.observe(document.body, { childList: true, subtree: true })
     })
   }
-  // Sticky title row: shift `top` up by the breadcrumb row so only the title row stays visible.
-  function stick() {
-    var h = document.querySelector(".page-header"),
-      t = document.querySelector(".article-title")
-    if (!h || !t) return
-    var off = t.getBoundingClientRect().top - h.getBoundingClientRect().top
-    document.documentElement.style.setProperty("--ps-stick", -off + "px")
-    // How much of the window the stuck row covers, so anchored headings can stop below it.
-    var s = getComputedStyle(h)
-    // On a phone the title scrolls away and the top toolbar is what stays.
-    var bar = document.querySelector(".sidebar.left")
-    if (s.position !== "sticky" && bar) {
-      h = bar
-      s = getComputedStyle(bar)
-    }
-    var cover = s.position === "sticky" ? h.offsetHeight + parseFloat(s.top) : 0
-    document.documentElement.style.setProperty("--ps-cover", cover + "px")
-  }
-  // The browser jumps to an anchor before the row is measured; a two-line title then hides the
-  // heading, so jump again when it landed under the row.
-  // Set by the reader's first move on a page: from then on the page is never scrolled for them.
-  var touched = false
-  ;["wheel", "touchstart", "keydown", "pointerdown"].forEach(function (type) {
-    window.addEventListener(type, function () { touched = true }, { passive: true, capture: true })
-  })
-  // On reload or Back the browser restores the reader's own place; "prenav" is an in-site move.
-  var entry = performance.getEntriesByType("navigation")[0]
-  var restored = !!entry && entry.type !== "navigate"
-  document.addEventListener("prenav", function () {
-    restored = false
-  })
-  function reanchor(again) {
-    if (touched || restored) return
-    var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))
-    var cover = parseFloat(document.documentElement.style.getPropertyValue("--ps-cover")) || 0
-    if (!t) return
-    var top = t.getBoundingClientRect().top
-    if (top > -cover && top < cover) t.scrollIntoView()
-    // Still on its way: the jump is a smooth scroll aimed before the fonts set the row's height.
-    // Once only: a heading near the end of the page never arrives.
-    else if (!again && top >= cover + 16) window.addEventListener("scrollend", function () { reanchor(true) }, { once: true })
-  }
   apply()
-  stick()
-  // Reader mode takes the stuck rows away and brings them back, with a class on <html>.
-  new MutationObserver(stick).observe(document.documentElement, { attributeFilter: ["class"] })
-  document.addEventListener("nav", function () {
-    // A new page: the click that led here was not a move on it.
-    touched = false
-    apply()
-    stick()
-    reanchor()
-  })
-  window.addEventListener("resize", stick)
-  window.addEventListener("load", function () {
-    stick()
-    reanchor()
-  })
+  document.addEventListener("nav", apply)
 })()

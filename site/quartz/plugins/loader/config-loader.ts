@@ -958,7 +958,7 @@ function replaceContents(target: object, source: object): void {
   Object.assign(t, source)
 }
 
-const BUILTIN_FRAME_NAMES = ["default", "full-width", "minimal"]
+const BUILTIN_FRAME_NAMES = ["default", "full-width", "minimal", "separ"]
 
 /**
  * Names a plugin may be referred to by in layout config (e.g. byPageType

@@ -40,87 +40,6 @@ article {
   display: none;
 }
 
-// Date and reading time sit at the end of the title row (as in the owner's reference), not under it.
-.page-header > .popover-hint {
-  display: grid;
-  // Title | date and reading time | Read and Favorite buttons, all on the title row.
-  grid-template-columns: 1fr auto auto auto;
-  column-gap: 1rem;
-  align-items: end;
-
-  > .breadcrumb-container {
-    grid-column: 1 / -1;
-    grid-row: 1;
-  }
-
-  > .article-title {
-    grid-column: 1;
-    grid-row: 2;
-  }
-
-  > .content-meta {
-    grid-column: 2;
-    grid-row: 2;
-    margin: 0 0 0.4rem;
-    white-space: nowrap;
-  }
-
-  > .ps-lang {
-    grid-column: 3;
-    grid-row: 2;
-    margin: 0 0 0.25rem;
-  }
-
-  > .ps-bar {
-    grid-column: 4;
-    grid-row: 2;
-    margin: 0 0 0.25rem;
-  }
-
-  // Everything after the header row (the article body) takes its own full-width rows.
-  > :not(.breadcrumb-container, .article-title, .content-meta, .ps-lang, .ps-bar) {
-    grid-column: 1 / -1;
-  }
-}
-@media all and (max-width: 800px) {
-  // Phone: the title and the date each get a full row; the language switch and the Read and
-  // Favorite buttons share the next one (all three on one row overflowed on the Persian page,
-  // where the switch reads "English").
-  .page-header > .popover-hint {
-    grid-template-columns: 1fr auto;
-    > .article-title {
-      grid-column: 1 / -1;
-    }
-    > .content-meta {
-      grid-column: 1 / -1;
-      grid-row: 3;
-      margin: 0.2rem 0 0.4rem;
-    }
-    > .ps-lang {
-      grid-column: 1;
-      grid-row: 4;
-      justify-self: start;
-      margin: 0;
-    }
-    > .ps-bar {
-      grid-column: 2;
-      grid-row: 4;
-      margin: 0;
-    }
-    // No twin, so no switch: the buttons go back beside the date.
-    &:not(:has(> .ps-lang)) {
-      > .content-meta {
-        grid-column: 1;
-        margin: 0.2rem 0 0;
-      }
-      > .ps-bar {
-        grid-row: 3;
-        margin: 0.2rem 0 0;
-      }
-    }
-  }
-}
-
 // Learning-path panel (quartz/components/learningPaths.ts)
 .learning-paths {
   margin-bottom: 1rem;
@@ -269,51 +188,12 @@ article table {
   overflow-x: clip;
 }
 
-// The title row (title, date, language switch, Read and Favorite) stays at the top while the page
-// scrolls. `top` is negative by the breadcrumb row's height (set by lang.js as --ps-stick), so the
-// breadcrumb scrolls away and the title row is what sticks, without the content jumping.
-// Phone: not sticky, three header rows would take a third of the screen.
-@media all and (min-width: 801px) {
-  .page-header {
-    position: sticky;
-    top: calc(var(--ps-stick, -2.4rem) + 0.9rem);
-    z-index: 20;
-    background: var(--light);
-    padding: 0.5rem 0 0.35rem;
-    box-shadow: 0 1px 0 var(--lightgray);
-
-    // The gap above the stuck row: a plain band, so text scrolling by does not show through it.
-    &::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: -0.9rem;
-      height: 0.9rem;
-      background: var(--light);
-    }
-  }
-}
-
-// An anchored heading stops below the stuck title row (on a phone, the toolbar), not under it
-// (--ps-cover: static/lang.js).
-// In a short window the graph took the whole right column and squeezed the table of contents to a
-// sliver nobody could click: the column scrolls instead.
-@media all and (min-width: 801px) and (max-height: 700px) {
-  .sidebar.right {
-    overflow-y: auto;
-    > * {
-      flex-shrink: 0;
-    }
-  }
-}
-
 // Quartz's own 4rem padding on phones would add to the margin and leave a gap above the heading.
 html {
   scroll-padding-top: 0;
 }
 article [id] {
-  scroll-margin-top: calc(var(--ps-cover, 4rem) + 0.5rem);
+  scroll-margin-top: 0.75rem;
 }
 
 // ---- Reader mode (static/reader.js) ----
@@ -333,7 +213,7 @@ html.ps-reader {
   &[data-ps-width="full"] { --ps-reader-w: 100%; }
 
   // Nothing but the topic: no sidebars, footer, breadcrumb or floating list buttons.
-  .sidebar, #quartz-body > footer, .breadcrumb-container, .ps-update, .ps-fab { display: none !important; }
+  .sep-top, #quartz-body > footer, .breadcrumb-container, .ps-update, .ps-fab { display: none !important; }
   .page { max-width: none; }
   .page > #quartz-body {
     display: block;
@@ -344,7 +224,7 @@ html.ps-reader {
     @media (max-width: 800px) { padding-top: 3.5rem; }
   }
   .center { max-width: 100%; min-width: 0; }
-  .page-header { position: static; box-shadow: none; padding: 0; &::before { display: none; } }
+  .sep-happened { display: none; }
   .center article { font-size: 1.05rem; line-height: 1.75; }
   &[data-ps-size="-3"] .center article { font-size: 0.8rem; }
   &[data-ps-size="-2"] .center article { font-size: 0.87rem; }
@@ -413,21 +293,6 @@ html.ps-reader {
 html[lang="fa"] .popover-hint .content-meta,
 html[lang="fa"] .content-meta { direction: rtl; unicode-bidi: isolate; }
 
-// Persian reads right to left, so the whole page frame is mirrored: the grid columns follow the
-// direction (Explorer on the right, graph/ToC on the left) and the header row flips with it.
-html[lang="fa"] #quartz-body { direction: rtl; }
-// The Explorer's nesting line, indent and chevron spacing are written for left-to-right.
-html[lang="fa"] .explorer-content .folder-outer > ul {
-  margin-left: 0;
-  margin-right: 6px;
-  padding-left: 0;
-  padding-right: 0.8rem;
-  border-left: 0;
-  border-right: 1px solid var(--lightgray);
-}
-html[lang="fa"] .folder-icon { margin-right: 0; margin-left: 5px; }
-html[lang="fa"] .explorer .fold { margin-left: 0; margin-right: 0.5rem; }
-
 
 .draft {
   font-size: 0.9rem;
@@ -464,9 +329,6 @@ body[data-slug$="/index.fa"] .breadcrumb-element {
 }
 html[lang="fa"] .content-meta[show-comma="true"] > *:not(:last-child)::after { content: "، "; }
 
-// The full-site graph lives inside the sticky right sidebar, which traps its z-index, so the sticky
-// title row painted over it.
-body:has(.global-graph-outer.active) .page-header { z-index: 0; }
 [data-frame="minimal"] footer { max-width: 36rem; margin: 0 auto; padding: 0 1.5rem; ul { justify-content: center; } p { text-align: center; } }
 
 // Commands and examples inside Persian text keep their own order: without this "/obfs4" showed
@@ -474,4 +336,196 @@ body:has(.global-graph-outer.active) .page-header { z-index: 0; }
 article code {
   direction: ltr;
   unicode-bidi: isolate;
+}
+
+// ---- Design A (issue #21): a top bar over one column ----
+:root {
+  --card: #fff;
+  --warn-bg: #fff4e5;
+  --warn-line: #e8b66a;
+  --solid: #0f5c4c;
+}
+:root[saved-theme="dark"] {
+  --card: #1a2220;
+  --warn-bg: #2e2414;
+  --warn-line: #8a6a2c;
+  --solid: #12705d;
+}
+body { line-height: 1.75; }
+// Quartz paints a grey pill behind every internal link.
+a.internal,
+a.internal:has(> code) { background: none; padding: 0; border-radius: 0; }
+article a.internal { text-decoration: underline; text-underline-offset: 0.2em; }
+
+.page[data-frame="separ"] { max-width: none; }
+.page[data-frame="separ"] > #quartz-body {
+  display: block;
+  padding: 0;
+  margin: 0;
+
+  > .center,
+  > footer {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+  .page-header { margin: 1.75rem 0 0; }
+}
+body[data-slug="index"],
+body[data-slug="index.fa"],
+body[data-slug="topics"],
+body[data-slug="topics.fa"] {
+  .page[data-frame="separ"] > #quartz-body > :is(.center, footer) { max-width: 70rem; }
+}
+
+.sep-top {
+  background: var(--card);
+  border-bottom: 1px solid var(--lightgray);
+}
+.sep-top-in {
+  box-sizing: border-box;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0.7rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.4rem;
+}
+.sep-top a.sep-brand {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--dark);
+}
+.sep-nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1.2rem; a { font-weight: 500; padding: 0.3rem 0; } }
+.sep-tools {
+  margin-inline-start: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  > * { display: flex; align-items: center; }
+  .search { min-width: 12rem; max-width: 16rem; }
+  .search > .search-button { margin: 0; }
+}
+@media all and (max-width: 800px) {
+  .sep-tools {
+    width: 100%;
+    > * { width: 100%; }
+    .search { min-width: 0; max-width: none; }
+  }
+}
+
+// Title, then date, then the page's own language switch, one under the other.
+.page-header > .popover-hint {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  > * { margin: 0; }
+  > .article-title { font-size: 2rem; line-height: 1.45; }
+}
+html[lang="fa"] .center { direction: rtl; }
+
+.sep-happened a {
+  display: block;
+  text-align: center;
+  background: var(--solid);
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  font-weight: 700;
+}
+
+// The steps for someone it has happened to, as cards in order.
+article h2:is([id="if-it-already-happened"], [id="اگر-پیش-آمده-است"]) ~ ol {
+  list-style-position: inside;
+  padding: 0;
+  > li {
+    background: var(--card);
+    border: 1px solid var(--lightgray);
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.75rem;
+  }
+  > li > p { display: inline; }
+}
+
+article blockquote.callout[data-callout="warning"] {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-line);
+  border-radius: 12px;
+}
+
+.center .learning-paths {
+  margin: 0 0 1.5rem;
+  .lp-card { background: var(--card); border-radius: 12px; padding: 0.8rem 1rem; font-size: 0.95rem; }
+  .lp-nav a { background: none; border: 1px solid var(--lightgray); border-radius: 8px; padding: 0.4rem 0.6rem; }
+}
+
+// Home: the six "what happened" cards, then the three paths.
+body[data-slug="index"],
+body[data-slug="index.fa"] {
+  // The home page is a way in, not a document: no breadcrumb, date or horizontal rule.
+  .breadcrumb-container, .content-meta, .center > hr { display: none; }
+  .page-header > .popover-hint > .article-title { font-size: 2.75rem; font-weight: 800; }
+
+  article > .markdown-rendered > ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: 1rem;
+    > li {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--lightgray);
+      border-radius: 12px;
+      padding: 1.2rem 1.35rem;
+      color: var(--darkgray);
+      font-size: 0.95rem;
+      &:hover, &:focus-within { border-color: var(--secondary); }
+      > a {
+        display: block;
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--dark);
+        text-decoration: none;
+        // The whole card is the target.
+        &::after { content: ""; position: absolute; inset: 0; }
+      }
+    }
+  }
+  article > .markdown-rendered > h2 ~ ul > li {
+    background: var(--solid);
+    border-color: var(--solid);
+    color: #fff;
+    > a { color: #fff; }
+  }
+}
+
+// "All topics": one block per section.
+body[data-slug="topics"],
+body[data-slug="topics.fa"] {
+  article > .markdown-rendered {
+    columns: 3 16rem;
+    column-gap: 2.5rem;
+    > h2 { margin: 0 0 0.4rem; font-size: 1.2rem; break-after: avoid; border-bottom: 1px solid var(--lightgray); }
+    > ul { margin: 0 0 1.5rem; break-inside: avoid; list-style: none; padding: 0; }
+    li { padding: 0.15rem 0; }
+  }
+}
+
+// A card lands on a section. A smooth scroll keeps the target it computed before the page settled and
+// stops past the heading (36px on a phone in Persian); a jump lets scroll anchoring follow the shift.
+html { scroll-behavior: auto; }
+
+// The theme button sat above its neighbours.
+.sep-tools .flex-component > div { display: flex; align-items: center; }
+.sep-tools .search-button p { margin: 0; }
+
+html[lang="fa"] {
+  #quartz-body > footer { direction: rtl; }
+  .breadcrumb-element p { margin: 0 0.4rem; }
 }
