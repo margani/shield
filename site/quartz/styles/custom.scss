@@ -468,3 +468,10 @@ html[lang="fa"] .content-meta[show-comma="true"] > *:not(:last-child)::after { c
 // title row painted over it.
 body:has(.global-graph-outer.active) .page-header { z-index: 0; }
 [data-frame="minimal"] footer { max-width: 36rem; margin: 0 auto; padding: 0 1.5rem; ul { justify-content: center; } p { text-align: center; } }
+
+// Commands and examples inside Persian text keep their own order: without this "/obfs4" showed
+// as "obfs4/" and a trailing "!" jumped to the front of a sample password.
+article code {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
