@@ -35,7 +35,7 @@ lastChecked: 2026-12-08
 ### تنظیمات داخل هر پیام‌رسان را سفت کنید
 
 1. **قفل ثبت‌نام / رمز دومرحله‌ای** داخل Signal، WhatsApp یا Telegram را روشن کنید تا کسی نتواند صرفاً با یک کد پیامکی حساب پیام‌رسانتان را برباید.
-2. **شماره‌ی تلفن خود را پنهان کنید** (مثلاً در سیگنال نام کاربری بسازید، «Who Can See My Number» را روی «Nobody» نگه دارید و «Who Can Find Me By Number» را بازبینی کنید؛ در تلگرام از مسیر Settings > Privacy and Security > Phone Number).
+2. **شماره‌ی تلفن خود را پنهان کنید** (مثلاً در سیگنال نام کاربری بسازید، «Who Can See My Number» را روی «Nobody» نگه دارید و «Who Can Find Me By Number» را بازبینی کنید؛ در تلگرام از مسیر `Settings > Privacy and Security > Phone Number`).
 
 ## این کارها جلوی چه چیزی را نمی‌گیرند
 

@@ -17,7 +17,7 @@ lastChecked: 2026-12-08
 ### ۱. ردیابی مکانی برنامه‌ها و تبلیغات را ببندید
 
 - **مجوز مکان برنامه‌ها را پاک‌سازی کنید**: برای تقریباً همه‌ی برنامه‌ها دسترسی مکان را از **Always** به **While Using the App** یا **Ask Next Time** تغییر دهید و برای برنامه‌هایی که فقط شهر را لازم دارند (مثل هواشناسی یا خبر)، گزینه‌ی **مکان دقیق (Precise Location)** را خاموش کنید.
-- **ردیابی تبلیغاتی را ببندید**: در آیفون گزینه‌ی **Allow Apps to Request to Track** را خاموش کنید (Settings > Privacy & Security > Tracking). در اندروید به Settings > Security & privacy > Privacy controls > Ads بروید و **Delete advertising ID** را بزنید (نام منوها بسته به سازنده فرق می‌کند). اگر واقعاً نمی‌خواهید سابقه‌ی مکان ذخیره شود، مطمئن شوید Location History در حساب Google شما خاموش است.
+- **ردیابی تبلیغاتی را ببندید**: در آیفون گزینه‌ی **Allow Apps to Request to Track** را خاموش کنید (`Settings > Privacy & Security > Tracking`). در اندروید به `Settings > Security & privacy > Privacy controls > Ads` بروید و **Delete advertising ID** را بزنید (نام منوها بسته به سازنده فرق می‌کند). اگر واقعاً نمی‌خواهید سابقه‌ی مکان ذخیره شود، مطمئن شوید Location History در حساب Google شما خاموش است.
 - پیش از انتشار عکس‌ها، مکان ثبت‌شده در فایل تصویر را پاک کنید ([متادیتای عکس](photo-metadata.fa.md)).
 
 ### ۲. ردیاب‌های وب و اثر انگشت مرورگر را کم کنید
