@@ -32,7 +32,7 @@ Fake "Microsoft", "Apple", "bank fraud", or "exchange support" callers ask you t
 
 ### 4. Know long-con relationship and investment scams
 
-Not all scams use panic. So-called "pig butchering" scams start with a contact on a dating app or social media that builds trust over weeks before steering you into a fake crypto or trading platform, which then demands more "fees" before you can withdraw. Never invest through apps or sites recommended by online acquaintances you have never met, especially if screenshots show unrealistic guaranteed returns.
+Not all scams use panic. So-called "pig butchering" scams start with a contact on a dating app or social media that builds trust over weeks before steering you into a fake crypto or trading platform, which then demands more "fees" before you can withdraw. Never invest through apps or sites recommended by online acquaintances you have never met, especially if screenshots show unrealistic guaranteed returns. See [investment and romance scams](investment-and-romance-scams.md).
 
 ## What this does not protect against
 

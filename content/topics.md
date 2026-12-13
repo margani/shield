@@ -13,6 +13,7 @@ description: Every topic in the guide, grouped by subject.
 - [Two-step sign-in](two-step-sign-in.md)
 - [Passkeys](passkeys.md)
 - [Account recovery](account-recovery.md)
+- [Data breaches](data-breaches.md)
 
 ## Devices
 
@@ -34,6 +35,7 @@ description: Every topic in the guide, grouped by subject.
 - [Phishing](phishing.md)
 - [SIM swap and phone fraud](sim-swap-and-phone-fraud.md)
 - [Impersonation and urgency](impersonation-and-urgency.md)
+- [Investment and romance scams](investment-and-romance-scams.md)
 - [Malicious apps and files](malicious-apps-and-files.md)
 
 ## Surveillance and censorship
