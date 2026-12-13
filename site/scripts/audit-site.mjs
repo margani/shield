@@ -321,7 +321,7 @@ for (const [width, height] of [[1280, 800], [390, 844]]) {
       for (const link of await nav.all()) await link.click({ trial: true, timeout: 3000 })
       const cards = page.locator(".center > article > .markdown-rendered > ul").first().locator("a")
       const hrefs = await cards.evaluateAll((all) => all.map((a) => a.href))
-      if (hrefs.length !== 6) fails.push(`${where}: ${hrefs.length} cards, expected 6`)
+      if (hrefs.length !== 9) fails.push(`${where}: ${hrefs.length} cards, expected 9`)
       // The preview of a hovered card covered the other choices.
       await page.mouse.move(0, 0)
       await cards.nth(1).hover()
