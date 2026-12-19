@@ -156,6 +156,19 @@ for (const [list, suffix] of [["topics.md", ".md"], ["topics.fa.md", ".fa.md"]])
   }
 }
 
+// A section index that skips a topic hides it from anyone browsing that section (#29: five were missing).
+for (const section of topics.sections) {
+  for (const suffix of [".md", ".fa.md"]) {
+    const list = `${section.id}/index${suffix}`
+    const page = parsed.get(list)
+    check(page, `${list}: missing`)
+    for (const topic of section.topics) {
+      if (page && files.includes(`${section.id}/${topic}${suffix}`))
+        check(page.links.includes(topic + suffix), `${list}: does not list ${topic}${suffix}`)
+    }
+  }
+}
+
 const missing = [...known].filter((s) => !files.includes(`${s}.md`))
 if (complete) for (const s of missing) check(false, `${s}: not written yet`)
 
