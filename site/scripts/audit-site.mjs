@@ -321,7 +321,7 @@ for (const [width, height] of [[1280, 800], [390, 844]]) {
       for (const link of await nav.all()) await link.click({ trial: true, timeout: 3000 })
       const cards = page.locator(".center > article > .markdown-rendered > ul").first().locator("a")
       const hrefs = await cards.evaluateAll((all) => all.map((a) => a.href))
-      if (hrefs.length !== 9) fails.push(`${where}: ${hrefs.length} cards, expected 9`)
+      if (hrefs.length !== 12) fails.push(`${where}: ${hrefs.length} cards, expected 12`)
       // The preview of a hovered card covered the other choices.
       await page.mouse.move(0, 0)
       await cards.nth(1).hover()
@@ -339,7 +339,7 @@ for (const [width, height] of [[1280, 800], [390, 844]]) {
         if (search.width < width / 2) fails.push(`${where}: search is ${Math.round(search.width)}px wide`)
       }
       const paths = await page.locator(".center > article > .markdown-rendered > h2 ~ ul a").evaluateAll((all) => all.map((a) => a.pathname))
-      if (paths.length !== 3) fails.push(`${where}: ${paths.length} path cards, expected 3`)
+      if (paths.length !== 4) fails.push(`${where}: ${paths.length} path cards, expected 4`)
       for (let i = 0; i < hrefs.length; i++) {
         await page.goto(home, { waitUntil: "load" })
         await page.waitForTimeout(300)

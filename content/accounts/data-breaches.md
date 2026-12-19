@@ -1,7 +1,7 @@
 ---
 title: Data breaches
 description: What to do when a company that holds your details is breached, and how to avoid the scams that follow.
-lastChecked: 2026-12-13
+lastChecked: 2026-12-19
 ---
 
 ## In short
@@ -26,6 +26,7 @@ The UK Information Commissioner's Office (ICO) adds that criminals use breach da
 - If the breach included your password, **change it on that service as soon as you can**. The NCSC says that if you used the same password on other accounts, you should change those as well.
 - This is the moment to move to a [password manager](passwords.md), so every account gets its own password and one breach stays one breach.
 - Turn on [two-step sign-in](two-step-sign-in.md) where it is offered, and consider a [passkey](passkeys.md) where the site supports one; the NCSC suggests both.
+- If your main email password was exposed, deal with that first: see [email security](email-security.md).
 - If a scam message quotes a password you used in the past, the NCSC says not to panic: it most likely came from an old breach. Change it anywhere you still use it.
 
 ### 3. Watch your accounts and money
@@ -43,10 +44,14 @@ The UK Information Commissioner's Office (ICO) adds that criminals use breach da
 ### 5. Check whether older breaches include you
 
 - **Have I Been Pwned** (haveibeenpwned.com) lets you search an email address against breaches it has collected. It does not load the passwords that came with those email addresses, and its Pwned Passwords service tells you whether a password has appeared in a breach; its FAQ says a password found there should no longer be used. Its limit: it holds only a small part of all breached records, so **no result does not mean your details are safe**.
-- The NCSC notes that some antivirus products and password managers offer similar checks.
+- Its **Notify Me** option can email you if your address turns up in a breach added later.
+- The NCSC notes that some antivirus products and password managers offer similar checks. On iPhone, look under **Security** in the Passwords app; for passwords saved with Google, run **Password Checkup** at `passwords.google.com`. See [passwords](passwords.md).
+
+The reporting numbers and services below are for the UK. Elsewhere, use your bank's official number and your country's police or cybercrime reporting service, if it is safe for you to contact them.
 
 ## What this does not protect against
 
+- **Your old posts and public profile**: scammers can combine leaked details with what you show online. See [social media privacy](social-media-privacy.md).
 - **Information you cannot change**: a new password fixes a leaked password, but not a leaked address, date of birth or phone number. Those can be used against you for years, so the scam warnings above do not expire.
 - **Breaches nobody has found or announced**: checking tools only know about breaches that were discovered and collected. Unique passwords protect you whether or not you hear about a breach.
 - **A convincing scam that uses true details**: a caller who knows your real account number or last order is not proof they are genuine. Hang up and contact the organisation yourself.
@@ -59,11 +64,11 @@ If you think someone has already used details from a breach against you:
 1. **Secure the account first**: change the password from a device you trust, and follow the steps in [account recovery](account-recovery.md) to take back control and check the recovery email and phone number.
 2. **If you lost money, tell your bank straight away.** In the UK, the NCSC says to report it as a crime to Report Fraud (in Scotland, call 101).
 3. **Report scam messages**: in the UK, forward suspicious emails to the NCSC's Suspicious Email Reporting Service and suspicious texts to **7726**, a free service.
-4. **If you feel unsafe** because of what was exposed, such as your home address, contact the police (ICO), and see [doxxing](doxxing.md).
+4. **If you feel unsafe** because of what was exposed, such as your home address, contact the police (ICO), and see [doxxing](doxxing.md). If you are a journalist or activist, or contacting police is itself risky where you live, use a digital security helpline instead; see [threat modelling](threat-modelling.md).
 5. **If the organisation does not respond**, the ICO says you can complain to the ICO, after giving the organisation a chance to investigate first.
 
 ## Sources
 
-- [UK National Cyber Security Centre — Data breaches: guidance for individuals and families](https://www.ncsc.gov.uk/guidance/data-breaches) (checked 2026-12-13)
-- [Information Commissioner's Office — What steps can I take if I've been affected by a personal data breach?](https://ico.org.uk/for-the-public/i-m-worried-about-how-an-organisation-has-handled-my-information/what-steps-should-i-take-if-i-have-experienced-a-data-breach/) (checked 2026-12-13)
-- [Have I Been Pwned — Frequently Asked Questions](https://haveibeenpwned.com/FAQs) (checked 2026-12-13)
+- [UK National Cyber Security Centre — Data breaches: guidance for individuals and families](https://www.ncsc.gov.uk/guidance/data-breaches) (checked 2026-12-19)
+- [Information Commissioner's Office — What steps can I take if I've been affected by a personal data breach?](https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/what-steps-can-i-take-if-i-ve-been-affected-by-a-personal-data-breach/) (checked 2026-12-19)
+- [Have I Been Pwned — Frequently Asked Questions](https://haveibeenpwned.com/FAQs) (checked 2026-12-19)

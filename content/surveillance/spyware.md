@@ -1,69 +1,78 @@
 ---
 title: Spyware
-description: Understanding stalkerware and mercenary spyware—how infections happen, what helps reduce risk, and where to get real forensic help.
-lastChecked: 2026-12-08
+description: Stalkerware and mercenary spyware, how they get onto phones, what lowers the risk, and where to get real forensic help.
+lastChecked: 2026-12-19
 ---
 
 ## In short
 
-Spyware secretly watches what happens on a phone or computer—reading messages, logging keystrokes, turning on cameras/microphones, or tracking location. It ranges from **consumer stalkerware** (installed physically by an abusive partner or via sketchy apps) to **mercenary spyware** like Pegasus (delivered via zero-click exploits against journalists, activists, and officials). Keeping devices updated, using **Lockdown Mode** or **Advanced Protection** if at high risk, avoiding sideloaded apps, and rebooting regularly reduce risk, though **no setting guarantees immunity** against a well-funded targeted attack.
+Spyware secretly watches a phone or computer: it can read messages, record what you type, use the camera and microphone, or report your location. It ranges from **stalkerware** (often installed by a partner or family member who has held your phone) to **mercenary spyware** such as Pegasus (sold to governments and used against journalists, activists and officials, sometimes with no click needed). Updates, a locked phone, apps only from official stores and, for people at high risk, **Lockdown Mode** or **Advanced Protection** lower the risk. **Nothing guarantees safety** against a well-funded attacker.
 
 ## Why it matters
 
-When spyware is on a device, it bypasses [end-to-end encryption](end-to-end-encryption.md), VPNs, and strong passwords because it reads data straight from the unlocked device itself. At the same time, worrying needlessly about Pegasus when the real threat is an ex-partner who knows your phone passcode—or a trojanised VPN app—leads to the wrong precautions. Distinguishing **physical/app stalkerware** from **remote zero-click spyware** helps you take sensible steps.
+Spyware on your device gets around [end-to-end encryption](end-to-end-encryption.md), VPNs and strong passwords, because it reads what your own unlocked device can read. The two kinds need different responses. Fearing Pegasus when the real danger is an ex who knows your passcode leads to the wrong precautions.
+
+> [!warning] If someone close to you may be watching your phone
+> Do not remove anything or change settings yet. The abuser may notice, and it can make things worse. Searches on this phone may be seen. Use a device they have never touched, and read [someone close to you](someone-close-to-you.md). In immediate danger, contact local emergency services.
 
 ## What to do
 
-### 1. Defend against everyday stalkerware and spy-apps
+### 1. Defend against stalkerware
 
-Stalkerware usually needs someone to have your phone in their hands and be able to unlock it:
+Stalkerware usually needs someone to have your phone in their hands and unlock it.
 
-- Use a strong **passcode** (never share it), and set the phone to lock quickly when you are not using it, so nobody can physically install monitoring apps or pair unknown devices ([screen lock and encryption](screen-lock-and-encryption.md)).
-- Install apps only from official stores. Stalkerware is typically installed from outside the official store, often as a hidden app: on Android, look for apps you did not install yourself (see [phone basics](phone-basics.md)). On iPhone, some stalkerware reads your iCloud backups, so check under Settings > [your name] > your device whether **iCloud Backup** is on when you never turned it on.
-- A reputable antivirus app can detect most stalkerware. A fast-draining battery or unexplained data use *may* be a sign, but some stalkerware shows no signs at all.
-- Watch for unexpected **Linked Devices** in your messengers (in Signal, the EFF advises unlinking any device there you do not recognise), and unknown family-sharing / location-sharing members on Apple or Google.
+1. Use a passcode nobody can guess, do not share it, and set the phone to lock quickly, ideally after 30 seconds ([screen lock](screen-lock-and-encryption.md)). If someone forces you to share it, this step may not be safe for you.
+2. Install apps only from official stores. On Android, look for apps you did not install ([phone basics](phone-basics.md)).
+3. On iPhone, some stalkerware reads iCloud backups. In Settings, tap your name, then your device, and see whether **iCloud Backup** is on when you never turned it on.
+4. A good antivirus app should detect most stalkerware, though it is usually not effective against targeted attacks. A fast-draining battery or unusual data use may be a sign, but some stalkerware shows none. Often the clearest sign is that someone knows too much. Keeping a log of what you notice can help.
+5. Check **linked devices** in your messengers and remove any you do not know. In Signal: tap your profile picture, then Linked Devices (Android) or Settings > Linked Devices (iPhone). Google's threat researchers report that the same trick (secretly linking an attacker's device) has been used against WhatsApp, and that Telegram users are targeted too; they advise checking the "Linked devices" list in each messenger's settings regularly.
+6. Check who is in your Apple or Google family group and location sharing.
 
-### 2. Reduce exposure to targeted mercenary spyware (higher-risk users)
+### 2. If you are a likely target of mercenary spyware
 
-If your [threat model](threat-modelling.md) includes targeted state or commercial spyware (journalists, human rights defenders, researchers, lawyers, dissidents):
+This applies to journalists, rights defenders, researchers, lawyers, dissidents and people close to them (see [threat modelling](threat-modelling.md)).
 
-- **Turn on iPhone Lockdown Mode** (Settings > Privacy & Security > Lockdown Mode, iOS 16 or later) or **Android Advanced Protection** on phones that support it (Settings > Security & privacy, then under Advanced Protection turn on **Device protection**; it needs a screen lock and may need a restart). Lockdown Mode blocks most message attachment types and link previews, blocks some complex web technologies, turns off 2G and 3G, and refuses wired accessories while the phone is locked.
-- **Install [updates](software-updates.md) immediately**: Never wait weeks to apply iOS, Android, or browser security patches.
-- **Reboot your phone regularly** (the US NSA's guidance says once a week): some advanced exploits live only in memory and do not survive a restart, so the attacker has to infect the phone again. This only works sometimes—an attacker with a zero-click exploit can simply send it again.
-- **Don't open links or attachments from unknown senders**, as Apple advises; Lockdown Mode (above) also blocks link previews in Messages.
-- **Keep link previews off**: EFF warns that a link preview can reveal to the website that you are sharing it on Signal. Signal's previews are off by default; if you turned them on, turn off **Generate Link Previews** under Chats.
-- **Treat strange calls from unknown numbers as a warning sign, not a safe ignore**: Amnesty International reports that in 2019 a WhatsApp flaw let attackers try to install spyware with a call the target did not even need to answer, possibly several times during the night, and the attacker may have erased the call from the call log. Keep WhatsApp and your phone updated; if you are at high risk and notice calls like this, take a screenshot of the call log and ask an expert for help.
-- **Use disappearing messages** for sensitive chats: in Signal they are removed from your device and your contacts' devices, so a later compromise finds less history (though the people you talk to can still take screenshots).
+1. **iPhone:** turn on Lockdown Mode (iOS 16 or later): Settings > Privacy & Security > Lockdown Mode > Turn On Lockdown Mode > Turn On & Restart, then enter your passcode. It blocks most message attachments, links and link previews, limits some web features, turns off 2G and 3G, and blocks wired connections while the phone is locked. Calls and SMS still work.
+2. **Android:** on phones that support it, turn on Advanced Protection: Settings > Security & Privacy > under "Other settings", Advanced Protection > Device protection > Turn on. It needs a screen lock and may restart the phone. It blocks installing and updating apps from unknown sources, and adds protections for 2G, USB and theft. Apps you installed from outside the store will stop getting updates.
+3. **Install [updates](software-updates.md) at once**, for the system, browser and messengers.
+4. **Restart your phone at least once a week**, as US NSA guidance says. Some malware lives only in the phone's memory and is cleared by a restart. This only works sometimes: the attacker can infect the phone again.
+5. **Do not open links or attachments from unknown senders**, as Apple advises.
+6. In WhatsApp, consider **Strict account settings**, made for people worried about sophisticated attacks. Android: ⋮ > Settings > Privacy > Advanced > Strict account settings. iPhone: Settings > Privacy > Advanced > Strict account settings. Among other things it blocks media from unknown senders, silences unknown callers and turns off link previews.
+7. In Signal, link previews are off by default. If you turned them on, turn off **Generate Link Previews** (profile picture > Chats on Android; profile picture > Settings > Chats on iPhone), because a preview may tell a website that you are sharing it on Signal.
+8. **Take strange calls seriously.** In 2019, a WhatsApp flaw (fixed that May) let attackers try to install spyware with a call the target did not need to answer. Amnesty International reported that calls could come several times at night, and the log entry might be erased. If you see calls like this and are at high risk, screenshot the call log and ask an expert.
+9. Use **disappearing messages** for sensitive chats, so a later infection or seizure finds less. The other person can still take screenshots.
 
-### 3. Beware fake "anti-spyware scanner" apps
+### 3. Be wary of "spyware scanner" promises
 
-Do not trust an app that promises to "detect Pegasus" with one tap. Real forensic checks for mercenary spyware use tools like the open-source **Mobile Verification Toolkit (MVT)**, built by Amnesty International's Security Lab. Even MVT's own makers say it is not meant for people to check their own phones: its results need expert interpretation, and finding nothing with public indicators does not prove a phone is clean.
+Do not trust an app that claims to detect Pegasus with one tap. Forensic checks use tools such as the open-source **Mobile Verification Toolkit (MVT)** from Amnesty International's Security Lab. Its makers say it is not for checking your own phone: experts must interpret the results, and finding nothing with public indicators does not prove the phone is clean. Do not run it on someone else's phone without consent.
 
 ## What this does not protect against
 
-- **Unknown zero-day exploits without Lockdown Mode**: Even an up-to-date phone can be vulnerable to brand-new zero-click flaws, though Lockdown Mode and Advanced Protection are designed to make such attacks harder.
-- **Physical surveillance or unlocked seizure**: Spyware defences do not protect against hidden cameras in a room, informants, or someone taking your unlocked device.
-- **Persistent/re-infectable threats**: A reboot may clear a memory-only implant temporarily, but if the attacker still targets the same unpatched channel or account, they can try again.
+- **New, unknown flaws:** an updated phone can still be attacked. Lockdown Mode and Advanced Protection make it harder, not impossible.
+- **Other surveillance:** none of this stops hidden cameras, informers, account access or someone taking your unlocked phone.
+- **Reinfection:** restarting, resetting or removing stalkerware does not stop an attacker who can reach you again the same way.
 
 ## If it already happened
 
-If you received an official **Apple threat notification** warning of mercenary spyware, or have concrete signs of stalkerware:
+**Apple threat notifications** warn of a suspected mercenary attack. Real ones appear on your Lock Screen and in Settings, arrive by email from threat-notifications@email.apple.com, and show at the top of account.apple.com after you sign in. They never ask you to click a link, open a file, install an app or profile, or give a password or code. Check by opening account.apple.com yourself. A "warning" that asks for those things is phishing.
 
-Apple's real threat notifications appear on your device and at the top of account.apple.com once you sign in. They never ask you to click a link, open a file, install anything, or give your password or a code—a "warning" that does is itself a phishing attempt.
-
-1. **Pause and do not immediately wipe the phone if you want forensic investigation**: Deleting spyware or factory resetting the phone also deletes the evidence of what happened (unless immediate safety requires wiping or switching devices—talk to help first if safe). Once evidence is no longer needed, a new phone is the surest fix for stalkerware, and a factory reset is almost as effective.
-2. **Stop using that device for sensitive communications** and switch to a clean, separate phone/computer on a separate network.
-3. **For journalists, activists, or civil society targets**: Contact the **[Access Now Digital Security Helpline](https://www.accessnow.org/help/)** immediately. It is free and open 24/7, and Apple itself points threat-notification recipients to it. MVT's makers name Access Now's Helpline and Amnesty International's Security Lab as places that offer forensic help. The Helpline works in 10 languages, including English and Arabic but not Persian.
-4. **If you are facing domestic abuse / stalkerware**: Removing stalkerware or making big changes may be noticed by the abuser and make the abuse worse. Before changing settings or deleting the app, make a safety plan with a local domestic-violence support service, using a safer device.
+1. **If you may want the attack investigated, do not wipe the phone yet.** Resetting or deleting spyware destroys evidence. If your safety needs you to act now, safety comes first.
+2. **Stop using that device for sensitive matters.** Use a separate, clean device.
+3. **Journalists, activists and civil society:** contact the [Access Now Digital Security Helpline](https://www.accessnow.org/help/). It is free, open day and night, and Apple points notified users to it. It works in 10 languages, including English and Arabic, but not Persian. Amnesty International's Security Lab also offers forensic help.
+4. Apple also advises turning on Lockdown Mode, including if you have good reason to think you are targeted but got no notification.
+5. **Stalkerware and abuse:** make a safety plan with a domestic violence support service before you act, from a safer device. When it is safe and you no longer need evidence, a new phone is the surest fix, and a factory reset is almost as good. Then change your account passwords from the clean device and turn on [two-step sign-in](two-step-sign-in.md).
 
 ## Sources
 
-- [Apple Support — About Lockdown Mode](https://support.apple.com/en-us/105120) (checked 2026-12-08)
-- [Apple Support — About Apple threat notifications and protecting against mercenary spyware](https://support.apple.com/en-us/102174) (checked 2026-12-08)
-- [Android Help — Improve device security with Advanced Protection for Android](https://support.google.com/android/answer/16339980?hl=en) (checked 2026-12-08)
-- [Mobile Verification Toolkit — Introduction](https://docs.mvt.re/en/latest/introduction/) (checked 2026-12-08)
-- [Coalition Against Stalkerware — Information for survivors](https://stopstalkerware.org/stalkerware-detection-removal-and-prevention/) (checked 2026-12-08)
-- [SecurityWeek — Turn Off, Turn On: Simple Step Can Thwart Top Phone Hackers](https://www.securityweek.com/turn-turn-simple-step-can-thwart-top-phone-hackers/) (checked 2026-12-08)
-- [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-08)
-- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)
-- [Amnesty International Security Lab — NSO Group tools abused WhatsApp to target human rights defenders with invasive spyware](https://securitylab.amnesty.org/latest/2019/10/nso-group-tools-abused-whatsapp-to-target-human-rights-defenders-with-invasive-spyware/) (checked 2026-12-08)
+- [Apple Support — About Lockdown Mode](https://support.apple.com/en-us/105120) (checked 2026-12-19)
+- [Apple Support — About Apple threat notifications and protecting against mercenary spyware](https://support.apple.com/en-us/102174) (checked 2026-12-19)
+- [Android Help — Improve device security with Advanced Protection for Android](https://support.google.com/android/answer/16339980?hl=en) (checked 2026-12-19)
+- [Mobile Verification Toolkit — Introduction](https://docs.mvt.re/en/latest/introduction/) (checked 2026-12-19)
+- [Coalition Against Stalkerware — Information for survivors](https://stopstalkerware.org/stalkerware-detection-removal-and-prevention/) (checked 2026-12-19)
+- [Zimperium — Mobile Security Alert: NSA Recommends Weekly Smartphone Reboots](https://www.zimperium.com/blog/mobile-security-alert-nsa-recommends-weekly-smartphone-reboots) (checked 2026-12-19)
+- [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-19)
+- [EFF Surveillance Self-Defense — How to: Use Signal](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-19)
+- [EFF Surveillance Self-Defense — How to: Use WhatsApp](https://ssd.eff.org/module/how-to-use-whatsapp) (checked 2026-12-19)
+- [EFF Surveillance Self-Defense — How Do I Protect Myself Against Malware?](https://ssd.eff.org/module/how-do-i-protect-myself-against-malware) (checked 2026-12-19)
+- [Google Threat Intelligence Group — Russia-aligned actors targeting Signal Messenger](https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger) (checked 2026-12-19)
+- [Amnesty International Security Lab — NSO Group tools abused WhatsApp to target human rights defenders with invasive spyware](https://securitylab.amnesty.org/latest/2019/10/nso-group-tools-abused-whatsapp-to-target-human-rights-defenders-with-invasive-spyware/) (checked 2026-12-19)
