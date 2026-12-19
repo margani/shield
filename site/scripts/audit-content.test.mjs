@@ -1,7 +1,7 @@
 import { test } from "node:test"
 import assert from "node:assert/strict"
 import { spawnSync } from "node:child_process"
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from "node:fs"
+import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, rmSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { join, dirname } from "node:path"
 import { fileURLToPath } from "node:url"
@@ -16,9 +16,20 @@ const topic = (lang) =>
   `---\ntitle: T\ndescription: A description long enough to pass.\nlastChecked: 2026-12-01\n---\n` +
   HEADS[lang].map((h, i) => `## ${h}\n${i === 5 ? sources : "Enough words here to count as a written section of a page."}\n`).join("\n")
 
+// Every section has an index page in each language, listing its topics.
+const { sections } = JSON.parse(readFileSync(join(dirname(script), "topics.json"), "utf8"))
+const indexes = Object.fromEntries(
+  sections.flatMap(({ id }) =>
+    ["", ".fa"].map((suffix) => [
+      `${id}/index${suffix}.md`,
+      `---\ntitle: S\ndescription: A description long enough to pass.\n---\n${id === "accounts" ? `- [P](passwords${suffix}.md)\n` : ""}`,
+    ]),
+  ),
+)
+
 function run(change = (f) => f, args = []) {
   const dir = mkdtempSync(join(tmpdir(), "separ-audit-"))
-  const files = change({ "accounts/passwords.md": topic("en"), "accounts/passwords.fa.md": topic("fa") })
+  const files = change({ ...indexes, "accounts/passwords.md": topic("en"), "accounts/passwords.fa.md": topic("fa") })
   for (const [name, text] of Object.entries(files)) {
     mkdirSync(join(dir, dirname(name)), { recursive: true })
     writeFileSync(join(dir, name), text)
@@ -60,4 +71,10 @@ test("All topics must list every written topic", () => {
   const missing = run(pages(false))
   assert.equal(missing.status, 1)
   assert.match(missing.stderr, /does not list passwords\.md/)
+})
+
+test("a section index must list every written topic of its section", () => {
+  const r = run(edit("accounts/index.md", "(passwords.md)", "(index.md)"))
+  assert.equal(r.status, 1)
+  assert.match(r.stderr, /accounts\/index\.md: does not list passwords\.md/)
 })
