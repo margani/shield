@@ -1,7 +1,7 @@
 ---
 title: به‌روزرسانی‌های نرم‌افزاری
 description: چرا نصب سریع به‌روزرسانی‌های امنیتی راه‌های شناخته‌شده‌ی نفوذ را می‌بندد و وقتی دستگاهی دیگر پشتیبانی نمی‌شود چه باید کرد.
-lastChecked: 2026-12-08
+lastChecked: 2026-12-19
 ---
 
 ## خلاصه
@@ -21,27 +21,33 @@ lastChecked: 2026-12-08
 - **گوشی‌ها (iOS و اندروید)**: در آیفون به Settings ← General ← Software Update ← Automatic Updates بروید و **Automatically Install** را روشن کنید (از جمله برای **System Files**). در اندروید از Settings ← System ← Software updates بررسی کنید؛ صفحه‌ی نسخه‌ی اندروید هم نشان می‌دهد Android security update و Google Play system update شما مال چه تاریخی است.
 - **رایانه‌ها (ویندوز، مک، لینوکس)**: به‌روزرسانی خودکار امنیتی را فعال کنید. وقتی رایانه برای تمام کردن آپدیت درخواست **Restart** می‌کند، آن را هفته‌ها به تعویق نیندازید.
 - **مرورگرها و برنامه‌ها**: بگذارید برنامه‌ها خودکار به‌روز شوند. در آیفون، برنامه‌های App Store به‌طور پیش‌فرض خودکار به‌روز می‌شوند (`Settings → Apps → App Store → App Updates`)؛ در اندروید، در Play Store گزینه‌ی `profile icon → Settings → Network preferences → Auto-update apps` را روشن کنید. Chrome معمولاً هنگام بستن و باز کردن دوباره در پس‌زمینه به‌روز می‌شود؛ پس وقتی دکمه‌ی `Relaunch` را نشان داد، آن را بزنید.
-- **برنامه‌های رایانه‌ای که بیرون از فروشگاه برنامه نصب شده‌اند به روش خودشان به‌روز می‌شوند**، پس به پیام‌هایشان توجه کنید. برای نمونه Tor Browser وقتی نسخه‌ی تازه آماده است، در منوی خود (≡) یک فلش سبز نشان می‌دهد؛ گزینه‌ی `Update available - restart now` را بزنید. پروژه‌ی Tor هشدار می‌دهد که Tor Browser قدیمی شما را در معرض آسیب‌پذیری‌های جدی و شناسایی هویت قرار می‌دهد.
+- **برنامه‌های رایانه‌ای که بیرون از فروشگاه برنامه نصب شده‌اند به روش خودشان به‌روز می‌شوند**، پس به پیام‌هایشان توجه کنید. برای نمونه Tor Browser وقتی نسخه‌ی تازه آماده است به شما خبر می‌دهد؛ منوی اصلی آن (≡) را باز کنید و گزینه‌ی `Update available - restart now` را بزنید. پروژه‌ی Tor هشدار می‌دهد که Tor Browser قدیمی شما را در معرض آسیب‌پذیری‌های جدی و شناسایی هویت قرار می‌دهد.
 
 ### ۲. مودم و دستگاه‌های خانگی را فراموش نکنید
 
-مودم و روتر وای‌فای خانگی، دوربین‌ها و دیگر دستگاه‌های اینترنت‌دار هم آپدیت لازم دارند. CISA توصیه می‌کند در وب‌سایت سازنده‌ی روتر بررسی کنید که آخرین نسخه‌ی firmware را دارید، یادآوری می‌کند که برخی روترها گزینه‌ی به‌روزرسانی خودکار دارند، و هشدار می‌دهد که بیشتر دستگاه‌های شبکه با رمز مدیر پیش‌فرض عرضه می‌شوند که باید عوضش کنید.
+مودم و روتر وای‌فای خانگی، دوربین‌ها و دیگر دستگاه‌های اینترنت‌دار هم آپدیت لازم دارند. CISA توصیه می‌کند در وب‌سایت سازنده‌ی روتر بررسی کنید که آخرین نسخه‌ی firmware را دارید، یادآوری می‌کند که برخی روترها گزینه‌ی به‌روزرسانی خودکار دارند، و هشدار می‌دهد که بیشتر دستگاه‌های شبکه با رمز مدیر پیش‌فرض عرضه می‌شوند که باید عوضش کنید. مراحلش در [وای‌فای و روتر](wifi-and-routers.fa.md) آمده است.
 
 ### ۳. تاریخ پایان پشتیبانی (EOL) را بشناسید
 
-هر گوشی و سیستم‌عاملی سرانجام دیگر وصله‌ی امنیتی نمی‌گیرد:
+هر گوشی و سیستم‌عاملی سرانجام دیگر وصله‌ی امنیتی نمی‌گیرد. دستگاه خودتان را بررسی کنید؛ وضعیت در دسامبر ۲۰۲۶:
+
+- **آیفون**: تازه‌ترین نسخه iOS 27.3 است (۱۴ دسامبر ۲۰۲۶) برای iPhone 11 و جدیدتر. تازه‌ترین به‌روزرسانی فهرست‌شده برای iPhone XS، XS Max و XR نسخه‌ی iOS 18.7.12 (۹ نوامبر ۲۰۲۶) بوده است. صفحه‌ی انتشارهای امنیتی اپل نشان می‌دهد هر مدل چه چیزی گرفته است.
+- **اندروید**: خبرنامه‌ی امنیتی دسامبر ۲۰۲۶ گوگل اصلاحیه‌هایی برای اندروید ۱۴، ۱۵، ۱۶ و ۱۷ فهرست کرده است؛ سطح وصله‌ی امنیتی 2026-12-05 یا جدیدتر همه را پوشش می‌دهد. زمان رسیدنش به گوشی را سازنده تعیین می‌کند، پس تاریخ روی گوشی خودتان را ببینید.
+- **Google Pixel**: Pixel 8 و جدیدتر ۷ سال از اولین فروش در فروشگاه Google آمریکا به‌روزرسانی می‌گیرند؛ Pixel 6a، 7، 7 Pro، 7a و Fold پنج سال. Pixel 6، 6 Pro، 5a و قدیمی‌ترها دیگر به‌روزرسانی نمی‌گیرند.
+- **ویندوز ۱۰**: پشتیبانی در ۱۴ اکتبر ۲۰۲۵ تمام شد. به‌روزرسانی‌های امنیتی تمدیدشده‌ی مایکروسافت برای کاربران خانگی (نسخه‌ی 22H2) تا ۱۲ اکتبر ۲۰۲۷ ادامه دارد. در Windows Update با حساب مایکروسافتی که مدیر است ثبت‌نام می‌کنید؛ اگر تنظیمات رایانه را همگام کنید رایگان است، وگرنه ۱۰۰۰ امتیاز Rewards یا ۳۰ دلار آمریکا (یا معادلش به پول محلی). این فقط یک پل است: برای رفتن به سیستمی پشتیبانی‌شده برنامه بریزید.
+- **مک**: اپل در ۱۴ دسامبر ۲۰۲۶ macOS Golden Gate 27.3 و به‌روزرسانی‌هایی برای Tahoe (26) و Sequoia (15) منتشر کرد.
 
 - **روی سیستم‌عاملی که دیگر پشتیبانی نمی‌شود، کار بانکی، پیام‌رسانی یا کار حساس انجام ندهید.** به گفته‌ی NCSC بریتانیا، وقتی آپدیت‌ها قطع شود مشکلات امنیتی تازه ممکن است دیگر رفع نشوند، و توصیه می‌کند از دستگاه‌هایی که پشتیبانی نمی‌شوند استفاده نکنید؛ CISA هم توصیه می‌کند محصولاتی را که به پایان عمر پشتیبانی رسیده‌اند کنار بگذارید.
-- **نصب یک سیستم دیگر مشکل گوشیِ رهاشده را کامل حل نمی‌کند**: Privacy Guides یادآوری می‌کند که آپدیت firmware را سازنده می‌دهد و وقتی تراشه‌ی گوشی به پایان عمر پشتیبانی برسد، مشکلات امنیتی آن رفع‌نشده می‌مانند. یا دستگاه را بازنشسته کنید یا کارهای کم‌اهمیت‌تری به آن بسپارید.
+- **نصب یک سیستم دیگر مشکل گوشیِ رهاشده را کامل حل نمی‌کند**: Privacy Guides یادآوری می‌کند که آپدیت firmware را سازنده می‌دهد و وقتی تراشه‌ی گوشی به پایان عمر پشتیبانی برسد، مشکلات امنیتی آن رفع‌نشده می‌مانند. یا دستگاه را بازنشسته کنید یا کارهای کم‌اهمیت‌تری به آن بسپارید، و پیش از واگذاری درست پاکش کنید ([فروش یا تعمیر دستگاه](selling-or-repairing-a-device.fa.md)).
 
 ### ۴. به‌روزرسانی را فقط از مسیر رسمی بگیرید
 
-هرگز روی پاپ‌آپ‌های درون صفحه‌های وب یا پیام‌های تلگرامی با عنوان «آپدیت فوری مرورگر / VPN / فلش» کلیک نکنید. CISA توصیه می‌کند آپدیت را فقط از وب‌سایت‌های مورد اعتماد سازنده بگیرید و به پیوند یا پیوست ایمیل‌هایی که ادعا می‌کنند آپدیت همراهشان است اعتماد نکنید. همیشه از بخش **Settings** خود سیستم‌عامل، App Store / Google Play یا منوی **About** خود مرورگر به‌روزرسانی کنید.
+هرگز روی پاپ‌آپ‌های درون صفحه‌های وب یا پیام‌های چت با عنوان «آپدیت فوری مرورگر / VPN / فلش» کلیک نکنید. CISA توصیه می‌کند آپدیت را فقط از وب‌سایت‌های مورد اعتماد سازنده بگیرید و به پیوند یا پیوست ایمیل‌هایی که ادعا می‌کنند آپدیت همراهشان است اعتماد نکنید. CISA همچنین توصیه می‌کند روی شبکه‌هایی که به آن‌ها اعتماد ندارید، مثل وای‌فای فرودگاه، هتل یا کافه، به‌روزرسانی نکنید؛ صبر کنید تا به خانه یا محل کار برسید، یا اگر ناچارید، از راه VPN به شبکه‌ای که به آن اعتماد دارید وصل شوید. همیشه از بخش **Settings** خود سیستم‌عامل، App Store / Google Play یا منوی **About** خود مرورگر به‌روزرسانی کنید.
 
 ## این کارها جلوی چه چیزی را نمی‌گیرند
 
 - **حملات روز صفرِ تازه**: به‌روزرسانی حفره‌های شناخته‌شده را می‌بندد، نه باگی که هنوز کشف و اصلاح نشده است. به همین دلیل کسانی که ممکن است هدف جاسوس‌افزارهای بسیار هدفمند باشند، در کنار آپدیت سریع می‌توانند Lockdown Mode اپل را هم روشن کنند که برخی قابلیت‌ها را محدود می‌کند تا چنین جاسوس‌افزاری راه کمتری برای نفوذ داشته باشد.
-- **کلیک‌های عجولانه و لو دادن رمز**: جدیدترین گوشی دنیا هم جلوی شما را نمی‌گیرد اگر رمزتان را خودتان در صفحه‌ی [فیشینگ](phishing.fa.md) تایپ کنید.
+- **کلیک‌های عجولانه و لو دادن رمز**: جدیدترین گوشی دنیا هم جلوی شما را نمی‌گیرد اگر رمزتان را خودتان در صفحه‌ی [فیشینگ](phishing.fa.md) تایپ کنید یا پولتان را به کلاهبردار بدهید.
 - **انتخاب‌های حریم خصوصی**: آپدیت حفره‌های امنیتی را می‌بندد، اما بازبینی حریم خصوصی نیست. پس از ارتقای بزرگ سالانه‌ی سیستم‌عامل، یک بار تنظیمات حریم خصوصی و قابلیت‌های تازه را مرور کنید.
 
 ## اگر پیش آمده است
@@ -54,16 +60,20 @@ lastChecked: 2026-12-08
 
 ## منابع
 
-- [آژانس امنیت سایبری و زیرساخت آمریکا (CISA) — Understanding Patches and Software Updates](https://www.cisa.gov/news-events/news/understanding-patches-and-software-updates) (بررسی‌شده در 2026-12-08)
-- [آژانس امنیت سایبری و زیرساخت آمریکا (CISA) — Home Network Security](https://www.cisa.gov/news-events/news/home-network-security) (بررسی‌شده در 2026-12-08)
-- [مرکز ملی امنیت سایبری بریتانیا (NCSC) — Protect your devices](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-devices) (بررسی‌شده در 2026-12-08)
-- [بنیاد مرزهای الکترونیکی (EFF) — How Do I Protect Myself Against Malware?](https://ssd.eff.org/module/how-do-i-protect-myself-against-malware) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — Apple security releases](https://support.apple.com/en-us/100100) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — Update your iPhone or iPad](https://support.apple.com/en-us/118575) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — About Lockdown Mode](https://support.apple.com/en-us/105120) (بررسی‌شده در 2026-12-08)
-- [راهنمای Android — Check & update your Android version](https://support.google.com/android/answer/7680439) (بررسی‌شده در 2026-12-08)
-- [Privacy Guides — Android Overview](https://www.privacyguides.org/en/os/android-overview/) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — به‌روزرسانی برنامه‌ها از App Store (How to manually update apps from the App Store)](https://support.apple.com/en-us/102629) (بررسی‌شده در 2026-12-08)
-- [راهنمای Google Play — به‌روزرسانی برنامه‌ها در اندروید (How to update apps on Android)](https://support.google.com/googleplay/answer/113412) (بررسی‌شده در 2026-12-08)
-- [راهنمای Google Chrome — به‌روزرسانی Google Chrome (Update Google Chrome)](https://support.google.com/chrome/answer/95414) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی پروژه‌ی Tor — به‌روز نگه داشتن Tor Browser (How to keep Tor Browser up to date)](https://support.torproject.org/updating/) (بررسی‌شده در 2026-12-08)
+- [آژانس امنیت سایبری و زیرساخت آمریکا (CISA) — Understanding Patches and Software Updates](https://www.cisa.gov/news-events/news/understanding-patches-and-software-updates) (بررسی‌شده در 2026-12-19)
+- [آژانس امنیت سایبری و زیرساخت آمریکا (CISA) — Home Network Security](https://www.cisa.gov/news-events/news/home-network-security) (بررسی‌شده در 2026-12-19)
+- [مرکز ملی امنیت سایبری بریتانیا (NCSC) — Protect your devices](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-devices) (بررسی‌شده در 2026-12-19)
+- [بنیاد مرزهای الکترونیکی (EFF) — How Do I Protect Myself Against Malware?](https://ssd.eff.org/module/how-do-i-protect-myself-against-malware) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — Apple security releases](https://support.apple.com/en-us/100100) (بررسی‌شده در 2026-12-19)
+- [پروژه‌ی متن‌باز اندروید (AOSP) — Android Security Bulletin, December 2026](https://source.android.com/docs/security/bulletin/2026/2026-12-01) (بررسی‌شده در 2026-12-19)
+- [راهنمای Pixel — Learn when you'll get software updates on Google Pixel phones](https://support.google.com/pixelphone/answer/4457705) (بررسی‌شده در 2026-12-19)
+- [Microsoft — Windows 10 Extended Security Updates](https://www.microsoft.com/en-us/windows/extended-security-updates) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Microsoft — Windows 10 support has ended on October 14, 2025](https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — Update your iPhone or iPad](https://support.apple.com/en-us/118575) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — About Lockdown Mode](https://support.apple.com/en-us/105120) (بررسی‌شده در 2026-12-19)
+- [راهنمای Android — Check & update your Android version](https://support.google.com/android/answer/7680439) (بررسی‌شده در 2026-12-19)
+- [Privacy Guides — Android Overview](https://www.privacyguides.org/en/os/android-overview/) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — به‌روزرسانی برنامه‌ها از App Store (How to manually update apps from the App Store)](https://support.apple.com/en-us/102629) (بررسی‌شده در 2026-12-19)
+- [راهنمای Google Play — به‌روزرسانی برنامه‌ها در اندروید (How to update apps on Android)](https://support.google.com/googleplay/answer/113412) (بررسی‌شده در 2026-12-19)
+- [راهنمای Google Chrome — به‌روزرسانی Google Chrome (Update Google Chrome)](https://support.google.com/chrome/answer/95414) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی پروژه‌ی Tor — به‌روز نگه داشتن Tor Browser (How to keep Tor Browser up to date)](https://support.torproject.org/updating/) (بررسی‌شده در 2026-12-19)

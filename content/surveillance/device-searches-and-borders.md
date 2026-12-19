@@ -1,76 +1,93 @@
 ---
 title: Device searches and borders
-description: Practical preparation before crossing borders or checkpoints—backups, powered-off devices, minimal travel data, and understanding legal vs. technical limits.
-lastChecked: 2026-12-08
+description: How to prepare before borders or checkpoints, what to do if your device is searched or seized, and the legal and technical limits.
+lastChecked: 2026-12-19
 ---
 
 ## In short
 
-International borders, airports, and police checkpoints often grant authorities broad power to search or seize phones and laptops. Prepare **before** you travel: evaluate your [threat model](threat-modelling.md), keep encrypted [backups](backups.md) safely at home, travel with only the data and accounts you actually need, use strong [screen locks and full-disk encryption](screen-lock-and-encryption.md), and **power devices completely off** before reaching inspection.
+Officials at borders, airports and checkpoints often have broad power to search or keep phones and laptops. Prepare **before** you travel: think about your [threat model](threat-modelling.md), leave encrypted [backups](backups.md) at home, carry only the data and accounts you need, use a strong [screen lock and full-disk encryption](screen-lock-and-encryption.md), and **power devices completely off** before inspection.
 
 ## Why it matters
 
-Even if you have broken no law, border officers in some countries—the United States among them—can search travellers' devices without a warrant, and once a device is in other hands its data can be copied quickly. Locking a phone with a PIN or biometrics may not protect it if the device itself is seized. Leaving years of chats, client files, photos, and logged-in cloud drives on your everyday phone turns a routine bag check into an irreversible privacy breach—both for you and for everyone in your contact list.
+In some countries, the United States among them, border officers can search travellers' devices without a warrant. US Customs and Border Protection (CBP) says this applies to everyone arriving or departing, citizens included. A device may be kept or copied. Years of chats, work files, photos and signed-in accounts can expose you and everyone in your contacts.
 
 ## What to do
 
-### 1. Decide what data actually needs to cross the border
+### 1. Decide what needs to cross the border
 
-- **Back up and remove sensitive files before leaving**: Keep full encrypted [backups](backups.md) at home or online—do not carry your backup drive alongside your laptop. Dragging files to the trash does not delete them completely; delete them securely.
-- **Travel light**: Consider a "clean" laptop, or leaving your everyday phone at home and travelling with a temporary phone. Be aware that unusual precautions may themselves make border agents suspicious, so weigh this against your own risk (your immigration status, travel history, and how sensitive your data is).
-- **Sign out of sensitive accounts and messaging apps** before travelling: agents can reach live or cached cloud content through the apps and browsers on your device. Log out, remove saved logins, or uninstall sensitive apps, and turn on shorter disappearing-message timers beforehand. Empty the Photos **Recently Deleted** album (iPhone) or the Google Photos **Trash** too: deleted photos stay there for 30 days before they are permanently deleted.
+1. Back up, then remove sensitive files. Keep an encrypted [backup](backups.md) at home or online, not in the same bag. Moving files to the trash does not delete them; delete them securely.
+2. Travel light. Consider a clean laptop or a temporary phone. If you factory-reset a device for the trip, add back only what you need. But EFF warns that unusual precautions may make agents suspicious, and CPJ says the same of nearly empty or freshly wiped devices. Weigh this against your risk (immigration status, travel history, how sensitive your data is).
+3. Sign out of sensitive accounts, remove saved logins or uninstall sensitive apps. Leave sensitive group chats and turn on disappearing messages beforehand.
+4. Empty **Recently Deleted** in iPhone Photos and the **Trash** in Google Photos: deleted photos stay there for 30 days.
 
-### 2. Power off devices and disable biometrics before inspection
+### 2. Keep data in the cloud, not on the device
 
-- **Power your phone and laptop completely off** (do not just lock the screen or close the laptop lid) before entering customs or checkpoints. EFF recommends this to block high-tech attacks: after a restart, the encrypted data stays locked until the passcode is entered (see [screen lock and encryption](screen-lock-and-encryption.md)). On iPhone, Lockdown Mode also stops the phone connecting to accessories or computers while it is locked.
-- Turn off face or fingerprint unlock and use a strong **passcode** when travelling, because EFF says biometric locks are weaker than passwords—and in the US there is currently less legal protection against compelled face or fingerprint unlocking than against compelled password disclosure. On iPhone: Settings > Face (or Touch) ID & Passcode, then turn **iPhone Unlock** off.
+Upload what you need to a cloud service, then sign out. CBP says officers may not access data stored only remotely and must disconnect the device from networks (for example airplane mode) before searching it. Anything saved or cached on the device is still visible, and other countries may have no such rule.
 
-### 3. Keep what you need in the cloud, not on the device
+### 3. Lock it down before inspection
 
-EFF and the Freedom of the Press Foundation advise uploading the information you want to keep to a cloud service before you travel, logging out of accounts you do not want border officials to reach, and, if you factory-reset a device for the trip, adding back only the information you need. The Center for Democracy & Technology notes that keeping needed data in the cloud lets you reach it after crossing without risking its seizure.
+1. Set a long passcode (not 4 or 6 digits, if you can).
+2. Turn off face and fingerprint unlock. iPhone: Settings > Face (or Touch) ID & Passcode > turn **iPhone Unlock** off. Pixel with Android 14 or later: Settings > Security & Privacy > Device Unlock > Face & Fingerprint Unlock > turn **Unlock your phone** off. Other phones differ. EFF says biometrics are weaker than a passcode, with less legal protection in the US.
+3. **Power the phone and laptop fully off** before the checkpoint (do not just lock the screen or close the lid). After a restart, encrypted data stays locked until the passcode is entered. iPhone Lockdown Mode also requires the phone to be unlocked before it connects to accessories or computers.
 
-### 4. Know your local legal reality before you fly
+None of this stops an official from asking you to unlock the device.
 
-Laws vary sharply by country:
+### 4. Know the law where you are going
 
-- At the US border, according to EFF, you do not have to give an agent your passphrase, but refusing can have consequences: non-citizens may be refused entry, and citizens may have the device seized or be detained for several hours. (EFF notes that its US border guide dates from 2018 and parts may be out of date.)
-- In the UK, Schedule 7 of the Terrorism Act 2000 requires anyone questioned under it at a port or border to give the examining officer any information in their possession that the officer requests, and wilfully failing to comply is a criminal offence (up to three months in prison, a fine, or both).
-- Check current legal guidance for the specific country before you travel.
+Laws differ sharply. Check current advice for that country.
+
+- **US:** CBP says travellers must present devices in a condition that allows examination, and a locked device may be excluded or detained. A US citizen will not be refused entry for this; for other visitors, refusing may count against them when CBP decides whether to admit them. A manual ("basic") search has no suspicion requirement on CBP's page; copying or analysing with equipment ("advanced") needs reasonable suspicion or a national security concern, plus a senior manager's approval. CBP says devices of about 0.017% of arriving international travellers were searched in fiscal 2026.
+- According to EFF, you do not have to give an agent your passphrase at the US border, but refusing has consequences: noncitizens may be refused entry, and citizens may have the device seized or be detained for several hours. EFF's border guide dates from 2018 and parts may be out of date.
+- **UK:** under Schedule 7 of the Terrorism Act 2000, a person questioned at a port or border must give the officer any information they have that the officer requests. Wilfully failing to comply is an offence (up to three months in prison, a fine, or both).
+
+### 5. At the inspection
+
+- Be polite. Do not lie and do not physically interfere.
+- If you decide to unlock, type the passcode yourself rather than saying it aloud, and ask to stay present.
+- If the device is kept, ask for a written receipt (in the US, Form 6051D).
+- Tell a trusted person your plans beforehand, and carry key contacts and a lawyer's number on paper.
+- Journalists: decide in advance how you will protect sources.
 
 ## What this does not protect against
 
-- **Compelled or coerced unlocking**: Technical encryption cannot prevent authorities from demanding your passcode under threat of arrest, detention, or entry denial—the only defence against forced disclosure of a file is **not carrying that file across the border in the first place**.
-- **What happens out of your sight**: EFF and the Freedom of the Press Foundation warn that officers are likely to take your device out of your line of sight, and that if they connect your unlocked device to other equipment they may have made a forensic copy of it.
-- **Accounts you sign back into**: EFF says agents can get live or cached cloud content from the apps and browsers on your device, so logging out only helps while you stay logged out: an account you sign back into on the device becomes reachable again.
+- **Forced or pressured unlocking:** encryption cannot stop threats of arrest, detention or refused entry. The surest protection for a file is **not carrying it**.
+- **What happens out of sight:** your device may be taken away. If an unlocked device was connected to equipment, assume it may have been copied.
+- **Accounts you sign back into:** they become reachable from the device again.
+- **Cloud providers and your contacts:** the steps above only limit what is on your device.
 
 ## If it already happened
 
-If a border officer or checkpoint agent searched, unlocked, imaged, or temporarily took your phone or laptop:
+> [!warning] If officials still have your device
+> Speak to a lawyer before you remotely wipe it, or change passwords or remove sessions to cut off their access. EFF warns that in the US this may expose you to charges of obstructing justice or destroying evidence. A lawyer can also ask for the device back. If police detain and question you in the US, you have a right to a lawyer and to stay silent, but EFF says you should say so out loud.
 
-1. **Assume everything stored on that device—and any account still logged in—was copied.**
-2. **Work from a different device you trust**: EFF advises logging into a computer you believe is safe to change your passwords, not the device that may be compromised.
-3. **Change the [passwords](passwords.md) of every account that device could reach**, as the Digital First Aid Kit advises, and turn on [two-step sign-in](two-step-sign-in.md). This matters wherever the search happened; at the US border in particular, the Center for Democracy & Technology warns that officers may record and keep any passwords they obtain, and CPJ says that if you handed login details to a border guard you should change them.
-4. **Remove the device from your accounts**: the Digital First Aid Kit advises removing that device's authorization from all accounts. In Signal, unlink the searched device if it is a linked one, and, as EFF advises, any linked device you do not recognise; in WhatsApp, open Linked devices on your main phone (in Settings on an iPhone), tap the searched device and choose Log out, as WhatsApp's help explains; in Telegram, open Settings > Devices (or Privacy & Security > Active Sessions) and terminate the searched device's session and any you do not recognise, as Telegram's FAQ explains.
-5. **Replace your backup codes**: Google, for example, says that creating a new set of backup codes makes the old set inactive, and that you can create a new set if you think your codes were stolen.
-6. **Tell the people you work with**: the Digital First Aid Kit advises privately informing the key and high-risk contacts you work with.
-7. **Stop trusting the device until it is checked**: the Digital First Aid Kit says you may want to treat the device as untrusted or compromised; for a computer it suggests reinstalling the operating system, and for a phone moving to a new device if it was compromised. If the device was taken out of your sight and you suspect tampering, write down what happened and have the device reviewed by someone qualified before you wipe it, as CPJ advises (for example your organisation's tech team, or **[Access Now's Digital Security Helpline](https://www.accessnow.org/help/)** if you work in civil society). EFF also suggests taking a computer you think is infected to a security expert.
+Write down what happened: time, place, officers, what they asked, what they took. Then, once it is safe and lawful to act:
+
+1. **Assume everything on the device, and every signed-in account, may have been copied.**
+2. **Use a different device you trust** to change [passwords](passwords.md) of every account the device could reach, including any you reused. Turn on [two-step sign-in](two-step-sign-in.md). CBP says it deletes passcodes once they are no longer needed for the search, but CDT warned in 2025 that CBP may record and keep passwords it obtains: change them anyway.
+3. **Remove the device from your accounts.** Signal: open **Linked Devices** (your profile picture > Linked Devices on Android, or > Settings > Linked Devices on iPhone) and unlink the searched device and any you do not recognise. WhatsApp: on your main phone open **Linked devices**, tap the device and choose **Log out**. Telegram: Settings > Devices (or Privacy & Security > Active Sessions) and end that session and unknown ones.
+4. **Replace backup codes** if they may have been seen. Google says a new set makes the old one stop working.
+5. **Privately tell the people you work with**, high-risk contacts first.
+6. **Do not trust a returned device until it is checked**, especially if it was out of sight. For a computer, reinstalling the operating system removes most malware, though EFF says some sophisticated malware may survive. For a phone, consider not using it again. If you suspect tampering, have it examined before wiping: your organisation's tech team, or, for civil society, the [Access Now Digital Security Helpline](https://www.accessnow.org/help/) (its listed languages do not include Persian). See [spyware](spyware.md).
 
 ## Sources
 
-- [EFF Surveillance Self-Defense — Things to Consider When Crossing the U.S. Border](https://ssd.eff.org/module/things-consider-when-crossing-us-border) (checked 2026-12-08)
-- [EFF Surveillance Self-Defense — Keeping Your Data Safe](https://ssd.eff.org/module/keeping-your-data-safe) (checked 2026-12-08)
-- [EFF Surveillance Self-Defense — Attending a Protest](https://ssd.eff.org/module/attending-protest) (checked 2026-12-08)
-- [legislation.gov.uk — Terrorism Act 2000, Schedule 7, paragraph 5](https://www.legislation.gov.uk/ukpga/2000/11/schedule/7/paragraph/5) (checked 2026-12-08)
-- [legislation.gov.uk — Terrorism Act 2000, Schedule 7, paragraph 18](https://www.legislation.gov.uk/ukpga/2000/11/schedule/7/paragraph/18) (checked 2026-12-08)
-- [Apple Support — How to recover deleted photos on your iPhone, iPad, Mac, or Apple Vision Pro](https://support.apple.com/en-us/124460) (checked 2026-12-08)
-- [Google Photos Help — Delete photos & videos](https://support.google.com/photos/answer/6128858?hl=en) (checked 2026-12-08)
-- [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-08)
-- [EFF and Freedom of the Press Foundation — A Journalist Security Checklist: Preparing Devices for Travel Through a US Border](https://www.eff.org/deeplinks/2025/06/journalist-security-checklist-preparing-devices-travel-through-us-border) (checked 2026-12-08)
-- [Center for Democracy & Technology — Protecting Electronic Devices When Crossing U.S. Borders](https://cdt.org/insights/protecting-electronic-devices-when-crossing-u-s-borders/) (checked 2026-12-08)
-- [Committee to Protect Journalists — Nothing to Declare: CPJ's advice for journalists crossing a U.S. border](https://cpj.org/reports/2018/10/nothing-to-declare-us-border-safety-journalist/) (checked 2026-12-08)
-- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)
-- [CIRCL — Devices Lost? Stolen? Seized? (Digital First Aid Kit)](https://circl.lu/pub/dfak/DevicesSeized/) (checked 2026-12-08)
-- [Electronic Frontier Foundation — How Do I Protect Myself Against Malware? (Surveillance Self-Defense)](https://ssd.eff.org/module/how-do-i-protect-myself-against-malware) (checked 2026-12-08)
-- [Telegram — Telegram FAQ](https://telegram.org/faq) (checked 2026-12-08)
+- [US Customs and Border Protection — Border Search of Electronic Devices at Ports of Entry](https://www.cbp.gov/travel/cbp-search-authority/border-search-electronic-devices) (checked 2026-12-19)
+- [EFF Surveillance Self-Defense — Things to Consider When Crossing the U.S. Border](https://ssd.eff.org/module/things-consider-when-crossing-us-border) (checked 2026-12-19)
+- [EFF Surveillance Self-Defense — Keeping Your Data Safe](https://ssd.eff.org/module/keeping-your-data-safe) (checked 2026-12-19)
+- [EFF Surveillance Self-Defense — Attending a Protest](https://ssd.eff.org/module/attending-protest) (checked 2026-12-19)
+- [legislation.gov.uk — Terrorism Act 2000, Schedule 7, paragraph 5](https://www.legislation.gov.uk/ukpga/2000/11/schedule/7/paragraph/5) (checked 2026-12-19)
+- [legislation.gov.uk — Terrorism Act 2000, Schedule 7, paragraph 18](https://www.legislation.gov.uk/ukpga/2000/11/schedule/7/paragraph/18) (checked 2026-12-19)
+- [Apple Support — How to recover deleted photos on your iPhone, iPad, Mac, or Apple Vision Pro](https://support.apple.com/en-us/124460) (checked 2026-12-19)
+- [Google Photos Help — Delete photos & videos](https://support.google.com/photos/answer/6128858?hl=en) (checked 2026-12-19)
+- [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-19)
+- [EFF and Freedom of the Press Foundation — A Journalist Security Checklist: Preparing Devices for Travel Through a US Border](https://www.eff.org/deeplinks/2025/06/journalist-security-checklist-preparing-devices-travel-through-us-border) (checked 2026-12-19)
+- [Center for Democracy & Technology — Protecting Electronic Devices When Crossing U.S. Borders](https://cdt.org/insights/protecting-electronic-devices-when-crossing-u-s-borders/) (checked 2026-12-19)
+- [Committee to Protect Journalists — Nothing to Declare: CPJ's advice for journalists crossing a U.S. border](https://cpj.org/reports/2018/10/nothing-to-declare-us-border-safety-journalist/) (checked 2026-12-19)
+- [EFF Surveillance Self-Defense — How to: Use Signal](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-19)
+- [Google Threat Intelligence — Signals of Trouble: Russia-aligned actors targeting Signal Messenger](https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger) (checked 2026-12-19)
+- [CIRCL — Devices Lost? Stolen? Seized? (Digital First Aid Kit)](https://circl.lu/pub/dfak/DevicesSeized/) (checked 2026-12-19)
+- [EFF Surveillance Self-Defense — How Do I Protect Myself Against Malware?](https://ssd.eff.org/module/how-do-i-protect-myself-against-malware) (checked 2026-12-19)
+- [Telegram — Telegram FAQ](https://telegram.org/faq) (checked 2026-12-19)
 - [WhatsApp Help Center — How to unlink a device](https://whatsapp.com/faq/en/web/28080003) (checked 2026-12-13)
-- [Google Account Help — Sign in with backup codes](https://support.google.com/accounts/answer/1187538) (checked 2026-12-08)
+- [Google Account Help — Sign in with backup codes](https://support.google.com/accounts/answer/1187538) (checked 2026-12-19)

@@ -1,7 +1,7 @@
 ---
 title: قفل صفحه و رمزگذاری
 description: کد عبور، احراز هویت زیستی و رمزگذاری کامل دیسک چطور هنگام گم شدن، سرقت یا بازرسی دستگاه از داده‌ها محافظت می‌کنند—و فرق حیاتی دستگاه خاموش و باز.
-lastChecked: 2026-12-08
+lastChecked: 2026-12-19
 ---
 
 ## خلاصه
@@ -21,22 +21,27 @@ lastChecked: 2026-12-08
 - **گوشی‌ها**: به جای پین چهاررقمی، دست‌کم یک **پین تصادفی ۶ رقمی** بگذارید (کمیسیون تجارت فدرال آمریکا، FTC، دست‌کم شش رقم را توصیه می‌کند)، یا بهتر از آن یک **رمز سفارشی از حروف و اعداد**، که Privacy Guides آن را مهم‌ترین گام برای امنیت فیزیکی گوشی می‌داند. از سال تولد یا عددهای تکراری استفاده نکنید.
 - **رایانه‌ها**: برای ورود به حساب سیستم رمز قوی بگذارید و ورود خودکار هنگام روشن شدن را ببندید.
 - **زمان کوتاه قفل خودکار**: گوشی و رایانه را طوری تنظیم کنید که پس از مدت کوتاهی بی‌کاری قفل شوند و به‌محض خاموش شدن صفحه (Sleep) رمز بخواهند.
+- **رمزی انتخاب کنید که زیر فشار هم یادتان بماند.** با رمزگذاری کامل دیسک، فراموش کردن رمز می‌تواند به معنی از دست رفتن فایل‌ها باشد؛ پس [پشتیبان](backups.fa.md) داشته باشید.
 
 ### ۲. از فعال بودن رمزگذاری کامل دیسک مطمئن شوید
 
 - **آیفون و آیپد**: به گفته‌ی اپل، با گذاشتن رمز قفل، رمزگذاری (Data Protection) خودکار فعال می‌شود.
-- **اندروید**: همه‌ی دستگاه‌هایی که با اندروید ۱۰ یا بالاتر عرضه شده‌اند باید از رمزگذاری فایل‌محور استفاده کنند؛ قفل صفحه بگذارید تا داده‌هایتان به آن گره بخورد.
-- **macOS**: از System Settings ← Privacy & Security ← FileVault آن را روشن کنید. باید بین باز کردن با حساب iCloud یا با کلید بازیابی یکی را انتخاب کنید؛ Privacy Guides توصیه می‌کند به‌جای iCloud، کلید بازیابی را روی دستگاه جداگانه‌ای نگه دارید. به گفته‌ی اپل اگر هم رمز و هم کلید بازیابی را گم کنید، فایل‌هایتان برای همیشه از دست می‌روند.
-- **ویندوز**: **BitLocker** (در ویندوزهای Pro، Enterprise و Education) یا **Device Encryption** (Settings ← Privacy & security ← Device encryption) را روشن کنید. اگر با حساب مایکروسافت وارد شوید، کلید بازیابی به همان حساب متصل می‌شود، پس از آن حساب خوب محافظت کنید؛ هر نسخه‌ای از کلید را که نگه می‌دارید جای امن بگذارید، نه روی فلش رمزگذاری‌نشده‌ی چسبیده به لپ‌تاپ.
+- **اندروید**: همه‌ی دستگاه‌هایی که با اندروید ۱۰ یا بالاتر عرضه شده‌اند باید از رمزگذاری فایل‌محور استفاده کنند؛ قفل صفحه بگذارید تا داده‌هایتان به آن گره بخورد. EFF هشدار می‌دهد رمزگذاری گوشی به احتمال زیاد کارت حافظه (SD) را رمزگذاری نمی‌کند و عکس‌های دوربین‌های دیجیتال معمولی هم معمولاً رمزگذاری نمی‌شوند.
+- **macOS**: از System Settings ← Privacy & Security ← FileVault آن را روشن کنید. باید بین باز کردن با حساب iCloud یا با کلید بازیابی یکی را انتخاب کنید؛ Privacy Guides توصیه می‌کند به‌جای iCloud، کلید بازیابی را روی دستگاه جداگانه‌ای نگه دارید. به گفته‌ی اپل اگر هم رمز و هم کلید بازیابی را گم کنید، فایل‌هایتان برای همیشه از دست می‌روند. مک‌های دارای تراشه‌ی Apple silicon یا T2 داده‌ها را خودکار رمزگذاری می‌کنند؛ FileVault دسترسی به آن‌ها را مشروط به رمز شما می‌کند.
+- **ویندوز**: **BitLocker** (در ویندوزهای Pro، Enterprise و Education) یا **Device Encryption** (Settings ← Privacy & security ← Device encryption) را روشن کنید. اگر با حساب مایکروسافت وارد شوید، کلید بازیابی به همان حساب متصل می‌شود، پس از آن حساب خوب محافظت کنید. با حساب محلی، Device Encryption خودکار روشن نمی‌شود، پس بررسی کنید. هر نسخه‌ای از کلید را که نگه می‌دارید جای امن بگذارید، نه روی فلش رمزگذاری‌نشده‌ی چسبیده به لپ‌تاپ.
 - **لینوکس**: از **LUKS** استفاده کنید که روش پیش‌فرض رمزگذاری کامل دیسک در لینوکس است، و به توصیه‌ی Privacy Guides از سرآیند (header) آن پشتیبان بگیرید.
 
 ### ۳. تفاوت اثر انگشت و چهره با رمز عبور را بشناسید
 
 باز کردن با چهره یا اثر انگشت در مکان‌های عمومی عالی است چون کسی نمی‌تواند رمز تایپی شما را از روی شانه ببیند. با این حال:
 
-- EFF هشدار می‌دهد که مأمور ممکن است شما را به‌زور وادار کند گوشی را با اثر انگشت یا چهره باز کنید، و فعلاً حمایت قانونی در برابر اجبار به باز کردن با چهره و اثر انگشت کمتر از اجبار به گفتن رمزی است که در ذهن دارید ([بازرسی دستگاه و مرزها](device-searches-and-borders.fa.md)).
+- EFF هشدار می‌دهد که مأمور ممکن است شما را به‌زور وادار کند گوشی را با اثر انگشت یا چهره باز کنید، و در آمریکا فعلاً حمایت قانونی در برابر اجبار به باز کردن با چهره و اثر انگشت کمتر از اجبار به گفتن رمزی است که در ذهن دارید؛ این درباره‌ی قانون آمریکاست و قواعد جاهای دیگر فرق دارد ([بازرسی دستگاه و مرزها](device-searches-and-borders.fa.md)).
 - میان‌بر سریع **غیرفعال کردن موقت اثر انگشت/چهره و اجبار به وارد کردن رمز** را یاد بگیرید (در آیفون: دکمه‌ی کناری و یکی از دکمه‌های صدا را نگه دارید تا نوار خاموش کردن ظاهر شود، بعد فوراً رها کنید و Cancel را بزنید—نگه داشتن طولانی‌تر ممکن است تماس اضطراری (Emergency SOS) را آغاز کند؛ در Pixel: دکمه‌ی پاور و افزایش صدا را با هم بزنید و **Lockdown** را انتخاب کنید که تا باز کردن بعدی قفل برقرار می‌ماند).
-- **ریستارت یا خاموش کردن** دستگاه یعنی دوباره رمز لازم است. Privacy Guides توصیه می‌کند اگر ابزارهای استخراج داده در مدل تهدید شماست، گوشی را مرتب ریستارت کنید، و یادآوری می‌کند که آیفون اگر مدتی باز نشود خودش ریستارت می‌شود.
+- در آیفون می‌توانید از Settings ← Face ID (یا Touch ID) & Passcode باز کردن زیستی را خاموش کنید؛ در Pixel با اندروید ۱۴ یا بالاتر از Settings ← Security & Privacy ← Device Unlock ← Face & Fingerprint Unlock. اگر با خطر شما جور است، پیش از تجمع اعتراضی یا عبور از مرز این کار را بکنید.
+- **ریستارت یا خاموش کردن** دستگاه یعنی دوباره رمز لازم است. Privacy Guides توصیه می‌کند اگر ابزارهای استخراج داده در مدل تهدید شماست، گوشی را مرتب ریستارت کنید، و یادآوری می‌کند که آیفون اگر مدتی باز نشود خودش ریستارت می‌شود. دستگاه خاموش قابل مکان‌یابی نیست؛ بسنجید کدام برایتان مهم‌تر است.
+
+> [!warning] اگر کسی می‌تواند رمز را از شما بخواهد
+> قفل از شما در برابر کسی که می‌تواند به‌زور یا با فشار وادارتان کند آن را باز کنید محافظت نمی‌کند: آزارگر، سارق مسلح یا مأمور در ایست بازرسی و مرز. امنیت جان شما مقدم است. از قبل بسنجید چه چیزی روی دستگاه باشد ([بازرسی دستگاه و مرزها](device-searches-and-borders.fa.md) و [وقتی فرد نزدیکی شما را می‌پاید](someone-close-to-you.fa.md)).
 
 ## این کارها جلوی چه چیزی را نمی‌گیرند
 
@@ -44,6 +49,7 @@ lastChecked: 2026-12-08
 - **دزدیده شدن رمز از روی شانه**: اگر کسی در مترو یا کافه رمز شما را حین تایپ ببیند، بعد از دزدیدن گوشی به‌راحتی قفل را باز می‌کند.
 - **بدافزار در زمان کار**: رمزگذاری از داده‌ها **در حالت قفل یا خاموش** محافظت می‌کند، نه وقتی خودتان سیستم را باز کرده‌اید و برنامه‌ی مخرب در حال اجراست ([برنامه‌ها و فایل‌های مخرب](malicious-apps-and-files.fa.md)).
 - **پشتیبان‌های ابری و کلیدهای بازیابی**: اگر گوشی رمزگذاری‌شده است اما پشتیبان ابری‌اش رمزگذاری سرتاسری ندارد (مثلاً iCloud Backup بدون Advanced Data Protection که کلیدهایش دست اپل است)، یا کلید بازیابی BitLocker/FileVault در حساب ابری کم‌محافظتی مانده، مهاجم سراغ نسخه‌ی ابری می‌رود ([نسخه‌های پشتیبان](backups.fa.md)).
+- **دستگاهی که تحویل می‌دهید**: پیش از فروش، بخشیدن یا تعمیر، [فروش یا تعمیر دستگاه](selling-or-repairing-a-device.fa.md) را دنبال کنید.
 
 ## اگر پیش آمده است
 
@@ -55,15 +61,16 @@ lastChecked: 2026-12-08
 
 ## منابع
 
-- [بنیاد مرزهای الکترونیکی (EFF) — Keeping Your Data Safe](https://ssd.eff.org/module/keeping-your-data-safe) (بررسی‌شده در 2026-12-08)
-- [بنیاد مرزهای الکترونیکی (EFF) — Attending a Protest](https://ssd.eff.org/module/attending-protest) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — Passcodes and passwords (Apple Platform Security)](https://support.apple.com/guide/security/passcodes-and-passwords-sec20230a10d/web) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — Data Protection classes (Apple Platform Security)](https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — Protect data on your Mac with FileVault](https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — iCloud data security overview](https://support.apple.com/en-us/102651) (بررسی‌شده در 2026-12-08)
-- [پروژه‌ی متن‌باز اندروید (AOSP) — File-based encryption](https://source.android.com/docs/security/features/encryption/file-based) (بررسی‌شده در 2026-12-08)
-- [راهنمای Pixel — Choose when your Pixel phone can stay unlocked](https://support.google.com/pixelphone/answer/6093922) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Microsoft — Device Encryption in Windows](https://support.microsoft.com/en-us/windows/device-encryption-in-windows-cf7e2b6f-3e70-4882-9532-18633605b7df) (بررسی‌شده در 2026-12-08)
-- [Privacy Guides — iOS Overview](https://www.privacyguides.org/en/os/ios-overview/) (بررسی‌شده در 2026-12-08)
-- [Privacy Guides — Recommended Encryption Software: VeraCrypt, Cryptomator, and OpenPGP](https://www.privacyguides.org/en/encryption/) (بررسی‌شده در 2026-12-08)
-- [کمیسیون تجارت فدرال آمریکا (FTC) — How To Protect Your Phone From Hackers](https://consumer.ftc.gov/articles/how-protect-your-phone-hackers) (بررسی‌شده در 2026-12-08)
+- [بنیاد مرزهای الکترونیکی (EFF) — Keeping Your Data Safe](https://ssd.eff.org/module/keeping-your-data-safe) (بررسی‌شده در 2026-12-19)
+- [بنیاد مرزهای الکترونیکی (EFF) — Attending a Protest](https://ssd.eff.org/module/attending-protest) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — Passcodes and passwords (Apple Platform Security)](https://support.apple.com/guide/security/passcodes-and-passwords-sec20230a10d/web) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — Data Protection classes (Apple Platform Security)](https://support.apple.com/guide/security/data-protection-classes-secb010e978a/web) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — Protect data on your Mac with FileVault](https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — iCloud data security overview](https://support.apple.com/en-us/102651) (بررسی‌شده در 2026-12-19)
+- [پروژه‌ی متن‌باز اندروید (AOSP) — File-based encryption](https://source.android.com/docs/security/features/encryption/file-based) (بررسی‌شده در 2026-12-19)
+- [راهنمای Pixel — Choose when your Pixel phone can stay unlocked](https://support.google.com/pixelphone/answer/6093922) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Microsoft — Device Encryption in Windows](https://support.microsoft.com/en-us/windows/device-encryption-in-windows-cf7e2b6f-3e70-4882-9532-18633605b7df) (بررسی‌شده در 2026-12-19)
+- [Privacy Guides — iOS Overview](https://www.privacyguides.org/en/os/ios-overview/) (بررسی‌شده در 2026-12-19)
+- [Privacy Guides — Recommended Encryption Software: VeraCrypt, Cryptomator, and OpenPGP](https://www.privacyguides.org/en/encryption/) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — Use Emergency SOS on your iPhone](https://support.apple.com/guide/iphone/use-emergency-sos-iph3c99374c/ios) (بررسی‌شده در 2026-12-19)
+- [کمیسیون تجارت فدرال آمریکا (FTC) — How To Protect Your Phone From Hackers](https://consumer.ftc.gov/articles/how-protect-your-phone-hackers) (بررسی‌شده در 2026-12-19)

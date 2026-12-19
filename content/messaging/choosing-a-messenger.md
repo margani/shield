@@ -1,71 +1,100 @@
 ---
 title: Choosing a messenger
-description: Comparing Signal, WhatsApp, Telegram, SMS, and phone-number-free messengers—what each protects and where each leaks.
-lastChecked: 2026-12-08
+description: Comparing Signal, WhatsApp, Telegram, texting and phone-number-free messengers—what each protects and where each leaks.
+lastChecked: 2026-12-19
 ---
 
 ## In short
 
-No messaging app fits every situation: as the EFF puts it, an app with great security features is worthless if none of your friends and contacts use it. For most private conversations, **Signal** gives the strongest mix of default [end-to-end encryption](end-to-end-encryption.md), open-source code, and minimal metadata. **WhatsApp** encrypts content well but collects heavy metadata. **Telegram** does **not** end-to-end encrypt regular chats or groups at all, and **SMS** is not end-to-end encrypted, so the phone company can read it.
+No app fits every situation. As the EFF puts it, an app with great security features is worthless if none of your friends and contacts use it. For most private conversations, **Signal** gives a strong mix of default [end-to-end encryption](end-to-end-encryption.md), public code and little metadata. **WhatsApp** hides content well but collects much more data about you. **Telegram** does **not** end-to-end encrypt regular chats or any group. **SMS** is not encrypted at all.
 
 ## Why it matters
 
-Many people pick a messenger based on convenience or channel size. In practice, different messengers expose very different things. When a service encrypts messages only between your device and its servers, the EFF warns that the company can read them, and they may be exposed to law enforcement requests or leak if the company's servers are compromised; Telegram's regular cloud chats work this way. Even end-to-end encryption does not hide metadata: that you are communicating, and when. Matching the messenger to your [threat model](threat-modelling.md) helps you avoid exposure you did not expect.
+Apps expose very different things. If a service only encrypts between your device and its servers, the EFF warns that the company can read your messages, and they may be handed to law enforcement or leak. Telegram's regular "cloud chats" work this way. Even E2EE does not hide metadata: that you are communicating, and when. Match the app to your [threat model](threat-modelling.md): who might want your messages, and what can they do?
 
 ## What to do
 
-### Compare the main options honestly
+### 1. Compare the main options
 
-- **Signal (recommended default for private chats and calls)**:
-  - Open-source, E2EE by default for all 1-on-1 chats, calls, and [group chats](group-chats.md); its protocol was independently audited in 2016.
-  - Uses Sealed Sender, which hides who sent a message from Signal's servers (by default only for messages from your contacts), supports usernames so you can hide your phone number from people who do not already have it, and offers a Registration Lock PIN.
-  - *Trade-off*: Still requires a phone number to create an account initially, and relies on Signal's central servers (though proxies are supported: EFF says the proxy operator cannot read your end-to-end encrypted messages but can see your IP address, so choose one run by someone you trust).
-- **Phone-number-free options (SimpleX Chat, Session, Briar)**:
-  - **SimpleX Chat** creates no persistent user IDs at all; **Briar** works over Tor or local Wi-Fi/Bluetooth without central servers; **Session** avoids phone numbers.
-  - *Trade-off*: Fewer everyday contacts use them, and with SimpleX Chat and Briar you must exchange a link or QR code (or add each other) before you can talk.
-- **WhatsApp**:
-  - Uses the Signal Protocol for E2EE messages and calls, which hides message content from Meta and networks—and it is already on most people's phones.
-  - *Trade-off*: Owned by Meta; its privacy policy says it collects usage and log information, device and connection details, IP addresses, and group names, pictures and descriptions, and cloud backups are **not** end-to-end encrypted unless you manually turn on encrypted backups.
-- **Telegram**:
-  - Useful for public broadcast channels and large communities, with convenient cloud sync.
-  - *Trade-off*: **Standard chats and all group chats are NOT end-to-end encrypted**—Telegram's "cloud chats" use server-client encryption, so they are encrypted only between your device and Telegram's servers (Telegram says it splits the keys and stores them apart from the data). Only 1-on-1 "Secret Chats" use E2EE, and they work only on the device where you started them. Never use standard Telegram chats or groups for confidential activism or sensitive personal secrets.
-- **SMS and regular mobile calls**:
-  - Not end-to-end encrypted: the EFF notes that the phone company, or anyone with power over it, can read your messages or record your calls. CISA also lists SMS codes as vulnerable to [SIM swapping](sim-swap-and-phone-fraud.md) and interception through weaknesses in the phone network. Use only for non-sensitive logistics when nothing else works.
+**Signal** (a good default for private chats and calls)
 
-### Lock down the settings inside whichever app you use
+- E2EE by default for chats, calls and [group chats](group-chats.md). Its protocol was independently audited in 2016.
+- "Sealed Sender" hides who sent a message from Signal's servers (by default only for your contacts).
+- EFF says Signal keeps only when an account was created and when it last connected.
+- You can use a username instead of showing your number.
+- **Limits**: you normally need a phone number to sign up. In September 2026 a number-free sign-up appeared in an Android **beta** only, for a one-time $2.99 paid through Google Play, so it does not work without Google Play services. You cannot yet remove the number from an existing account. Signal depends on its own central servers, which can be blocked.
 
-1. Enable **Registration Lock / Two-Step Verification PIN** inside Signal, WhatsApp, or Telegram so nobody can steal your chat account with just an SMS code.
-2. Hide your **phone number** where supported (e.g., in Signal set a username, keep "Who Can See My Number" at "Nobody", and review "Who Can Find Me By Number"; in Telegram use Settings > Privacy and Security > Phone Number).
+**WhatsApp**
+
+- Uses the Signal Protocol for messages and calls, and most people already have it.
+- **Limits**: owned by Meta and its code is not public. It shares your phone number, usage logs, IP address and device identifiers with Meta. Its privacy policy also lists group names, pictures and descriptions. Backups are not end-to-end encrypted unless you turn that on.
+- Usernames: in June 2026 WhatsApp announced that you can reserve one. The feature, which hides your number from people who contact you for the first time, was to launch later in 2026 and roll out gradually, so you may not have it yet.
+
+**Telegram** (for public channels and big communities)
+
+- **Limits**: regular chats and **all groups are not end-to-end encrypted**. They are encrypted only between you and Telegram's servers (Telegram says it splits the keys and stores them apart from the data). Only one-to-one "Secret Chats" and voice and video calls use E2EE. Secret Chats stay on the device where you started them.
+- Since September 2024 its privacy policy says that with a valid court order showing you are a suspect in criminal activity that breaks its terms, it may give authorities your **IP address and phone number**. In countries where courts serve the state, take this seriously.
+- Never use normal Telegram chats or groups for confidential activism or secrets.
+
+**Texting (SMS, RCS, iMessage)**
+
+- **SMS** and normal phone calls are not end-to-end encrypted. The phone company, or anyone with power over it, can read or record them. CISA also warns that SMS codes can be stolen through [SIM swapping](sim-swap-and-phone-fraud.md) and weaknesses in the phone network. Use them only for things that are not sensitive, when nothing else works.
+- **RCS** between iPhone and Android is being encrypted end to end (beta since May 2026). It needs iOS 26.5 or later and a supporting carrier on the iPhone, and the latest Google Messages on Android. Look for the lock icon and the word "Encrypted". The EFF says metadata is likely still kept, so Signal remains the better choice for many conversations.
+- **iMessage** is end-to-end encrypted between Apple devices.
+
+**Instagram**: its encrypted direct messages were removed on 8 May 2026. Do not use it for private talk.
+
+**Messengers without a phone number**
+
+- **SimpleX Chat**: no user IDs at all. You connect with a QR code or invite link. Audited in 2022 and 2024.
+- **Briar**: works over Tor, or directly over Wi-Fi or Bluetooth nearby, so it helps during [internet shutdowns](internet-shutdowns.md). Both people must add each other. Privacy Guides lists downloads for Android, Windows and Linux; we found no iPhone version.
+- **Session**: says it needs no phone number or email. Privacy Guides does not include it among its recommended messengers.
+- **Limits**: far fewer people use them.
+
+### 2. Lock down settings
+
+1. Set a **registration lock** (Signal: profile → Settings → Account on iPhone; profile → Account on Android), **Two-Step Verification** (WhatsApp: Settings → Account) or **2-Step Verification** (Telegram: Settings → Privacy and Security). Then an SMS code alone cannot take your account. Keep the PIN or password safe: without the Signal PIN you may be locked out for at least seven days.
+2. Hide your **phone number**. Signal: set a username, keep **Who Can See My Number** at "Nobody", and set **Who Can Find Me By Number** to "Nobody" if strangers have your number. Telegram: Settings → Privacy and Security → Phone Number.
+3. On WhatsApp, if you are likely to be targeted, consider **Strict account settings**: Settings → Privacy → Advanced (Android: ⋮ first).
+4. On WhatsApp, turn on **Settings → Account → Security notifications** so you are told when a contact's key changes. It is off by default.
+
+> [!warning] The app itself can be noticed
+> Where few people use an app like Signal, having it can draw attention, or a government may treat it as a sign of something to hide. On a phone that police, an employer or an abuser may search, decide what is safe to have installed. See [device searches and borders](device-searches-and-borders.md) and [someone close to you](someone-close-to-you.md).
 
 ## What this does not protect against
 
-- **An unsafe contact or infected phone**: Even the best messenger cannot protect messages if the other person takes screenshots or keeps logs of them, and the EFF warns that encrypted communications can be compromised if a device is (for example by [spyware](spyware.md)).
-- **Blocked networks**: If a government blocks Signal or SimpleX directly, you may also need [censorship circumvention](censorship-and-circumvention.md) tools such as a trusted VPN, Tor, or a Signal proxy.
-- **Unencrypted backups**: WhatsApp's chat backup to iCloud or Google Drive is not covered by end-to-end encryption unless you turn on its encrypted backup, and EFF notes that anyone you chat with can also back up their own copy of your chats. The same applies beyond WhatsApp: Apple says that with standard iCloud data protection, iCloud Backup includes a copy of the Messages in iCloud encryption key, and Messages in iCloud is end-to-end encrypted only when iCloud Backup is off or Advanced Data Protection is on.
+- **The other person or an infected phone**: screenshots, logs and [spyware](spyware.md) get past any app.
+- **Blocked networks**: if Signal or WhatsApp is blocked, a proxy may help (Signal: Settings → Privacy → Advanced → Proxy on iPhone; Data and storage → Use Proxy on Android; WhatsApp also supports proxies). The proxy operator can see your IP address but not your messages, so use one you trust. Other tools, such as a trusted VPN or Tor, are in [censorship circumvention](censorship-and-circumvention.md).
+- **Backups**: a chat backup that is not end-to-end encrypted can be read or handed over. With standard iCloud settings, iCloud Backup keeps a copy of the key to your Messages with Apple; **Advanced Data Protection** closes this, but then Apple cannot help you recover your data, so set up a recovery contact or recovery key first.
 
 ## If it already happened
 
-If you realised you shared sensitive information in an unencrypted messenger (like SMS or a standard Telegram chat), or if your messenger account was taken over:
+If you sent sensitive information over SMS or a normal Telegram chat, or your account was taken over:
 
-1. **Move ongoing sensitive discussions immediately** to an end-to-end encrypted app with disappearing messages enabled.
-2. **Delete sensitive messages from both sides** where the platform allows it (recognising that server logs or the other person's device may still retain copies).
-3. **If your messenger account was hijacked**, re-verify your number, set a Registration Lock PIN, terminate unfamiliar Linked Devices, and warn your contacts not to trust recent messages or money requests from your account (see [impersonation and urgency](impersonation-and-urgency.md)).
+1. **Move the conversation** to an end-to-end encrypted app with disappearing messages.
+2. **Delete the messages for both sides** where the app allows. Copies may remain: the other person may have saved them, and you cannot recall an SMS.
+3. **If your account was hijacked**, re-register your number, set a lock PIN, remove unknown linked devices, and warn your contacts not to trust recent messages or money requests (see [impersonation and urgency](impersonation-and-urgency.md)).
 
 ## Sources
 
-- [Privacy Guides — The Best Private Instant Messengers](https://www.privacyguides.org/en/real-time-communication/) (checked 2026-12-08)
-- [Electronic Frontier Foundation — Communicating With Others (Surveillance Self-Defense)](https://ssd.eff.org/module/communicating-others) (checked 2026-12-08)
-- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)
-- [Signal — Keep your phone number private with Signal usernames](https://signal.org/blog/phone-number-privacy-usernames/) (checked 2026-12-08)
-- [Signal — Technology preview: Sealed sender for Signal](https://signal.org/blog/sealed-sender/) (checked 2026-12-08)
-- [Telegram — Telegram FAQ](https://telegram.org/faq) (checked 2026-12-08)
-- [WhatsApp — WhatsApp Privacy Policy](https://www.whatsapp.com/legal/privacy-policy) (checked 2026-12-08)
-- [WhatsApp — Security Features, Safety Tools & Tips](https://www.whatsapp.com/security) (checked 2026-12-08)
-- [WhatsApp — End-to-End Encrypted Backups on WhatsApp](https://blog.whatsapp.com/end-to-end-encrypted-backups-on-whatsapp) (checked 2026-12-08)
-- [Session — Send Messages, Not Metadata](https://getsession.org/) (checked 2026-12-08)
-- [Briar — How it works](https://briarproject.org/how-it-works/) (checked 2026-12-08)
-- [Electronic Frontier Foundation — What Should I Know About Encryption? (Surveillance Self-Defense)](https://ssd.eff.org/module/what-should-i-know-about-encryption) (checked 2026-12-08)
-- [CISA — Implementing Phishing-Resistant MFA (fact sheet, October 2022)](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) (checked 2026-12-08)
-- [Electronic Frontier Foundation — How to: Understand and Circumvent Network Censorship (Surveillance Self-Defense)](https://ssd.eff.org/module/understanding-and-circumventing-network-censorship) (checked 2026-12-08)
-- [Electronic Frontier Foundation — How to: Use WhatsApp (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-whatsapp) (checked 2026-12-08)
-- [Apple Support — iCloud data security overview](https://support.apple.com/en-us/102651) (checked 2026-12-08)
+- [Privacy Guides — The Best Private Instant Messengers](https://www.privacyguides.org/en/real-time-communication/) (checked 2026-12-19)
+- [Privacy Guides — Signal enables phone number-less registration in beta](https://www.privacyguides.org/news/2026/09/16/signal-enables-phone-number-less-registration-in-beta/) (checked 2026-12-19)
+- [Electronic Frontier Foundation — Communicating With Others (Surveillance Self-Defense)](https://ssd.eff.org/module/communicating-others) (checked 2026-12-19)
+- [Electronic Frontier Foundation — What Should I Know About Encryption? (Surveillance Self-Defense)](https://ssd.eff.org/module/what-should-i-know-about-encryption) (checked 2026-12-19)
+- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-19)
+- [Electronic Frontier Foundation — How to: Use WhatsApp (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-whatsapp) (checked 2026-12-19)
+- [Electronic Frontier Foundation — How to: Understand and Circumvent Network Censorship](https://ssd.eff.org/module/understanding-and-circumventing-network-censorship) (checked 2026-12-19)
+- [Electronic Frontier Foundation — End-to-End Encrypted RCS Comes to Apple and Android Chats](https://www.eff.org/deeplinks/2026/05/victory-end-end-encrypted-rcs-comes-apple-and-android-chats) (checked 2026-12-19)
+- [Apple Newsroom — End-to-end encrypted RCS messaging begins rolling out today in beta](https://www.apple.com/newsroom/2026/05/end-to-end-encrypted-rcs-messaging-begins-rolling-out-today-in-beta/) (checked 2026-12-19)
+- [Apple Support — iCloud data security overview](https://support.apple.com/en-us/102651) (checked 2026-12-19)
+- [Help Net Security — Instagram messaging encryption removed](https://www.helpnetsecurity.com/2026/05/11/instagram-messaging-end-to-end-encryption-removed/) (checked 2026-12-19)
+- [Signal — Keep your phone number private with Signal usernames](https://signal.org/blog/phone-number-privacy-usernames/) (checked 2026-12-19)
+- [Signal — Technology preview: Sealed sender for Signal](https://signal.org/blog/sealed-sender/) (checked 2026-12-19)
+- [Meta — It's time to reserve your WhatsApp username](https://about.fb.com/news/2026/06/its-time-to-reserve-your-whatsapp-username/) (checked 2026-12-19)
+- [WhatsApp — WhatsApp Privacy Policy](https://www.whatsapp.com/legal/privacy-policy) (checked 2026-12-19)
+- [WhatsApp — End-to-End Encrypted Backups on WhatsApp](https://blog.whatsapp.com/end-to-end-encrypted-backups-on-whatsapp) (checked 2026-12-19)
+- [Telegram — Telegram FAQ](https://telegram.org/faq) (checked 2026-12-19)
+- [Telegram — Telegram Privacy Policy](https://telegram.org/privacy) (checked 2026-12-19)
+- [Session — Send Messages, Not Metadata](https://getsession.org/) (checked 2026-12-19)
+- [Briar — How it works](https://briarproject.org/how-it-works/) (checked 2026-12-19)
+- [CISA — Implementing Phishing-Resistant MFA (fact sheet, October 2022)](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) (checked 2026-12-19)

@@ -1,61 +1,84 @@
 ---
 title: SIM swap and phone fraud
-description: How attackers hijack your mobile number via your carrier to intercept calls and SMS codes, and how to lock down your line.
-lastChecked: 2026-12-08
+description: How attackers take over your mobile number through your carrier to get your calls and SMS codes, and how to lock down your line.
+lastChecked: 2026-12-19
 ---
 
 ## In short
 
-In a **SIM swap**, an attacker tricks or bribes your mobile carrier into moving your phone number onto a SIM card or eSIM they control. Suddenly your phone loses signal while your calls and SMS [two-step sign-in](two-step-sign-in.md) codes go to the attacker. Protect yourself by **moving important accounts off SMS 2FA**, putting a **PIN or password on your carrier account** and asking the carrier to **block SIM changes**, and setting a **SIM PIN** on your physical card.
+In a **SIM swap**, an attacker tricks or bribes your mobile carrier into moving your number to a SIM card or eSIM (a built-in digital SIM) that they control. Your calls and SMS [two-step sign-in](two-step-sign-in.md) codes then go to them. Protect yourself: **move important accounts off SMS codes**, ask your carrier for a **PIN and a block on SIM changes**, and set a **SIM PIN** on your phone.
 
 ## Why it matters
 
-Phone numbers were never designed to be secure identity tokens, yet banks, email providers, and messaging apps still use SMS codes to verify logins and reset passwords. Because attackers use stolen personal details to fool carrier support staff, phish carrier employees, or work with insiders at the carrier, hijacking a phone number lets criminals reset your email, drain bank or crypto accounts, and hijack messengers that lack a registration PIN.
+Banks, email providers and chat apps still use SMS codes to check who you are and to reset passwords. Attackers use stolen personal details to fool carrier staff, trick employees with phishing, or pay an insider. Once they hold your number they can reset your email, empty bank or crypto accounts and take over chat apps that have no PIN of their own. The FBI reported losses of more than $68 million from SIM swap complaints in the US in 2021.
 
 ## What to do
 
 ### 1. Stop relying on SMS for security codes
 
-- Switch your primary email, password manager, Apple/Google account, and financial accounts from SMS 2FA to an **authenticator app**, **[passkeys](passkeys.md)**, or **FIDO2 hardware keys** (see [two-step sign-in](two-step-sign-in.md)).
-- Remove your mobile number as a password-reset shortcut wherever an account allows stronger [account recovery](account-recovery.md) options.
-- Enable a **Registration Lock / Two-Step PIN** inside Signal, WhatsApp, and Telegram so a hijacked SMS code alone cannot take over your chats.
+1. Move your main email, password manager, Apple or Google account and money accounts to **[passkeys](passkeys.md)**, a **FIDO2 security key** or an **authenticator app** ([two-step sign-in](two-step-sign-in.md)). Passkeys and keys also resist fake websites; app codes do not.
+2. After the new method works, **turn SMS off** for that account if it lets you. The US cyber agency CISA advises this for people who are likely targets, because SMS remains a way in while it stays on. Set up backup codes or a second key first, so you are not locked out.
+3. Remove your phone number as a password-reset shortcut where safer [account recovery](account-recovery.md) is offered.
 
-### 2. Lock your carrier account against port-out and SIM swaps
+### 2. Add a PIN inside your chat apps
 
-- Contact your mobile carrier and ask it to **disable or block SIM card changes, call forwarding, and simultaneous ring** on your line (names and options differ between carriers).
-- Set a strong, unique **PIN or password on your carrier account** (not your birthday or last 4 digits of your national ID) to help protect it from changes made by someone else.
-- Secure your carrier's online login itself with a unique [password](passwords.md) and non-SMS 2FA if offered.
+This stops someone who has only your SMS code from registering your number.
 
-### 3. Set a SIM PIN on the phone
+- **Signal:** turn on Registration Lock. iPhone: tap your profile picture, then `Settings > Account`, then switch on Registration Lock. Android: tap your profile picture, then Account.
+- **WhatsApp:** Android: `⋮ > Settings > Account > Two-Step Verification`. iPhone: `Settings > Account > Two-Step Verification`.
+- **Telegram and others:** look for two-step verification or an account password in the settings.
 
-A **carrier PIN** stops someone from convincing the phone company to issue a new SIM. A **SIM PIN** on your phone stops someone who takes your physical SIM from using it in another phone for calls or cellular data—and so from receiving your SMS codes. If you forget the SIM PIN, do not guess: wrong tries lock the SIM, and entering the PUK code wrongly can lock it permanently. Your carrier can help.
+Write the PIN down or keep it in a password manager. If you forget your Signal PIN with Registration Lock on, you may be locked out for at least seven days. Never give these PINs or codes to anyone, including "support" (see [phishing](phishing.md)).
 
-### 4. Be cautious with call forwarding and caller ID
+### 3. Lock your carrier account
 
-- Never dial a code that begins with an asterisk (`*`) because a stranger asked you to—criminals use such codes to turn on call forwarding or simultaneous ring, so your calls and verification calls also reach them.
-- Do not trust caller ID alone: scammers spoof bank, police, and carrier phone numbers easily (see [impersonation and urgency](impersonation-and-urgency.md)).
+- Ask your carrier to **block SIM changes, call forwarding and simultaneous ring** (ringing a second phone at the same time). Options and names differ, and some carriers may not offer them.
+- Set a unique **PIN or password on the carrier account**, not a birthday or ID number.
+- Protect the carrier's website login with a unique [password](passwords.md), and two-step sign-in that is not SMS if offered.
+- Never give your account PIN or password to someone who calls you. Hang up and call the carrier yourself.
+
+### 4. Set a SIM PIN on your phone
+
+A carrier PIN stops someone persuading the company to issue a new SIM. A **SIM PIN** stops someone who takes your physical SIM from using it in another phone for calls, data, or to receive your codes.
+
+1. On iPhone open `Settings > Cellular`, then tap SIM PIN. With two SIMs, choose the number first. On Android the menu differs by maker; search Settings for "SIM lock" or ask your carrier.
+2. Enter the carrier's default PIN if asked. **If you do not know it, do not guess.** Apple warns that a wrong guess at the SIM PIN or the PUK (the unlock code) can lock the SIM or eSIM for good, so you need a new one.
+3. If the SIM locks after wrong PIN entries, ask your carrier for help; it may be able to give you the PUK code.
+
+### 5. Be careful with calls
+
+- Never dial a code starting with `*` because a stranger asks you to. Criminals use such codes to forward your calls, including verification calls, to themselves.
+- Do not trust caller ID. Scammers can fake a bank's, the police's or your carrier's number ([impersonation and urgency](impersonation-and-urgency.md)).
 
 ## What this does not protect against
 
-- **Insider threats or corrupt/forced telecom access**: A carrier PIN stops opportunistic social engineering, not a telecom insider with privileged access.
-- **Cellular interception**: Even without swapping your SIM, attackers with the right equipment can use fake cell towers (IMSI catchers) or intercept phone traffic over the air ([network surveillance](network-surveillance.md)). That is why high-risk users should never rely on SMS for sensitive authentication or calls.
-- **Losing your phone unlocked**: Neither a SIM PIN nor a port-out lock stops someone who has your unlocked phone in hand.
+- **Insiders or legal demands**: a carrier PIN does not stop an employee with special access, or an order to the carrier.
+- **Eavesdropping**: ordinary calls and SMS may be listened to or recorded by the operator, or by fake cell towers (IMSI catchers). No method stops all of these. Some phones let you turn off 2G, which helps against some ([network surveillance](network-surveillance.md)). For sensitive talk, use [end-to-end encrypted](end-to-end-encryption.md) apps.
+- **A phone taken while unlocked**: a SIM PIN does not help.
+- **Phishing**: a PIN does not stop you from typing a code into a fake page.
+
+> [!warning] Higher risk
+> In some countries a phone number is linked to your identity, and authorities may get data from carriers. A SIM PIN does not change that. See [network surveillance](network-surveillance.md).
 
 ## If it already happened
 
-The classic sign of a SIM swap is your phone **suddenly losing service**, sometimes with a message from your carrier that your SIM was activated on a new device:
+The usual sign is that your phone **suddenly loses service**, sometimes with a message that your SIM was activated elsewhere.
 
-1. **Call your mobile carrier immediately from another phone** (or visit a physical store with ID) to report an unauthorised SIM swap, freeze the line, and reclaim your number.
-2. **Simultaneously, from a clean computer on Wi-Fi**, secure your **primary email** and **bank accounts** first: change passwords, revoke sessions, and notify your bank to block transfers.
-3. **Check your messengers** (Signal, WhatsApp, Telegram) for re-registration alerts and reclaim your account with your PIN.
-4. **Check email and carrier settings** for newly added call forwarding, eSIM activations, or mail forwarding rules, and file official fraud reports with your local authorities (for instance, in the US via [IdentityTheft.gov](https://www.identitytheft.gov/) and [ic3.gov](https://www.ic3.gov/)).
+1. **Call your carrier from another phone**, or visit a shop with ID. Say your number was swapped, and ask them to take it back.
+2. **At the same time, from a safe computer**, secure your **email** first, then **bank** accounts: change passwords, sign out all sessions, and ask your bank to watch for or stop transfers.
+3. **Check your chat apps** and register again with your PIN. Warn contacts another way.
+4. **Check for call forwarding, new eSIMs and email forwarding rules** and remove them.
+5. **Report it** to your local police and, where one exists, your national cybercrime service. In the US use [IdentityTheft.gov](https://www.identitytheft.gov/) and [ic3.gov](https://www.ic3.gov/).
 
 ## Sources
 
-- [FBI Internet Crime Complaint Center (IC3) — Criminals Increasing SIM Swap Schemes to Steal Millions of Dollars from US Public](https://www.ic3.gov/PSA/2022/PSA220208) (checked 2026-12-08)
-- [FBI Internet Crime Complaint Center (IC3) — Cyber Criminals Target Victims Using Social Engineering Techniques](https://www.ic3.gov/PSA/2024/PSA240411) (checked 2026-12-08)
-- [Federal Trade Commission (FTC) — SIM Swap Scams: How to Protect Yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-08)
-- [Federal Trade Commission (FTC) — Phone Scams](https://consumer.ftc.gov/articles/phone-scams) (checked 2026-12-08)
-- [Apple Support — Use a SIM PIN for your iPhone or iPad](https://support.apple.com/en-us/HT201529) (checked 2026-12-08)
-- [Electronic Frontier Foundation — The Problem with Mobile Phones (Surveillance Self-Defense)](https://ssd.eff.org/module/problem-mobile-phones) (checked 2026-12-08)
-- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)
+- [FBI IC3 — Criminals increasing SIM swap schemes](https://www.ic3.gov/PSA/2022/PSA220208) (checked 2026-12-19)
+- [FBI IC3 — Cyber criminals target victims using social engineering techniques](https://www.ic3.gov/PSA/2024/PSA240411) (checked 2026-12-19)
+- [CISA — Mobile Communications Best Practice Guidance](https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf) (checked 2026-12-19)
+- [US Federal Trade Commission — SIM swap scams: how to protect yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-19)
+- [US Federal Trade Commission — Phone scams](https://consumer.ftc.gov/articles/phone-scams) (checked 2026-12-19)
+- [Apple Support — Turn on a SIM PIN for your iPhone or iPad](https://support.apple.com/en-us/118228) (checked 2026-12-19)
+- [Apple Support — If you forgot or don't know your SIM PIN](https://support.apple.com/en-us/150214) (checked 2026-12-19)
+- [Electronic Frontier Foundation — The problem with mobile phones](https://ssd.eff.org/module/problem-mobile-phones) (checked 2026-12-19)
+- [Electronic Frontier Foundation — How to: Use Signal](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-19)
+- [Electronic Frontier Foundation — How to: Use WhatsApp](https://ssd.eff.org/module/how-to-use-whatsapp) (checked 2026-12-19)

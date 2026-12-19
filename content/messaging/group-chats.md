@@ -1,61 +1,87 @@
 ---
 title: Group chats
-description: Why group conversations carry collective risk, and how to manage membership, invite links, disappearing messages, and phone number exposure.
-lastChecked: 2026-12-08
+description: Why group conversations carry shared risk, and how to manage members, invite links, admin rights, disappearing messages and phone numbers.
+lastChecked: 2026-12-19
 ---
 
 ## In short
 
-A group chat is only as private as its least careful member. Even in an end-to-end encrypted app, every member can read messages, see the member list, screenshot discussions, or accidentally get their phone seized. Keep sensitive groups small, require admin approval for new members, hide phone numbers where possible, turn on disappearing messages, and watch out for invite links and fake impersonators.
+A group chat is only as private as its least careful member. Even with end-to-end encryption, every member can read, screenshot and share what is said, and any member's phone can be seized or infected. Keep sensitive groups small, require approval for new members, hide phone numbers, turn on disappearing messages and control invite links.
 
 ## Why it matters
 
-People often assume that moving a 60-person community or workplace chat onto an encrypted app makes it confidential. In reality, adding dozens of acquaintances, forwarding invite links onto social media, or leaving old inactive members inside means nobody knows who is actually reading along—or whose lost or searched phone could expose the entire group archive.
+People often think that moving a 60-person community to an encrypted app makes it confidential. With dozens of acquaintances, forwarded invite links and old members left inside, nobody knows who is reading, or whose lost or searched phone could expose the history. An open invite link also lets strangers and scammers join, read along and contact members (see [impersonation and urgency](impersonation-and-urgency.md)).
 
-Open invite links are also a way in for strangers and scammers: unless new members need an admin's approval, anyone who gets hold of the link can join, read along, and contact other members (see [impersonation and urgency](impersonation-and-urgency.md)).
+The EFF advises treating a Signal group of more than about 50 people, or one with a public link, like social media: assume what you post could become public or end up in a police file.
 
 ## What to do
 
-### 1. Keep sensitive groups small and compartmentalised
+### 1. Keep sensitive groups small
 
-- Put sensitive work, activism, or family logistics in **small, need-to-know groups** separate from large social or neighbourhood chats.
-- Use a messenger with **default E2EE for groups** (such as Signal—remember that Telegram groups are **not** end-to-end encrypted; see [choosing a messenger](choosing-a-messenger.md)).
+- Put sensitive work, activism or family matters in **small groups with only the people who need to be there**, apart from big social chats.
+- Use an app with end-to-end encrypted groups, such as Signal or WhatsApp. **Telegram groups are not end-to-end encrypted** (see [choosing a messenger](choosing-a-messenger.md)).
 
-### 2. Lock down membership and invite links
+### 2. Control who gets in
 
-- Turn on admin approval (in Signal, **Approve new members**) so nobody who joins via a link gets in without an admin's say.
-- **Reset or disable group invite links** right after onboarding a batch of people so leaked links on screenshots or forwarded posts stop working.
-- Review the member list regularly and remove people who no longer need to be there.
+**Signal**
 
-### 3. Reduce metadata and retention inside the group
+1. Tap the group name. In **Group Link**, keep the link off, or turn on **Require Admin Approval**.
+2. After people have joined, **reset or turn off the link**.
+3. Under **Permissions**, choose **Only Admins** for adding members and editing group details.
+4. Have at least two trusted admins (group name → tap a member → **Make Admin**).
+5. To remove someone: group name → tap the name → **Remove from group**.
 
-- **Hide phone numbers**: Use Signal usernames and phone-number privacy settings so group members cannot harvest everyone's real mobile number (critical against [doxxing](doxxing.md) and harassment).
-- **Turn on Disappearing Messages** at the group level (for example, 1 day or 1 week for sensitive planning) so no single member carries years of searchable logs on a device.
-- **Verify sensitive members out of band**: If a member suddenly rejoins from a "new number", confirm by voice or in person before trusting them in a high-risk group.
+**WhatsApp**
 
-### 4. Agree on group ground rules
+- Tap the group name, then **Group Permissions**, to limit what members can change.
+- Control who may add you to groups. Android: ⋮ → **Settings → Privacy → Groups**. iPhone: **Settings → Privacy → Groups**.
+- When someone is added, members and admins can send them 25 to 100 recent messages. Admins can turn this off for members; admins can always share. Turn it off in sensitive groups.
+- **Advanced Chat Privacy** (tap the chat name) blocks chat export, automatic media download and some Meta AI features. It is off by default, and anyone in the chat can switch it off again.
 
-- Set clear rules against posting **photos of faces, IDs, or locations** without explicit consent, and scrub [photo metadata](photo-metadata.md) when needed.
-- Treat unexpected links posted in sensitive groups with the same suspicion as any [phishing](phishing.md) link.
+**Telegram**: you can require join requests, give invite links an expiry date and user limit, and revoke them. A **public** group's whole history can be read by anyone.
+
+Review the member list regularly and remove people who no longer need to be there.
+
+### 3. Share less
+
+- **Your name and photo**: everyone in a Signal group sees your profile name and photo. Change them before joining if that could identify you: the EFF notes that a change made later is recorded in the chat for others to see.
+- **Phone numbers**: in Signal, use a username and set **Who Can See My Number** to "Nobody" so members cannot collect your number (see [doxxing](doxxing.md)). People who already saved your number still see it. In WhatsApp, assume members can see your number unless you know username privacy is active for you.
+- **Disappearing messages**: in Signal, admins tap the group name → **Disappearing Messages**, for example one day or one week. WhatsApp offers 24 hours, 7 days or 90 days.
+- **Check identities**: if a member reappears from a "new number" or their safety number changes, confirm by voice or in person before trusting them.
+
+### 4. Agree on ground rules
+
+- Write them in the group description: who may be added, no forwarding, no **photos of faces, IDs or locations** without consent. Remove [photo metadata](photo-metadata.md) when needed.
+- Treat unexpected links in the group like any [phishing](phishing.md) link.
+- Use a screen lock on your phone.
+
+> [!warning] A member arrested or a phone seized
+> If a member is under criminal investigation or their phone has been taken, talk to a lawyer before changing admin settings or deleting things: it could be seen as destroying evidence. Where no lawyer you can trust exists, weigh that risk yourself. Also remember that nicknames or labels you give people in an app can point to them if your phone is searched.
 
 ## What this does not protect against
 
-- **An informant or careless member inside the group**: Encryption cannot stop someone who is legitimately in the group from photographing the screen, exporting chat text, or leaking who belongs to the group.
-- **Compromised member phones**: If one member's device is infected with [spyware](spyware.md) or searched unlocked at a checkpoint or border, the attacker sees every message visible on that member's screen.
-- **Platform metadata**: Even in encrypted groups, platforms may still see some metadata about the group (WhatsApp, for example, says it collects group names, pictures and descriptions).
+- **An informant or careless member**: encryption cannot stop someone who is really in the group from photographing the screen, copying text or naming members.
+- **Old messages on other phones**: removing someone does **not** delete the messages already on their phone, and a new disappearing timer does not erase older ones.
+- **Compromised or searched phones**: [spyware](spyware.md), or a search of one unlocked phone, exposes what that member can see.
+- **Platform data**: WhatsApp says it collects group names, pictures and descriptions, and shares account and device data with Meta. Telegram stores ordinary group messages on its servers.
 
 ## If it already happened
 
-If an unwanted person joined a group, a member's phone was seized/stolen, or a scammer is messaging group members:
+If a stranger got in, a member's phone was taken, or a scammer is writing to members:
 
-1. **Remove the compromised account or unverified member immediately** and **disable/reset the group invite link**.
-2. **Do not keep using the old group for sensitive details** if you suspect a leak or device seizure: start a fresh group with only verified members and a shorter disappearing-message timer.
-3. **Warn the group clearly** (including out-of-band if needed) if a member's account was hijacked so nobody clicks [phishing](phishing.md) links or malware sent under their name.
-4. Help the affected member follow [Lost or stolen device](lost-or-stolen-device.md) or [Account recovery](account-recovery.md) right away.
+1. **Remove the unknown or compromised account** and **turn off or reset the invite link**.
+2. **Stop using the old group for sensitive matters** if you suspect a leak. Start a new one with verified members only and a shorter timer.
+3. **Warn members**, through another channel if needed, so nobody opens [phishing](phishing.md) links sent under that name.
+4. To take back your own recent message in Signal, use **delete for everyone**; this works for 24 hours. Screenshots and copies remain.
+5. Help the affected member with [lost or stolen device](lost-or-stolen-device.md) or [account recovery](account-recovery.md).
 
 ## Sources
 
-- [Electronic Frontier Foundation — Attending a Protest (Surveillance Self-Defense)](https://ssd.eff.org/module/attending-protest) (checked 2026-12-08)
-- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-08)
-- [Electronic Frontier Foundation — Key Verification (Surveillance Self-Defense)](https://ssd.eff.org/module/key-verification) (checked 2026-12-08)
-- [WhatsApp — WhatsApp Privacy Policy](https://www.whatsapp.com/legal/privacy-policy) (checked 2026-12-08)
+- [Electronic Frontier Foundation — Creating and Managing Signal Groups](https://ssd.eff.org/module/creating-and-managing-signal-groups) (checked 2026-12-19)
+- [Electronic Frontier Foundation — How to: Use Signal (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-signal) (checked 2026-12-19)
+- [Electronic Frontier Foundation — How to: Use WhatsApp (Surveillance Self-Defense)](https://ssd.eff.org/module/how-to-use-whatsapp) (checked 2026-12-19)
+- [Electronic Frontier Foundation — Attending a Protest (Surveillance Self-Defense)](https://ssd.eff.org/module/attending-protest) (checked 2026-12-19)
+- [Electronic Frontier Foundation — Key Verification (Surveillance Self-Defense)](https://ssd.eff.org/module/key-verification) (checked 2026-12-19)
+- [WhatsApp — Introducing Group Message History](https://blog.whatsapp.com/introducing-group-message-history-a-more-private-way-to-catch-up-in-group-chats) (checked 2026-12-19)
+- [WhatsApp — WhatsApp Privacy Policy](https://www.whatsapp.com/legal/privacy-policy) (checked 2026-12-19)
+- [Telegram — Telegram FAQ](https://telegram.org/faq) (checked 2026-12-19)

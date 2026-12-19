@@ -1,7 +1,7 @@
 ---
 title: اصول ایمنی گوشی
 description: تنظیمات ساده‌ای که گوشی هوشمند را در برابر برنامه‌های مشکوک، سرک کشیدن و سرقت محافظت می‌کنند بدون آن‌که کار روزمره را کند کنند.
-lastChecked: 2026-12-08
+lastChecked: 2026-12-19
 ---
 
 ## خلاصه
@@ -16,6 +16,8 @@ lastChecked: 2026-12-08
 
 ### ۱. نصب برنامه‌ها و مجوزها را کنترل کنید
 
+پیش از هر چیز گوشی را [به‌روز](software-updates.fa.md) نگه دارید: گوشی‌ای که اصلاحیه‌های امنیتی را نمی‌گیرد در برابر حفره‌های شناخته‌شده باز می‌ماند.
+
 - **برنامه‌ها را فقط از فروشگاه‌های رسمی نصب کنید** (App Store اپل یا Google Play). Privacy Guides فروشگاه F-Droid را در اندروید فقط برای برنامه‌هایی پیشنهاد می‌کند که از راه دیگری به دست نمی‌آیند، چون به‌روزرسانی برنامه‌هایش ممکن است عقب بماند و برنامه‌ها با کلیدهای خود F-Droid امضا می‌شوند. از فایل‌های APK ناشناس یا پروفایل‌هایی که در گروه‌های تلگرام و پیام‌رسان‌ها دست‌به‌دست می‌شوند دوری کنید ([برنامه‌ها و فایل‌های مخرب](malicious-apps-and-files.fa.md) را ببینید).
 - **مجوزها را پاک‌سازی کنید**: چراغ‌قوه، ماشین‌حساب یا برنامه‌ی والپیپر نیازی به مخاطبان، میکروفون یا موقعیت دقیق شما ندارد. دسترسی مکان را فقط **هنگام استفاده از برنامه** بدهید (اندروید از نسخه‌ی ۱۲ اجازه می‌دهد به‌جای مکان دقیق، مکان تقریبی بدهید).
 - **Google Play Protect** را در اندروید روشن نگه دارید (به‌طور پیش‌فرض روشن است و برنامه‌هایی را که از منابع دیگر آمده‌اند هم بررسی می‌کند). **Advanced Protection** اندروید با یک کلید مجموعه‌ای از محافظت‌های قوی‌تر را روشن می‌کند، مثل جلوگیری از نصب برنامه از منابع ناشناس. اگر ممکن است هدف جاسوس‌افزارهای پیشرفته باشید، **Lockdown Mode** آیفون را بررسی کنید؛ اپل آن را محافظتی شدید برای افراد بسیار معدود می‌داند که باعث می‌شود برخی برنامه‌ها و قابلیت‌ها جور دیگری کار کنند ([جاسوس‌افزار](spyware.fa.md)).
@@ -24,46 +26,52 @@ lastChecked: 2026-12-08
 
 گوشی‌ها حتی در حالت قفل هم اطلاعات حساسی نشان می‌دهند:
 
-- **پیش‌نمایش اعلان‌ها را روی صفحه‌ی قفل پنهان کنید** تا کسی با نگاه به گوشی قفل‌شده نتواند کدهای [ورود دومرحله‌ای](two-step-sign-in.fa.md) یا پیام‌های خصوصی شما را بخواند. در آیفون: Settings ← Notifications ← Show Previews ← **When Unlocked** یا **Never**. در اندروید: Settings ← Security & Privacy ← More Security Settings ← **Notifications on lock screen**.
+- **پیش‌نمایش اعلان‌ها را روی صفحه‌ی قفل پنهان کنید** تا کسی با نگاه به گوشی قفل‌شده نتواند کدهای [ورود دومرحله‌ای](two-step-sign-in.fa.md) یا پیام‌های خصوصی شما را بخواند. در آیفون: Settings ← Notifications ← Show Previews ← **When Unlocked** یا **Never**. در اندروید: Settings ← Notifications ← **Notifications on lock screen**، سپس **Show sensitive content** را خاموش کنید. نام گزینه‌ها در گوشی سازنده‌های مختلف فرق دارد.
 - **دسترسی به قابلیت‌هایی را که لازم ندارید در حالت قفل ببندید**؛ در آیفون از Settings ← Face ID & Passcode ← **Allow Access When Locked** (که چیزهایی مثل مرکز کنترل و ویجت‌ها را در بر می‌گیرد). اپل یادآوری می‌کند که این کار جلوی دیدن اطلاعات شخصی توسط کسی را که آیفون شما دستش است می‌گیرد، ولی دسترسی سریع خودتان هم از دست می‌رود.
 
 ### ۳. قابلیت‌های ضدسرقت و مکان‌یابی را فعال کنید
 
 - **آیفون**: **Find My** و **Stolen Device Protection** را روشن کنید. دور از مکان‌های آشنا مثل خانه یا محل کار، این قابلیت برای برخی کارها (مثل استفاده از رمزهای ذخیره‌شده) Face ID یا Touch ID را بدون امکان جایگزینی با رمز گوشی لازم می‌کند، و پیش از برخی تغییرها، مثل عوض کردن رمز حساب Apple، یک ساعت تأخیر امنیتی می‌گذارد.
-- **اندروید**: **Find Hub** (نام قبلی: Find My Device) و **Theft Detection Lock** را فعال کنید؛ دومی اگر گوشی تشخیص دهد کسی آن را قاپیده و می‌دود، صفحه را قفل می‌کند. برخی محافظت‌های ضدسرقت به اندروید ۱۰ یا بالاتر و برخی به اندروید ۱۵ یا بالاتر نیاز دارند.
-- **پین سیم‌کارت (SIM PIN)**: روی سیم‌کارت پین بگذارید تا سارق نتواند سیم‌کارت شما را در گوشی دیگری برای تماس، اینترنت یا شماره‌تان به کار ببرد. پین پیش‌فرض اپراتور را حدس نزنید: حدس اشتباه ممکن است سیم‌کارت را برای همیشه قفل کند؛ از اپراتور بپرسید.
+- **اندروید**: **Find Hub** (نام قبلی: Find My Device) و **Theft Detection Lock** را فعال کنید؛ دومی اگر گوشی تشخیص دهد کسی آن را قاپیده و می‌دود، صفحه را قفل می‌کند. برخی محافظت‌های ضدسرقت به اندروید ۱۰ یا بالاتر و برخی به اندروید ۱۵ یا بالاتر نیاز دارند. این‌ها در گوشی‌های Android Go، تبلت و ساعت در دسترس نیستند. بقیه‌ی قابلیت‌ها و روش استفاده را در [دستگاه گم‌شده یا دزدیده‌شده](lost-or-stolen-device.fa.md) ببینید.
+- **پین سیم‌کارت (SIM PIN)**: روی سیم‌کارت پین بگذارید تا سارق نتواند سیم‌کارت شما را در گوشی دیگری برای تماس، اینترنت یا شماره‌تان به کار ببرد. اپل می‌گوید پین پیش‌فرض اپراتور را حدس نزنید: آن را در صفحه‌ی پشتیبانی اپراتور یا مدارک سیم‌کارت پیدا کنید یا از اپراتور بپرسید.
+
+> [!warning] اگر فرد نزدیکی گوشی شما را کنترل می‌کند
+> Find My، Find Hub و گروه‌های اشتراک خانوادگی، محل گوشی را به هر کسی که بتواند وارد حساب شود یا عضو گروه باشد هم نشان می‌دهند. پیش از تغییر تنظیمات، قطع اشتراک یا حذف دستگاه، [وقتی فرد نزدیکی شما را می‌پاید](someone-close-to-you.fa.md) را بخوانید: تغییر ناگهانی ممکن است دیده شود.
 
 ### ۴. اتصالات بی‌سیم و ردیابی را جمع‌وجور کنید
 
 - وقتی به **وای‌فای و بلوتوث** نیاز ندارید خاموششان کنید: به گفته‌ی EFF این کار جلوی ردیابی با دستگاه‌هایی را می‌گیرد که شناسه‌های بی‌سیم گوشی شما را در نزدیکی ثبت می‌کنند. در اندروید، اگر گزینه‌اش هست شناسه‌ی تبلیغاتی (Advertising ID) را حذف کنید (وگرنه تبلیغات شخصی‌سازی‌شده را خاموش و شناسه را بازنشانی کنید).
+- در خانه روتر را هم امن کنید ([وای‌فای و روتر](wifi-and-routers.fa.md)). پیش از فروختن، بخشیدن یا تعمیر گوشی، [فروش یا تعمیر دستگاه](selling-or-repairing-a-device.fa.md) را دنبال کنید؛ اپل می‌گوید اول Stolen Device Protection را خاموش کنید.
 - اگر [مدل تهدید](threat-modelling.fa.md) شما اقتضا می‌کند، سیستم سخت‌گیرانه‌تری را بررسی کنید: Privacy Guides اگر گوشی Google Pixel دارید GrapheneOS را پیشنهاد می‌کند؛ Pixel تنها گوشی‌ای است که فعلاً شرایط سخت‌افزاری آن را دارد.
 
 ## این کارها جلوی چه چیزی را نمی‌گیرند
 
 - **سرقت گوشی وقتی رمزتان را دیده‌اند**: اگر کسی پیش از دزدیدن گوشی پین شما را از روی شانه ببیند، قفل صفحه به‌تنهایی کافی نیست (مگر قابلیت‌هایی مثل Stolen Device Protection تغییر رمزهای اصلی را محدود کرده باشد).
 - **[جاسوس‌افزاری](spyware.fa.md) که از حفره‌های امنیتی سوءاستفاده می‌کند، یا گوشی‌های قدیمی بی‌وصله**: اگر سازنده‌ی گوشی دیگر به‌روزرسانی امنیتی نمی‌دهد، هیچ تنظیمی نمی‌تواند حفره‌های باقی‌مانده را ببندد.
-- **ردیابی توسط شبکه‌ی مخابراتی**: تا وقتی گوشی روشن و وصل است، شبکه‌ی موبایل می‌تواند موقعیتش را حساب کند؛ به گفته‌ی EFF راهی برای پنهان شدن از آن نیست و خاموش کردن GPS یا وای‌فای آن را تغییر نمی‌دهد ([ردیاب‌ها و موقعیت مکانی](trackers-and-location.fa.md)).
+- **ردیابی توسط شبکه‌ی مخابراتی**: تا وقتی گوشی روشن و وصل است، شبکه‌ی موبایل می‌تواند موقعیتش را حساب کند؛ به گفته‌ی EFF تا وقتی گوشی روشن است و به شبکه‌ی اپراتور سیگنال می‌فرستد راهی برای پنهان شدن از آن نیست، و دولت می‌تواند اپراتور را وادار کند این داده‌های موقعیت را تحویل دهد ([ردیاب‌ها و موقعیت مکانی](trackers-and-location.fa.md)).
 
 ## اگر پیش آمده است
 
 اگر مشکوک هستید گوشی به برنامه‌ی مخرب آلوده شده یا دزدیده شده است:
 
 1. اگر گم شده یا سرقت شده، بلافاصله طبق صفحه‌ی [دستگاه گم‌شده یا دزدیده‌شده](lost-or-stolen-device.fa.md) عمل کنید.
-2. اگر برنامه‌ی ناشناس یا درخواست مجوز غیرمنتظره دیدید، برنامه‌هایی را که نمی‌شناسید پاک کنید، ببینید کدام برنامه چه مجوزهایی دارد و نشست‌های باز حساب‌ها را بررسی کنید.
-3. اگر تردید همچنان باقی بود، از فایل‌های مهم خود پشتیبان بگیرید (نه از برنامه‌ها)، گوشی را به تنظیمات کارخانه برگردانید و نرم‌افزارها را دوباره فقط از منبع رسمی نصب کنید.
+2. پیش از پاک کردن هر چیزی، اگر گمان می‌کنید شریک زندگی، عضو خانواده یا مأموران برنامه‌ی پایش نصب کرده‌اند، اول [وقتی فرد نزدیکی شما را می‌پاید](someone-close-to-you.fa.md) یا [جاسوس‌افزار](spyware.fa.md) را بخوانید: پاک کردنش ممکن است او را خبردار کند و مدرک را از بین ببرد.
+3. اگر برنامه‌ی ناشناس یا درخواست مجوز غیرمنتظره دیدید، برنامه‌هایی را که نمی‌شناسید پاک کنید، ببینید کدام برنامه چه مجوزهایی دارد و نشست‌های باز حساب‌ها را بررسی کنید.
+4. اگر تردید همچنان باقی بود، از فایل‌های مهم خود پشتیبان بگیرید (نه از برنامه‌ها)، گوشی را به تنظیمات کارخانه برگردانید و نرم‌افزارها را دوباره فقط از منبع رسمی نصب کنید.
 
 ## منابع
 
-- [پشتیبانی Apple — About Stolen Device Protection for iPhone](https://support.apple.com/en-us/120340) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — About Lockdown Mode](https://support.apple.com/en-us/105120) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — Use a SIM PIN for your iPhone or iPad](https://support.apple.com/en-us/118228) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — Change notification settings on iPhone](https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/ios) (بررسی‌شده در 2026-12-08)
-- [پشتیبانی Apple — Turn on Lock Screen features on iPhone](https://support.apple.com/guide/iphone/turn-on-lock-screen-features-iph9a2a69136/ios) (بررسی‌شده در 2026-12-08)
-- [راهنمای Android — Protect your personal data against theft](https://support.google.com/android/answer/15146908) (بررسی‌شده در 2026-12-08)
-- [راهنمای Android — Change app permissions on your Android phone](https://support.google.com/android/answer/6270602) (بررسی‌شده در 2026-12-08)
-- [راهنمای Android — Improve device security with Advanced Protection for Android](https://support.google.com/android/answer/16339980) (بررسی‌شده در 2026-12-08)
-- [راهنمای Google Play — Use Google Play Protect to help keep your apps safe & your data private](https://support.google.com/googleplay/answer/2812853) (بررسی‌شده در 2026-12-08)
-- [Privacy Guides — Android Overview](https://www.privacyguides.org/en/os/android-overview/) (بررسی‌شده در 2026-12-08)
-- [Privacy Guides — Obtaining Applications](https://www.privacyguides.org/en/android/obtaining-apps/) (بررسی‌شده در 2026-12-08)
-- [Privacy Guides — The Best Android Operating Systems](https://www.privacyguides.org/en/android/distributions/) (بررسی‌شده در 2026-12-08)
-- [بنیاد مرزهای الکترونیکی (EFF) — The Problem with Mobile Phones](https://ssd.eff.org/module/problem-mobile-phones) (بررسی‌شده در 2026-12-08)
+- [پشتیبانی Apple — About Stolen Device Protection for iPhone](https://support.apple.com/en-us/120340) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — About Lockdown Mode](https://support.apple.com/en-us/105120) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — Use a SIM PIN for your iPhone or iPad](https://support.apple.com/en-us/118228) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — Change notification settings on iPhone](https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/ios) (بررسی‌شده در 2026-12-19)
+- [پشتیبانی Apple — Turn on Lock Screen features on iPhone](https://support.apple.com/guide/iphone/turn-on-lock-screen-features-iph9a2a69136/ios) (بررسی‌شده در 2026-12-19)
+- [راهنمای Android — Protect your personal data against theft](https://support.google.com/android/answer/15146908) (بررسی‌شده در 2026-12-19)
+- [راهنمای Android — Control notifications on Android](https://support.google.com/android/answer/9079661) (بررسی‌شده در 2026-12-19)
+- [راهنمای Android — Change app permissions on your Android phone](https://support.google.com/android/answer/6270602) (بررسی‌شده در 2026-12-19)
+- [راهنمای Android — Improve device security with Advanced Protection for Android](https://support.google.com/android/answer/16339980) (بررسی‌شده در 2026-12-19)
+- [راهنمای Google Play — Use Google Play Protect to help keep your apps safe & your data private](https://support.google.com/googleplay/answer/2812853) (بررسی‌شده در 2026-12-19)
+- [Privacy Guides — Android Overview](https://www.privacyguides.org/en/os/android-overview/) (بررسی‌شده در 2026-12-19)
+- [Privacy Guides — Obtaining Applications](https://www.privacyguides.org/en/android/obtaining-apps/) (بررسی‌شده در 2026-12-19)
+- [Privacy Guides — The Best Android Operating Systems](https://www.privacyguides.org/en/android/distributions/) (بررسی‌شده در 2026-12-19)
+- [بنیاد مرزهای الکترونیکی (EFF) — The Problem with Mobile Phones](https://ssd.eff.org/module/problem-mobile-phones) (بررسی‌شده در 2026-12-19)

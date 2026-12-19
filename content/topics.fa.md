@@ -13,7 +13,9 @@ description: همه‌ی موضوع‌های راهنما، دسته‌بندی�
 - [ورود دومرحله‌ای](two-step-sign-in.fa.md)
 - [کلیدهای عبور (Passkeys)](passkeys.fa.md)
 - [بازیابی حساب](account-recovery.fa.md)
+- [محافظت از حساب ایمیل](email-security.fa.md)
 - [نشت داده‌ها](data-breaches.fa.md)
+- [حریم خصوصی در شبکه‌های اجتماعی](social-media-privacy.fa.md)
 
 ## دستگاه‌ها
 
@@ -23,6 +25,8 @@ description: همه‌ی موضوع‌های راهنما، دسته‌بندی�
 - [قفل صفحه و رمزگذاری](screen-lock-and-encryption.fa.md)
 - [دستگاه گم‌شده یا دزدیده‌شده](lost-or-stolen-device.fa.md)
 - [پشتیبان‌گیری (بکاپ)](backups.fa.md)
+- [وای‌فای خانه و عمومی](wifi-and-routers.fa.md)
+- [فروش یا تعمیر دستگاه](selling-or-repairing-a-device.fa.md)
 
 ## پیام‌رسانی
 
@@ -37,6 +41,9 @@ description: همه‌ی موضوع‌های راهنما، دسته‌بندی�
 - [جعل هویت و ایجاد فوریت](impersonation-and-urgency.fa.md)
 - [کلاهبرداری عاطفی و سرمایه‌گذاری](investment-and-romance-scams.fa.md)
 - [برنامه‌ها و فایل‌های مخرب](malicious-apps-and-files.fa.md)
+- [کلاهبرداری خرید و مرسوله](shopping-and-delivery-scams.fa.md)
+- [کلاهبرداری کاریابی](job-and-task-scams.fa.md)
+- [اخاذی با تصاویر خصوصی](sextortion.fa.md)
 
 ## نظارت و سانسور
 
@@ -45,9 +52,12 @@ description: همه‌ی موضوع‌های راهنما، دسته‌بندی�
 - [ردیاب‌ها و موقعیت مکانی](trackers-and-location.fa.md)
 - [سانسور و دور زدن فیلترینگ](censorship-and-circumvention.fa.md)
 - [بازرسی دستگاه‌ها و مرزها](device-searches-and-borders.fa.md)
+- [وقتی یک نزدیک به گوشی‌تان دسترسی دارد](someone-close-to-you.fa.md)
+- [قطع اینترنت](internet-shutdowns.fa.md)
 
 ## هم‌رسانی امن
 
 - [متادیتای عکس و فایل](photo-metadata.fa.md)
 - [هم‌رسانی امن](sharing-safely.fa.md)
 - [داکسینگ (افشای اطلاعات شخصی)](doxxing.fa.md)
+- [چت‌بات‌های هوش مصنوعی](ai-chatbots.fa.md)
