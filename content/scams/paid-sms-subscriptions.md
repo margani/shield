@@ -6,7 +6,7 @@ lastChecked: 2026-12-20
 
 ## In short
 
-A text offers a prize draw, a prayer, horoscopes or a "special package" and says to send a number to join for a small fee. Replying can **subscribe you to a paid service that charges your phone credit or bill again and again** (often called a value-added or premium-rate service). **Do not reply**, **check which services are active on your number**, **cancel the ones you did not mean to join**, and ask for your money back.
+A text offers a prize draw, a prayer or a "special package" and says to send a number to join for a small fee. Replying can **subscribe you to a paid service that charges your phone credit or bill again and again** (often called a value-added or premium-rate service). **Do not reply**, **check which services are active on your number**, **cancel the ones you did not mean to join**, and ask for your money back.
 
 ## Why it matters
 
@@ -33,7 +33,7 @@ In Iran (these codes and numbers are for Iranian operators only and will not wor
 4. Check again a day or two later.
 5. Repeat for every SIM you own, and for your family's phones if they ask for help.
 
-In other countries, ask your mobile operator how to stop premium-rate charges and whether it can block them altogether. In the UK, Ofcom says to text `STOP ALL` to the number the service gives.
+In other countries, ask your mobile operator how to stop premium-rate charges; it may also be able to block them. In the UK, Ofcom says to text `STOP ALL` to the number the service gives.
 
 ### If it will not cancel
 
@@ -53,6 +53,7 @@ The company behind a paid service charges you through the operator, so it is wor
 
 ## What this does not protect against
 
+- You may not find out who is behind a service: the text may name nobody, and the lookups above may not tell you.
 - Cancelling does not by itself return money already taken, and a complaint does not promise a refund.
 - Blocking the sender's number may not stop the charge.
 - Stopping one service does not stop new invitations, or a service on another SIM.
