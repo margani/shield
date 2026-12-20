@@ -1,6 +1,6 @@
 # Separ
 
-https://shield.whosane.dev (the repository is called `shield`)
+https://separ.app (the repository is called `shield`)
 
 A free, open-source, bilingual (English and Persian) site that teaches digital
 security and privacy to ordinary people: accounts, devices, messages, identity,

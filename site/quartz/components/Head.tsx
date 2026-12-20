@@ -30,6 +30,11 @@ export default (() => {
     const socialUrl =
       fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug!)
 
+    // Search engines need one address per page and to be told that the two languages are twins.
+    const address = (slug: string) => new URL(slug.replace(/(^|\/)index$/, ""), url).href
+    const en = fileData.slug!.replace(/\.fa$/, "")
+    const twins = ctx.allSlugs.includes(en as FullSlug) && ctx.allSlugs.includes(`${en}.fa` as FullSlug)
+
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some((e) => e.name === "CustomOgImages")
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
 
@@ -85,6 +90,18 @@ export default (() => {
           </>
         )}
 
+        {cfg.baseUrl && fileData.slug !== "404" && (
+          <>
+            <link rel="canonical" href={address(fileData.slug!)} />
+            {twins && (
+              <>
+                <link rel="alternate" hrefLang="en" href={address(en)} />
+                <link rel="alternate" hrefLang="fa" href={address(`${en}.fa`)} />
+                <link rel="alternate" hrefLang="x-default" href={address(en)} />
+              </>
+            )}
+          </>
+        )}
         <link rel="icon" href={iconPath} />
         {/* Installable app. */}
         <link rel="manifest" href="/static/manifest.webmanifest" />

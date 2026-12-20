@@ -117,4 +117,9 @@ ${robots}
   Cache-Control: no-cache
 `,
 )
+const host = readFileSync(join(publicDir, "..", "quartz.config.yaml"), "utf8").match(/^\s*baseUrl:\s*(\S+)/m)[1]
+writeFileSync(join(publicDir, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: https://${host}/sitemap.xml\n`)
+// The sitemap names folder pages with a trailing slash, which this site redirects away.
+const sitemap = join(publicDir, "sitemap.xml")
+writeFileSync(sitemap, readFileSync(sitemap, "utf8").replace(/\/<\/loc>/g, "</loc>"))
 console.log(`postbuild: ${files.length} files, cache ${cacheKey}, commit ${commit}`)
