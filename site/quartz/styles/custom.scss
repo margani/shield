@@ -560,6 +560,8 @@ article blockquote.callout[data-callout="warning"] .callout-title-inner > p { co
 .lvl.lvl-head { display: flex; margin: 0 0 0.5rem; }
 .lvl-filter {
   display: flex; flex-direction: column; gap: 0.4rem; margin: 1rem 0;
+  column-span: all; // All topics is laid out in columns
+  .lvl-why { font-size: 0.85rem; align-self: flex-start; }
   .lvl-group { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
   .lvl-name { min-width: 5.5rem; font-size: 0.85rem; color: var(--darkgray); }
   button {

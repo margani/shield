@@ -11,8 +11,8 @@ const levels = Object.fromEntries(
 
 export const topicLevelsScript = `(function(){
 var L=${JSON.stringify(levels)};
-var T={en:{n:["Difficulty","Importance"],v:[["Easy","Medium","Hard"],["Useful","Important","Critical"]],all:"All",none:"No topic here matches both."},
-fa:{n:["سختی","اهمیت"],v:[["آسان","متوسط","سخت"],["مفید","مهم","حیاتی"]],all:"همه",none:"موضوعی با هر دو شرط اینجا نیست."}};
+var T={en:{n:["Difficulty","Importance"],v:[["Easy","Medium","Hard"],["Useful","Important","Critical"]],all:"All",why:"What do these mean?",to:"/about/index#how-topics-are-rated",none:"No topic here matches both."},
+fa:{n:["سختی","اهمیت"],v:[["آسان","متوسط","سخت"],["مفید","مهم","حیاتی"]],all:"همه",why:"این برچسب‌ها یعنی چه؟",to:"/about/index.fa#موضوعها-چطور-سطحبندی-میشوند",none:"موضوعی با هر دو شرط اینجا نیست."}};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function badges(lv,t){var box=el("span","lvl");lv.forEach(function(n,k){
   var b=el("span","lvl-"+(k?"i":"d")+" lvl-"+n,t.v[k][n-1]);b.title=t.n[k]+": "+t.v[k][n-1];box.appendChild(b)});return box}
@@ -46,6 +46,7 @@ function render(){
       b.addEventListener("click",function(){pick[k]=n;g.querySelectorAll("button").forEach(function(o){o.setAttribute("aria-pressed",String(o===b))});apply()});
       g.appendChild(b)});
     bar.appendChild(g)});
+  var why=el("a","internal lvl-why",t.why);why.href=t.to;bar.appendChild(why);
   var at=rows[0].li.parentElement;if(at.previousElementSibling&&at.previousElementSibling.tagName==="H2")at=at.previousElementSibling;
   at.parentElement.insertBefore(bar,at);bar.insertAdjacentElement("afterend",none)}
 render();document.addEventListener("nav",render)})()`

@@ -2,7 +2,7 @@
   "levels": {
     "threat-modelling": [2, 2],
     "passwords": [2, 3],
-    "two-step-sign-in": [1, 3],
+    "two-step-sign-in": [2, 3],
     "passkeys": [2, 2],
     "account-recovery": [1, 3],
     "data-breaches": [1, 2],
@@ -13,7 +13,7 @@
     "software-updates": [1, 3],
     "screen-lock-and-encryption": [1, 3],
     "lost-or-stolen-device": [2, 2],
-    "backups": [2, 3],
+    "backups": [2, 2],
     "wifi-and-routers": [2, 1],
     "selling-or-repairing-a-device": [2, 1],
     "end-to-end-encryption": [2, 2],
