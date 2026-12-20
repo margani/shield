@@ -10,7 +10,7 @@ A text offers a prize draw, a prayer or a "special package" and says to send a n
 
 ## Why it matters
 
-One charge is small enough to ignore, which is why it can go unnoticed for months. The sender may use a short number that looks much like any official one, so the number alone tells you nothing. A prize you did not enter for, or a blessing for a fee, is a reason to doubt the whole message.
+One charge is small enough to ignore, which is why it can go unnoticed for months. The sender may use a short number that looks much like any official one, so the number alone tells you nothing. Advertising texts with the same shape offer things like a hair-loss cure, early retirement or an exam-success package and ask you to send `1` or `5`. Not all of them start a charge, but the text may not tell you which do. A prize you did not enter for, or a blessing for a fee, is a reason to doubt the whole message.
 
 ## What to do
 
