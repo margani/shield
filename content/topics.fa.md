@@ -38,6 +38,7 @@ description: همه‌ی موضوع‌های راهنما، دسته‌بندی�
 
 - [فیشینگ (صفحه‌ها و پیام‌های جعلی)](phishing.fa.md)
 - [تعویض سیم‌کارت و کلاهبرداری تلفنی](sim-swap-and-phone-fraud.fa.md)
+- [عضویت پولی با پیامک](paid-sms-subscriptions.fa.md)
 - [جعل هویت و ایجاد فوریت](impersonation-and-urgency.fa.md)
 - [کلاهبرداری عاطفی و سرمایه‌گذاری](investment-and-romance-scams.fa.md)
 - [برنامه‌ها و فایل‌های مخرب](malicious-apps-and-files.fa.md)
