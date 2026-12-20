@@ -65,8 +65,16 @@ for (const [name, viewport] of [
       workers: (await navigator.serviceWorker.getRegistrations()).length,
       links: [...document.querySelectorAll("a[href]")].map((a) => a.href),
       title: document.querySelector("h1")?.textContent ?? "",
+      seo: [...document.querySelectorAll('link[rel="canonical"], link[rel="alternate"][hreflang]')].map(
+        (l) => `${l.getAttribute("hreflang") ?? "canonical"} ${decodeURIComponent(new URL(l.getAttribute("href")).pathname)}`,
+      ),
     }))
     const fa = at.endsWith(".fa")
+    // Both twins must name each other, at the address each is served from.
+    const clean = (p) => p.replace(/\/index$/, "") || "/"
+    const en = at === "/" ? "/index" : at.replace(/\.fa$/, "")
+    const want = [`canonical ${clean(at)}`, `en ${clean(en)}`, `fa ${clean(en + ".fa")}`, `x-default ${clean(en)}`]
+    if (s.seo.join("|") !== want.join("|")) fails.push(`${name} ${at}: canonical/hreflang ${s.seo.join(", ") || "missing"}`)
     if (s.lang !== (fa ? "fa" : "en") || s.dir !== (fa ? "rtl" : "ltr")) fails.push(`${name} ${at}: lang=${s.lang} dir=${s.dir}`)
     // In right-to-left text an unisolated command shows reordered: "/obfs4" read as "obfs4/".
     const rtlCode = await page.$$eval("article code", (all) =>
@@ -84,6 +92,15 @@ for (const [name, viewport] of [
   await context.close()
 }
 
+const robotsTxt = await (await fetch(base + "/robots.txt")).text()
+if (!robotsTxt.includes("/sitemap.xml")) fails.push("robots.txt does not name the sitemap")
+// A sitemap address that redirects sends a search engine round the houses.
+const listed = [...(await (await fetch(base + "/sitemap.xml")).text()).matchAll(/<loc>([^<]+)<\/loc>/g)]
+if (!listed.length) fails.push("sitemap.xml lists nothing")
+for (const [, loc] of listed) {
+  const r = await fetch(base + new URL(loc).pathname, { redirect: "manual" })
+  if (r.status !== 200) fails.push(`sitemap: ${loc} answers ${r.status}`)
+}
 for (const l of links) {
   const r = await fetch(l)
   if (!r.ok) fails.push(`dead link ${l} (${r.status})`)

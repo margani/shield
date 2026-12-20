@@ -8,7 +8,7 @@ configuration:
   enablePopovers: true
   analytics: null
   locale: en-US
-  baseUrl: shield.whosane.dev
+  baseUrl: separ.app
   ignorePatterns:
     - private
     - templates
