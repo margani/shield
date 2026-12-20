@@ -26,14 +26,13 @@ export default (() => {
     const baseDir = fileData.slug === "404" ? path : pathToRoot(fileData.slug!)
     const iconPath = joinSegments(baseDir, "static/icon.png")
 
-    // Url of current page
-    const socialUrl =
-      fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug!)
-
     // Search engines need one address per page and to be told that the two languages are twins.
     const address = (slug: string) => new URL(slug.replace(/(^|\/)index$/, ""), url).href
     const en = fileData.slug!.replace(/\.fa$/, "")
     const twins = ctx.allSlugs.includes(en as FullSlug) && ctx.allSlugs.includes(`${en}.fa` as FullSlug)
+
+    // Url of current page
+    const socialUrl = fileData.slug === "404" ? url.toString() : address(fileData.slug!)
 
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some((e) => e.name === "CustomOgImages")
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`

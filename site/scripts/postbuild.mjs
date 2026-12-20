@@ -122,4 +122,6 @@ writeFileSync(join(publicDir, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: 
 // The sitemap names folder pages with a trailing slash, which this site redirects away.
 const sitemap = join(publicDir, "sitemap.xml")
 writeFileSync(sitemap, readFileSync(sitemap, "utf8").replace(/\/<\/loc>/g, "</loc>"))
+const feed = join(publicDir, "index.xml")
+writeFileSync(feed, readFileSync(feed, "utf8").replace(/\/<\/(link|guid)>/g, "</$1>"))
 console.log(`postbuild: ${files.length} files, cache ${cacheKey}, commit ${commit}`)
