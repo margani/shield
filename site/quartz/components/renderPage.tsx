@@ -1,4 +1,5 @@
 import { learningPathsScript } from "./learningPaths"
+import { topicLevelsScript } from "./topicLevels"
 import { render } from "preact-render-to-string"
 import { QuartzComponent, QuartzComponentProps } from "./types"
 import BodyConstructor from "./Body"
@@ -411,6 +412,7 @@ export function renderPage(
         </div>
         <script dangerouslySetInnerHTML={{ __html: autoDirScript }} />
         <script dangerouslySetInnerHTML={{ __html: learningPathsScript }} />
+        <script dangerouslySetInnerHTML={{ __html: topicLevelsScript }} />
         <script src="/static/offline.js" defer />
         <script src="/static/lang.js" defer />
         <script src="/static/reader.js" defer />

@@ -543,3 +543,31 @@ html[lang="fa"] article ol { list-style-type: persian; }
 
 article blockquote.callout[data-callout="warning"] .callout-title-inner > p { color: #8a4b00; }
 :root[saved-theme="dark"] article blockquote.callout[data-callout="warning"] .callout-title-inner > p { color: #f0c27b; }
+
+// Topic levels (#35)
+.lvl {
+  display: inline-flex; flex-wrap: wrap; gap: 0.3rem; margin-inline-start: 0.5rem; vertical-align: middle;
+  > span {
+    font-size: 0.72rem; line-height: 1.5; padding: 0 0.45rem; border-radius: 999px; white-space: nowrap;
+    border: 1px solid var(--lightgray); color: var(--darkgray); font-weight: 400;
+  }
+  > .lvl-d::before { content: "●○○ "; letter-spacing: -0.05em; }
+  > .lvl-d.lvl-2::before { content: "●●○ "; }
+  > .lvl-d.lvl-3::before { content: "●●● "; }
+  > .lvl-i.lvl-2 { border-color: var(--secondary); }
+  > .lvl-i.lvl-3 { background: var(--secondary); border-color: var(--secondary); color: var(--light); }
+}
+.lvl.lvl-head { display: flex; margin: 0 0 0.5rem; }
+.lvl-filter {
+  display: flex; flex-direction: column; gap: 0.4rem; margin: 1rem 0;
+  column-span: all; // All topics is laid out in columns
+  .lvl-why { font-size: 0.85rem; align-self: flex-start; }
+  .lvl-group { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
+  .lvl-name { min-width: 5.5rem; font-size: 0.85rem; color: var(--darkgray); }
+  button {
+    font: inherit; font-size: 0.85rem; cursor: pointer; color: var(--dark); background: var(--light);
+    border: 1px solid var(--lightgray); border-radius: 999px; padding: 0.2rem 0.7rem;
+    &:hover { border-color: var(--secondary); }
+    &[aria-pressed="true"] { background: var(--secondary); border-color: var(--secondary); color: var(--light); }
+  }
+}
