@@ -60,6 +60,18 @@ for (const [name, [change, message]] of Object.entries(bad))
     assert.equal(r.status, 1)
     assert.match(r.stderr, message)
   })
+test("fails on a topic without both levels or with one out of range", () => {
+  const list = JSON.parse(readFileSync(join(dirname(script), "topics.json"), "utf8"))
+  for (const level of [undefined, [1], [1, 4]]) {
+    const dir = mkdtempSync(join(tmpdir(), "separ-topics-"))
+    const file = join(dir, "topics.json")
+    writeFileSync(file, JSON.stringify({ ...list, levels: { ...list.levels, passwords: level } }))
+    const r = run((f) => f, [`--topics=${file}`])
+    rmSync(dir, { recursive: true })
+    assert.equal(r.status, 1, JSON.stringify(level))
+    assert.match(r.stderr, /passwords: needs levels/)
+  }
+})
 test("--complete fails while topics are missing", () => assert.equal(run((f) => f, ["--complete"]).status, 1))
 test("exits 2 with nothing to audit", () => assert.equal(run(() => ({})).status, 2))
 

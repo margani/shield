@@ -397,6 +397,53 @@ for (const [width, height] of [[1280, 800], [390, 844]]) {
   }
 }
 
+// Topic levels (#35): every listed topic is labelled and the filter shows exactly what it says.
+{
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 } })
+  const page = await context.newPage()
+  watch(context, () => "levels")
+  page.on("pageerror", (e) => fails.push(`levels: script error ${e.message}`))
+  try {
+    const data = JSON.parse(readFileSync(join(publicDir, "..", "scripts", "topics.json"), "utf8"))
+    const total = data.sections.flatMap((s) => s.topics).length
+    const critical = data.sections.flatMap((s) => s.topics).filter((t) => data.levels[t][1] === 3).length
+    for (const [suffix, i] of [["", 1], [".fa", 1]]) {
+      await page.goto(`${base}/topics${suffix}`, { waitUntil: "load" })
+      const items = page.locator("article li:visible")
+      await page.locator(".lvl-filter").waitFor()
+      const labelled = await page.locator("article li .lvl").count()
+      if (labelled !== total) fails.push(`levels topics${suffix}: ${labelled} labelled of ${total}`)
+      await page.locator(".lvl-group").nth(i).locator("button").nth(3).click()
+      const shown = await items.count()
+      const wrong = await page.locator("article li:visible .lvl-i:not(.lvl-3)").count()
+      if (shown !== critical || wrong) fails.push(`levels topics${suffix}: critical shows ${shown} of ${critical}, ${wrong} wrong`)
+      await page.locator(".lvl-group").nth(i).locator("button").first().click()
+      if ((await items.count()) !== total) fails.push(`levels topics${suffix}: All does not bring everything back`)
+    }
+    // Reached by an in-site move, and on the topic itself.
+    // Section indexes are built by another page type: the first version labelled nothing there.
+    for (const s of data.sections) {
+      for (const suffix of ["", ".fa"]) {
+        await page.goto(`${base}/${s.id}/index${suffix}`, { waitUntil: "load" })
+        await page.waitForTimeout(200)
+        const n = await page.locator("article li .lvl").count()
+        if (n !== s.topics.length) fails.push(`levels ${s.id}/index${suffix}: ${n} labelled of ${s.topics.length}`)
+      }
+    }
+    await page.goto(`${base}/scams/index`, { waitUntil: "load" })
+    await page.locator("article li a.internal").first().click()
+    await page.locator(".lvl-head").waitFor()
+    if ((await page.locator(".lvl-filter").count()) !== 0) fails.push("levels: a filter on a topic page")
+    const keys = await page.evaluate(() => [...Object.keys(localStorage), ...Object.keys(sessionStorage)])
+    const extra = keys.filter((k) => !ALLOWED.includes(k))
+    if (extra.length) fails.push(`levels: stored ${extra}`)
+  } catch (e) {
+    fails.push(`levels: ${e.message.split("\n")[0]}`)
+  }
+  checked++
+  await context.close()
+}
+
 // Offline copy: stored on request, readable offline, gone after removal.
 {
   const context = await browser.newContext()
@@ -429,7 +476,7 @@ for (const [width, height] of [[1280, 800], [390, 844]]) {
 await browser.close()
 
 console.log(`audit-site: ${pages.length} pages, ${checked} checks run, ${links.size} internal links`)
-if (checked !== pages.length * 2 + 13) fails.push("audit did not finish")
+if (checked !== pages.length * 2 + 14) fails.push("audit did not finish")
 if (fails.length) {
   console.error([...new Set(fails)].map((f) => "FAIL " + f).join("\n"))
   process.exit(1)

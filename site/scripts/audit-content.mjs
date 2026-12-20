@@ -10,7 +10,9 @@ const here = dirname(fileURLToPath(import.meta.url))
 const args = process.argv.slice(2)
 const complete = args.includes("--complete")
 const root = resolve(args.find((a) => !a.startsWith("--")) ?? join(here, "../../content"))
-const topics = JSON.parse(readFileSync(join(here, "topics.json"), "utf8"))
+// --topics lets the test hand in a list with a fault in it.
+const topicsFile = args.find((a) => a.startsWith("--topics="))?.slice(9) ?? join(here, "topics.json")
+const topics = JSON.parse(readFileSync(topicsFile, "utf8"))
 
 export const HEADINGS = {
   en: [
@@ -168,6 +170,18 @@ for (const section of topics.sections) {
     }
   }
 }
+
+// The reading lists label and filter topics by these: an unrated one would vanish under any filter.
+const rated = Object.keys(topics.levels ?? {})
+const listed = topics.sections.flatMap((s) => s.topics)
+for (const name of listed) {
+  const level = topics.levels?.[name]
+  check(
+    Array.isArray(level) && level.length === 2 && level.every((n) => [1, 2, 3].includes(n)),
+    `${name}: needs levels [difficulty, importance], each 1 to 3, in topics.json`,
+  )
+}
+for (const name of rated) check(listed.includes(name), `${name}: rated in topics.json but not a topic`)
 
 const missing = [...known].filter((s) => !files.includes(`${s}.md`))
 if (complete) for (const s of missing) check(false, `${s}: not written yet`)
