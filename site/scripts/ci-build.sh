@@ -8,4 +8,5 @@ if [ "$(git rev-parse --is-shallow-repository)" = true ]; then
 fi
 npm test
 npm run check
-npm run build:site
+# The owner made the site public on 2026-12-20: search engines may index it, no draft note.
+SEPAR_RELEASE=1 npm run build:site

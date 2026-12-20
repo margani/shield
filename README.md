@@ -36,7 +36,8 @@ npm run audit:site -- http://127.0.0.1:8787   # in another terminal
 ```
 
 The browser audit needs Chromium once: `npx playwright install chromium`.
-Pages are marked as drafts and `noindex` unless built with `SEPAR_RELEASE=1`.
+Pages are marked as drafts and `noindex` unless built with `SEPAR_RELEASE=1`, as the production
+build (`site/scripts/ci-build.sh`) is.
 
 ## Credits
 
