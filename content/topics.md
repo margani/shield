@@ -38,6 +38,7 @@ description: Every topic in the guide, grouped by subject.
 
 - [Phishing](phishing.md)
 - [SIM swap and phone fraud](sim-swap-and-phone-fraud.md)
+- [Paid SMS subscriptions](paid-sms-subscriptions.md)
 - [Impersonation and urgency](impersonation-and-urgency.md)
 - [Investment and romance scams](investment-and-romance-scams.md)
 - [Malicious apps and files](malicious-apps-and-files.md)
