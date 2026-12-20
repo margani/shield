@@ -52,7 +52,7 @@ If you run a website, look up your domain with ICANN's Registration Data Lookup 
 
 ## What this does not protect against
 
-- **Large leaks**: you cannot remove data that leaks from a bank or other institution. In 2024 CyberScoop reported that a group called IRLeaks claimed to hold complete details of several million Iranian bank customers, including account numbers, names, dates of birth and addresses. The post was later deleted and the real impact is unclear.
+- **Large leaks**: you cannot remove data that leaks from a bank or other institution. In 2024 CyberScoop reported that a group called IRLeaks claimed to hold complete details of several million Iranian bank customers, including account numbers, names, dates of birth and addresses. The post was later deleted and the real impact is unclear. Phone companies lose data too: in July 2024 AT&T said hackers had obtained six months of call and text records, including the phone numbers contacted, for "nearly all" its customers.
 - **Public records**: brokers keep collecting them, so removed information can come back.
 - **People who know you offline**: coworkers, neighbours or ex-partners already know things.
 - **Delays**: removals take time and do not reach copies saved elsewhere.
@@ -79,3 +79,4 @@ If you run a website, look up your domain with ICANN's Registration Data Lookup 
 - [WIPO — Q&A: domain name registrant data and the UDRP](https://www.wipo.int/amc/en/domains/gdpr/) (checked 2026-12-19)
 - [US Federal Trade Commission — SIM swap scams: how to protect yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-19)
 - [CyberScoop — Major Iranian IT vendor paying large ransom to resolve recent cyberattack](https://cyberscoop.com/iranian-it-vendor-ransom-cyberattack-banks/) (checked 2026-12-19)
+- [CyberScoop — Phone, text message records of 'nearly all' AT&T customers stolen](https://cyberscoop.com/att-data-breach-snowflake/) (checked 2026-12-20)
