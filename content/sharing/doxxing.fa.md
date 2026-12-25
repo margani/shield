@@ -1,7 +1,7 @@
 ---
 title: داکسینگ (افشای اطلاعات شخصی)
 description: داکسینگ چیست، چطور اطلاعات شخصی از حساب‌های قدیمی و دلالان داده کنار هم چیده می‌شوند، و پیش و پس از آن چه باید قفل کرد.
-lastChecked: 2026-12-19
+lastChecked: 2026-12-25
 ---
 
 ## خلاصه
@@ -26,7 +26,7 @@ lastChecked: 2026-12-19
 
 ### ۳. درخواست حذف بدهید
 
-- **دلالان داده و سایت‌های جستجوی افراد**: بخواهید اطلاعاتتان را حذف کنند و انتظار تکرار داشته باشید. سرویس‌های پولی مثل **EasyOptOuts** و **Optery** بخشی از کار را می‌کنند، اما اشتراک دائمی می‌خواهند و همه‌ی منابع را پوشش نمی‌دهند.
+- **دلالان داده و سایت‌های جستجوی افراد**: بخواهید اطلاعاتتان را حذف کنند و انتظار تکرار داشته باشید. سرویس‌های پولی مثل **EasyOptOuts** و **Optery** بخشی از کار را می‌کنند، اما اشتراک دائمی می‌خواهند و همه‌ی منابع را پوشش نمی‌دهند. راه رایگان هم هست، هرچند این‌ها بیشتر برای داده‌هایی به کار می‌آیند که دست دلالان آمریکایی است. **ساکنان کالیفرنیا** می‌توانند از سرویس ایالتی [DROP](https://privacy.ca.gov/drop/) با یک درخواست از بیش از ۶۰۰ دلال داده‌ی ثبت‌شده بخواهند اطلاعاتشان را حذف کنند؛ دیده شدن نتیجه ممکن است تا ۹۰ روز طول بکشد و سوابق عمومی یا آنچه خودتان مستقیم به یک کسب‌وکار داده‌اید حذف نمی‌شود. دیگران می‌توانند از [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List) استفاده کنند، راهنمایی انگلیسی که داوطلبانه نگهداری می‌شود و بیشتر درباره‌ی آمریکاست. هر راهی را بروید، نتیجه کامل نیست: در پژوهش سال ۲۰۲۴ Consumer Reports، سرویس‌های پولی روی هم در چهار ماه حدود یک‌سوم موارد را حذف کردند (EasyOptOuts و Optery حدود دوسوم) و درخواست دستی حدود ۷۰ درصد را، البته در گروهی کوچک و چهارنفره.
 - **«Results about you» گوگل**: نتایجی را که نشانی، تلفن یا ایمیلتان را نشان می‌دهند پیدا کنید و درخواست حذف بدهید. بعضی امکانات فقط برای بالای ۱۸ سال در برخی بازارها در حال عرضه است. برای یک نتیجه‌ی مشخص هم می‌توانید درخواست دهید؛ زیر ۱۸ سال از فرم کامل حذف استفاده کنند. این نتیجه را **فقط از گوگل** برمی‌دارد: وب‌سایت داده را دارد، موتورهای جستجوی دیگر تغییری نمی‌کنند و گوگل ممکن است نتایج دارای ارزش عمومی، مثل صفحه‌های دولتی یا خبری، را نگه دارد.
 - به گفته‌ی EFF بعضی ایالت‌های آمریکا **برنامه‌ی محرمانگی نشانی** (گاهی با نام «Safe at Home») دارند که برای سوابقی مثل اسناد ملکی و ثبت‌نام رأی‌دهندگان نشانی جایگزین می‌دهد (فقط آمریکا).
 
@@ -69,14 +69,18 @@ lastChecked: 2026-12-19
 
 ## منابع
 
-- [EFF — مدیریت ردپای دیجیتال](https://ssd.eff.org/module/how-to-manage-your-digital-footprint) (بررسی‌شده در 2026-12-19)
-- [EFF — محافظت از خود در شبکه‌های اجتماعی](https://ssd.eff.org/module/protecting-yourself-social-networks) (بررسی‌شده در 2026-12-19)
-- [راهنمای جستجوی Google — حذف اطلاعات شخصی از نتایج](https://support.google.com/websearch/answer/12719076?hl=en) (بررسی‌شده در 2026-12-19)
-- [Signal — پنهان نگه داشتن شماره با نام کاربری](https://signal.org/blog/phone-number-privacy-usernames/) (بررسی‌شده در 2026-12-19)
-- [Telegram — پرسش‌های متداول](https://telegram.org/faq) (بررسی‌شده در 2026-12-19)
-- [Telegram — سیاست حریم خصوصی](https://telegram.org/privacy) (بررسی‌شده در 2026-12-19)
-- [Access Now — خط کمک امنیت دیجیتال](https://www.accessnow.org/help/) (بررسی‌شده در 2026-12-19)
-- [WIPO — داده‌های ثبت‌کننده‌ی دامنه و UDRP](https://www.wipo.int/amc/en/domains/gdpr/) (بررسی‌شده در 2026-12-19)
-- [کمیسیون تجارت فدرال آمریکا (FTC) — کلاهبرداری تعویض سیم‌کارت](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (بررسی‌شده در 2026-12-19)
-- [CyberScoop — باج کلان شرکت ایرانی فناوری اطلاعات](https://cyberscoop.com/iranian-it-vendor-ransom-cyberattack-banks/) (بررسی‌شده در 2026-12-19)
-- [CyberScoop — سرقت سابقه‌ی تماس و پیامک «تقریباً همه‌ی» مشتریان AT&T](https://cyberscoop.com/att-data-breach-snowflake/) (بررسی‌شده در 2026-12-20)
+- [آژانس حفاظت از حریم خصوصی کالیفرنیا — DROP](https://privacy.ca.gov/drop/) (بررسی‌شده در 2026-12-25)
+- [آژانس حفاظت از حریم خصوصی کالیفرنیا — DROP چطور کار می‌کند](https://privacy.ca.gov/drop/how-drop-works/) (بررسی‌شده در 2026-12-25)
+- [Big Ass Data Broker Opt-Out List — فهرست راه‌های درخواست حذف](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List) (بررسی‌شده در 2026-12-25)
+- [Consumer Reports — ارزیابی سرویس‌های حذف اطلاعات از سایت‌های جستجوی افراد (۲۰۲۴)](https://innovation.consumerreports.org/Data-Defense_-Evaluating-People-Search-Site-Removal-Services-.pdf) (بررسی‌شده در 2026-12-25)
+- [EFF — مدیریت ردپای دیجیتال](https://ssd.eff.org/module/how-to-manage-your-digital-footprint) (بررسی‌شده در 2026-12-25)
+- [EFF — محافظت از خود در شبکه‌های اجتماعی](https://ssd.eff.org/module/protecting-yourself-social-networks) (بررسی‌شده در 2026-12-25)
+- [راهنمای جستجوی Google — حذف اطلاعات شخصی از نتایج](https://support.google.com/websearch/answer/12719076?hl=en) (بررسی‌شده در 2026-12-25)
+- [Signal — پنهان نگه داشتن شماره با نام کاربری](https://signal.org/blog/phone-number-privacy-usernames/) (بررسی‌شده در 2026-12-25)
+- [Telegram — پرسش‌های متداول](https://telegram.org/faq) (بررسی‌شده در 2026-12-25)
+- [Telegram — سیاست حریم خصوصی](https://telegram.org/privacy) (بررسی‌شده در 2026-12-25)
+- [Access Now — خط کمک امنیت دیجیتال](https://www.accessnow.org/help/) (بررسی‌شده در 2026-12-25)
+- [WIPO — داده‌های ثبت‌کننده‌ی دامنه و UDRP](https://www.wipo.int/amc/en/domains/gdpr/) (بررسی‌شده در 2026-12-25)
+- [کمیسیون تجارت فدرال آمریکا (FTC) — کلاهبرداری تعویض سیم‌کارت](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (بررسی‌شده در 2026-12-25)
+- [CyberScoop — باج کلان شرکت ایرانی فناوری اطلاعات](https://cyberscoop.com/iranian-it-vendor-ransom-cyberattack-banks/) (بررسی‌شده در 2026-12-25)
+- [CyberScoop — سرقت سابقه‌ی تماس و پیامک «تقریباً همه‌ی» مشتریان AT&T](https://cyberscoop.com/att-data-breach-snowflake/) (بررسی‌شده در 2026-12-25)
