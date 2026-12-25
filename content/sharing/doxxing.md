@@ -1,7 +1,7 @@
 ---
 title: Doxxing
 description: What doxxing is, how personal details are pieced together from old accounts and data brokers, and what to lock down before and after it happens.
-lastChecked: 2026-12-19
+lastChecked: 2026-12-25
 ---
 
 ## In short
@@ -26,7 +26,7 @@ Use a different strong [password](passwords.md) everywhere and turn on [two-step
 
 ### 3. Ask for removals
 
-- **Data brokers and people-search sites**: ask them to remove you, and expect to repeat it. Paid services such as **EasyOptOuts** and **Optery** can do some of this, but need ongoing subscriptions and do not cover every source.
+- **Data brokers and people-search sites**: ask them to remove you, and expect to repeat it. Paid services such as **EasyOptOuts** and **Optery** can do some of this, but need ongoing subscriptions and do not cover every source. You can also do it free. **California residents** can send one request through the state's [DROP](https://privacy.ca.gov/drop/) service to over 600 registered data brokers; a status can take up to 90 days to show, and it does not delete public records or what you gave a business directly. Others can work through the [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List), a volunteer-run guide that is mostly about the US. Whichever you use, results are partial: a 2024 Consumer Reports study, as reported by The Record, found that paid services removed only about a third of listings within four months, and that opting out by hand often failed too.
 - **Google "Results about you"**: find results showing your address, phone or email and ask for removal. Some features are only rolling out to over-18s in certain markets. You can also request removal of a single result; under-18s use the detailed removal form. This removes the result **from Google only**: the website keeps the data, other search engines are not affected, and Google may keep results it considers of public value, such as government or news pages.
 - Some US states offer **address confidentiality programmes**, sometimes called "Safe at Home", which give you a substitute address for records such as property and voting records (US only, per EFF).
 
@@ -69,14 +69,18 @@ If you run a website, look up your domain with ICANN's Registration Data Lookup 
 
 ## Sources
 
-- [EFF Surveillance Self-Defense — How to: Manage Your Digital Footprint](https://ssd.eff.org/module/how-to-manage-your-digital-footprint) (checked 2026-12-19)
-- [EFF Surveillance Self-Defense — Protecting Yourself on Social Networks](https://ssd.eff.org/module/protecting-yourself-social-networks) (checked 2026-12-19)
-- [Google Search Help — Find and remove personal info in Google Search results](https://support.google.com/websearch/answer/12719076?hl=en) (checked 2026-12-19)
-- [Signal Blog — Keep your phone number private with Signal usernames](https://signal.org/blog/phone-number-privacy-usernames/) (checked 2026-12-19)
-- [Telegram FAQ](https://telegram.org/faq) (checked 2026-12-19)
-- [Telegram — Privacy Policy](https://telegram.org/privacy) (checked 2026-12-19)
-- [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-19)
-- [WIPO — Q&A: domain name registrant data and the UDRP](https://www.wipo.int/amc/en/domains/gdpr/) (checked 2026-12-19)
-- [US Federal Trade Commission — SIM swap scams: how to protect yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-19)
-- [CyberScoop — Major Iranian IT vendor paying large ransom to resolve recent cyberattack](https://cyberscoop.com/iranian-it-vendor-ransom-cyberattack-banks/) (checked 2026-12-19)
-- [CyberScoop — Phone, text message records of 'nearly all' AT&T customers stolen](https://cyberscoop.com/att-data-breach-snowflake/) (checked 2026-12-20)
+- [California Privacy Protection Agency — DROP](https://privacy.ca.gov/drop/) (checked 2026-12-25)
+- [California Privacy Protection Agency — How DROP works](https://privacy.ca.gov/drop/how-drop-works/) (checked 2026-12-25)
+- [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List) (checked 2026-12-25)
+- [The Record — Consumer Reports study finds data removal services are often ineffective](https://therecord.media/data-removal-services-mostly-worthless-study) (checked 2026-12-25)
+- [EFF Surveillance Self-Defense — How to: Manage Your Digital Footprint](https://ssd.eff.org/module/how-to-manage-your-digital-footprint) (checked 2026-12-25)
+- [EFF Surveillance Self-Defense — Protecting Yourself on Social Networks](https://ssd.eff.org/module/protecting-yourself-social-networks) (checked 2026-12-25)
+- [Google Search Help — Find and remove personal info in Google Search results](https://support.google.com/websearch/answer/12719076?hl=en) (checked 2026-12-25)
+- [Signal Blog — Keep your phone number private with Signal usernames](https://signal.org/blog/phone-number-privacy-usernames/) (checked 2026-12-25)
+- [Telegram FAQ](https://telegram.org/faq) (checked 2026-12-25)
+- [Telegram — Privacy Policy](https://telegram.org/privacy) (checked 2026-12-25)
+- [Access Now — Digital Security Helpline](https://www.accessnow.org/help/) (checked 2026-12-25)
+- [WIPO — Q&A: domain name registrant data and the UDRP](https://www.wipo.int/amc/en/domains/gdpr/) (checked 2026-12-25)
+- [US Federal Trade Commission — SIM swap scams: how to protect yourself](https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself) (checked 2026-12-25)
+- [CyberScoop — Major Iranian IT vendor paying large ransom to resolve recent cyberattack](https://cyberscoop.com/iranian-it-vendor-ransom-cyberattack-banks/) (checked 2026-12-25)
+- [CyberScoop — Phone, text message records of 'nearly all' AT&T customers stolen](https://cyberscoop.com/att-data-breach-snowflake/) (checked 2026-12-25)
