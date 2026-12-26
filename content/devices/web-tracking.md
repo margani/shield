@@ -10,7 +10,7 @@ Websites and the companies they let in can follow what you do, using **cookies**
 
 ## Why it matters
 
-The US Federal Trade Commission (FTC) explains that a site can use a cookie or a pixel to recognise you even after you leave it. When a site lets another company track you, that is **third-party tracking**. Companies also use **device fingerprinting**, which does not depend on a cookie, so deleting cookies does not stop it. The Electronic Frontier Foundation (EFF) warns that what is collected can reveal a detailed profile of you, from your political leanings to your income bracket.
+The US Federal Trade Commission (FTC) explains that a site can use a cookie or a pixel to recognise you even after you leave it. When a site lets another company track you, that is **third-party tracking**. Companies also use **device fingerprinting**, which EFF explains relies on more permanent things than a cookie, such as your hardware and browser settings. The Electronic Frontier Foundation (EFF) warns that what is collected can reveal a detailed profile of you, from your political leanings to your income bracket.
 
 ## What to do
 
