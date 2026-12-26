@@ -16,6 +16,7 @@
     "backups": [2, 2],
     "wifi-and-routers": [2, 1],
     "selling-or-repairing-a-device": [2, 1],
+    "web-tracking": [1, 2],
     "end-to-end-encryption": [2, 2],
     "choosing-a-messenger": [2, 2],
     "group-chats": [1, 1],
@@ -43,7 +44,7 @@
   "sections": [
     { "id": "start", "en": "Start here", "fa": "از اینجا شروع کنید", "topics": ["threat-modelling"] },
     { "id": "accounts", "en": "Accounts", "fa": "حساب‌ها", "topics": ["passwords", "two-step-sign-in", "passkeys", "account-recovery", "data-breaches", "email-security", "social-media-privacy"] },
-    { "id": "devices", "en": "Devices", "fa": "دستگاه‌ها", "topics": ["phone-basics", "computer-basics", "software-updates", "screen-lock-and-encryption", "lost-or-stolen-device", "backups", "wifi-and-routers", "selling-or-repairing-a-device"] },
+    { "id": "devices", "en": "Devices", "fa": "دستگاه‌ها", "topics": ["phone-basics", "computer-basics", "software-updates", "screen-lock-and-encryption", "lost-or-stolen-device", "backups", "wifi-and-routers", "selling-or-repairing-a-device", "web-tracking"] },
     { "id": "messaging", "en": "Messaging", "fa": "پیام‌رسانی", "topics": ["end-to-end-encryption", "choosing-a-messenger", "group-chats"] },
     { "id": "scams", "en": "Scams", "fa": "کلاهبرداری", "topics": ["phishing", "sim-swap-and-phone-fraud", "paid-sms-subscriptions", "impersonation-and-urgency", "investment-and-romance-scams", "malicious-apps-and-files", "shopping-and-delivery-scams", "job-and-task-scams", "sextortion"] },
     { "id": "surveillance", "en": "Surveillance and censorship", "fa": "نظارت و سانسور", "topics": ["network-surveillance", "spyware", "trackers-and-location", "censorship-and-circumvention", "device-searches-and-borders", "someone-close-to-you", "internet-shutdowns"] },

@@ -13,3 +13,4 @@ Keeping a phone or computer safe, and what to do if it is lost.
 - [Backups](backups.md) — encrypted 3-2-1 backups that survive ransomware and hardware failure.
 - [Wi-Fi and routers](wifi-and-routers.md) — securing the home router and using public Wi-Fi with care.
 - [Selling or repairing a device](selling-or-repairing-a-device.md) — what to back up, sign out of and erase before it leaves your hands.
+- [Web browsing and online tracking](web-tracking.md) — browser choice, cookies, extensions and what private browsing does not hide.

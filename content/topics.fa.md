@@ -27,6 +27,7 @@ description: همه‌ی موضوع‌های راهنما، دسته‌بندی�
 - [پشتیبان‌گیری (بکاپ)](backups.fa.md)
 - [وای‌فای خانه و عمومی](wifi-and-routers.fa.md)
 - [فروش یا تعمیر دستگاه](selling-or-repairing-a-device.fa.md)
+- [وب‌گردی و ردیابی آنلاین](web-tracking.fa.md)
 
 ## پیام‌رسانی
 

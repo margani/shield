@@ -27,6 +27,7 @@ description: Every topic in the guide, grouped by subject.
 - [Backups](backups.md)
 - [Home and public Wi-Fi](wifi-and-routers.md)
 - [Selling or repairing a device](selling-or-repairing-a-device.md)
+- [Web browsing and online tracking](web-tracking.md)
 
 ## Messaging
 

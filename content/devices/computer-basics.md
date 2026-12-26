@@ -31,7 +31,7 @@ Laptops and desktops usually hold more files, full browser sessions, [backups](b
 
 ### 3. Protect your browser
 
-The web browser is where most everyday threats arrive:
+The web browser is where most everyday threats arrive (for tracking and private windows, see [web browsing and online tracking](web-tracking.md)):
 
 - **Use a privacy-respecting browser** such as **Firefox** (with Enhanced Tracking Protection set to Strict and HTTPS-Only Mode on) or **Brave**, or **Tor Browser** when you need to browse anonymously. Privacy Guides notes that Firefox's tracking protection does not block every way of tracking you.
 - **Install a trusted content blocker** like **uBlock Origin** (Firefox, Edge, Opera; Privacy Guides notes Chrome now only supports the newer kind of extension, so there use the more limited **uBlock Origin Lite**; Brave's built-in Shields already do this job). The FBI suggests an ad blocker during searches to avoid fake software ads. Keep extensions to an absolute minimum: each one has privileged access to your browser and must be trusted.
